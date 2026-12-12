@@ -1,0 +1,2902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kittiya Asaisart (Kathy) | Interactive Portfolio</title>
+  <meta name="description" content="Interactive portfolio of Kittiya Asaisart (Kathy): Product & Project Management, Technology & Business Operations, Generative AI Examiner, Game Development, and Events Archive.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-void: #06060f;
+      --bg-surface: #0c0d1b;
+      --bg-elevated: rgba(16, 17, 34, 0.78);
+      --bg-elevated-hover: rgba(24, 25, 50, 0.92);
+      --border-hairline: rgba(165, 152, 255, 0.14);
+      --border-bright: rgba(165, 152, 255, 0.28);
+
+      /* Periwinkle-Violet Primary Palette (#8470FF) */
+      --accent-primary: #8470FF;
+      --accent-bright: #A598FF;
+      --accent-deep: #5B46E8;
+      --accent-ice: #7DD3FC;
+      --accent-soft: rgba(132, 112, 255, 0.14);
+      --accent-glow: rgba(132, 112, 255, 0.44);
+
+      /* Harmonious Supporting Accents: Yellow, Sky Blue, Pink, Mint */
+      --accent-yellow: #FDE68A;
+      --accent-yellow-vivid: #FBBF24;
+      --accent-sky: #7DD3FC;
+      --accent-sky-vivid: #38BDF8;
+      --accent-pink: #F9A8D4;
+      --accent-pink-vivid: #F472B6;
+      --accent-emerald: #6EE7B7;
+
+      --ink-primary: #F5F6FF;
+      --ink-secondary: #A5A8C7;
+      --ink-tertiary: #73779A;
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-pill: 9999px;
+
+      --font-display: 'Space Grotesk', 'Plus Jakarta Sans', 'Prompt', 'Noto Sans Thai', 'Thonburi', -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', 'Prompt', 'Noto Sans Thai', 'Thonburi', -apple-system, sans-serif;
+      --font-th: 'Prompt', 'Noto Sans Thai', 'Thonburi', 'Leelawadee UI', 'Plus Jakarta Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg-void); overflow-x: hidden; }
+    body {
+      background: var(--bg-void);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      line-height: 1.65;
+      overflow-x: hidden;
+      width: 100%;
+      -webkit-font-smoothing: antialiased;
+    }
+    html[lang="th"] body { font-family: var(--font-th); }
+    ::selection { background: rgba(132, 112, 255, 0.42); color: #fff; }
+
+    .grain-overlay {
+      position: fixed; inset: 0; pointer-events: none; z-index: 900; opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .orb { position: fixed; border-radius: 50%; filter: blur(120px); pointer-events: none; z-index: 0; }
+    .orb-1 { width: 56vw; height: 56vw; top: -18vw; left: 8vw; background: radial-gradient(circle, rgba(132,112,255,0.20), rgba(125,211,252,0.07) 55%, transparent 72%); }
+    .orb-2 { width: 44vw; height: 44vw; bottom: -14vw; right: -8vw; background: radial-gradient(circle, rgba(244,114,182,0.12), rgba(253,230,138,0.05) 55%, transparent 72%); }
+
+    /* ENTRY GATE */
+    .entry-gate {
+      position: fixed; inset: 0; z-index: 500;
+      background: radial-gradient(circle at 50% 42%, rgba(22, 20, 52, 0.94), rgba(6, 6, 15, 0.98) 72%);
+      backdrop-filter: blur(24px);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 1.5rem; text-align: center;
+      transition: opacity 0.65s var(--ease-out-expo), visibility 0.65s;
+    }
+    .entry-gate.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .gate-lang-row { position: absolute; top: 1.25rem; right: 1.5rem; display: flex; align-items: center; gap: 6px; }
+    .gate-pulse-ring {
+      width: 92px; height: 92px; border-radius: 50%;
+      border: 1px solid rgba(165, 152, 255, 0.55);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 2rem; position: relative;
+      background: radial-gradient(circle at 35% 32%, rgba(165,152,255,0.34), rgba(132,112,255,0.22) 55%, rgba(6,6,15,0.88) 100%);
+      box-shadow: 0 0 64px rgba(132, 112, 255, 0.34), inset -8px -8px 20px rgba(6, 6, 15, 0.72);
+    }
+    .gate-pulse-ring::before {
+      content: ''; position: absolute; width: 172px; height: 46px; border-radius: 50%;
+      border: 1.6px solid rgba(165, 152, 255, 0.7);
+      box-shadow: 0 0 22px rgba(132, 112, 255, 0.36), inset 0 0 12px rgba(147, 180, 255, 0.25);
+      transform: rotate(-22deg);
+      animation: saturnGateFloat 5s infinite ease-in-out;
+    }
+    .gate-pulse-ring::after {
+      content: ''; position: absolute; width: 202px; height: 56px; border-radius: 50%;
+      border: 1px solid rgba(147, 180, 255, 0.32); transform: rotate(-22deg);
+    }
+    @keyframes saturnGateFloat {
+      0%, 100% { transform: rotate(-22deg) scale(1); opacity: 0.85; }
+      50% { transform: rotate(-19deg) scale(1.04); opacity: 1; }
+    }
+    .gate-monogram {
+      font-family: var(--font-display); font-weight: 700; font-size: 1.9rem;
+      background: linear-gradient(135deg, #ffffff, var(--accent-bright));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .gate-eyebrow {
+      font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--accent-bright); margin-bottom: 0.9rem;
+    }
+    .gate-title {
+      font-family: var(--font-display); font-size: clamp(1.75rem, 5vw, 3.3rem);
+      font-weight: 700; letter-spacing: -0.03em; line-height: 1.15;
+      max-width: 740px; margin-bottom: 1rem;
+      background: linear-gradient(180deg, #ffffff 30%, #c6c0ff 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .gate-sub { color: var(--ink-secondary); font-size: clamp(0.92rem, 2.2vw, 1.02rem); max-width: 560px; margin-bottom: 2.2rem; }
+    .gate-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+
+    .btn-primary-glow {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-deep));
+      color: #fff; border: 1px solid rgba(255,255,255,0.2);
+      padding: 13px 26px; border-radius: var(--radius-pill);
+      font-family: inherit; font-size: 0.92rem; font-weight: 600;
+      cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      box-shadow: 0 10px 32px var(--accent-glow);
+      transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s;
+      text-decoration: none;
+    }
+    .btn-primary-glow:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(132, 112, 255, 0.62); }
+    .btn-ghost {
+      background: rgba(132,112,255,0.08); color: var(--ink-primary);
+      border: 1px solid var(--border-bright); padding: 13px 22px;
+      border-radius: var(--radius-pill); font-family: inherit;
+      font-size: 0.9rem; font-weight: 500; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      transition: all 0.25s var(--ease-out-expo); text-decoration: none;
+    }
+    .btn-ghost:hover { background: rgba(132,112,255,0.18); border-color: var(--accent-bright); }
+
+    /* NAVBAR + MOBILE NAV STRIP */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; height: 64px; z-index: 200;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 0 clamp(0.75rem, 2.5vw, 1.75rem);
+      background: rgba(6, 6, 15, 0.82);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; min-width: 0; flex-shrink: 1; }
+    .brand-badge {
+      width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-ice));
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-weight: 700; font-size: 1rem; color: #fff;
+      box-shadow: 0 0 18px rgba(132, 112, 255, 0.48);
+    }
+    .brand-info { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+    .brand-name { font-family: var(--font-display); font-weight: 700; font-size: 0.92rem; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand-role { font-family: var(--font-mono); font-size: 0.67rem; color: var(--accent-bright); display: flex; align-items: center; gap: 5px; white-space: nowrap; }
+    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent-emerald); box-shadow: 0 0 8px var(--accent-emerald); flex-shrink: 0; }
+
+    .world-switcher {
+      display: flex; align-items: center; gap: 2px;
+      background: rgba(132,112,255,0.06); border: 1px solid var(--border-hairline);
+      padding: 3px; border-radius: var(--radius-pill);
+      max-width: 100%; overflow-x: auto; scrollbar-width: none;
+    }
+    .world-switcher::-webkit-scrollbar { display: none; }
+    .world-tab {
+      background: transparent; border: none; color: var(--ink-secondary);
+      padding: 5px 9px; border-radius: var(--radius-pill);
+      font-family: inherit; font-size: 0.74rem; font-weight: 500;
+      cursor: pointer; transition: all 0.22s var(--ease-out-expo);
+      text-decoration: none; white-space: nowrap; flex-shrink: 0;
+    }
+    .world-tab:hover { color: #fff; }
+    .world-tab.active { background: rgba(132, 112, 255, 0.26); color: #fff; box-shadow: inset 0 0 0 1px rgba(165, 152, 255, 0.5); }
+
+    .nav-right { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
+    .lang-toggle { display: inline-flex; align-items: center; background: rgba(132,112,255,0.08); border: 1px solid var(--border-hairline); border-radius: var(--radius-pill); padding: 2px; }
+    .lang-btn { background: transparent; border: none; color: var(--ink-secondary); font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; padding: 4px 8px; border-radius: var(--radius-pill); cursor: pointer; transition: all 0.18s; }
+    .lang-btn.active { background: var(--accent-primary); color: #fff; }
+
+    .btn-bgm-nav {
+      background: rgba(132,112,255,0.08); border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary); padding: 6px 11px; border-radius: var(--radius-pill);
+      font-family: var(--font-mono); font-size: 0.72rem; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; transition: all 0.2s; white-space: nowrap;
+    }
+    .btn-bgm-nav:hover { color: #fff; border-color: var(--accent-bright); }
+    .btn-bgm-nav.active { color: #fff; border-color: var(--accent-primary); background: rgba(132,112,255,0.24); box-shadow: 0 0 14px rgba(132,112,255,0.35); }
+    .bgm-eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 11px; }
+    .bgm-eq span { width: 2px; height: 4px; background: currentColor; border-radius: 2px; transition: height 0.2s; }
+    .btn-bgm-nav.active .bgm-eq span { animation: bgmBars 0.9s infinite ease-in-out alternate; }
+    .btn-bgm-nav.active .bgm-eq span:nth-child(2) { animation-delay: 0.25s; }
+    .btn-bgm-nav.active .bgm-eq span:nth-child(3) { animation-delay: 0.5s; }
+    @keyframes bgmBars { 0% { height: 3px; } 100% { height: 11px; } }
+
+    .btn-talk-pill {
+      background: rgba(132, 112, 255, 0.16); border: 1px solid rgba(165, 152, 255, 0.45);
+      color: #e9e6ff; padding: 6px 13px; border-radius: var(--radius-pill);
+      font-family: inherit; font-size: 0.78rem; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; transition: all 0.2s; white-space: nowrap;
+    }
+    .btn-talk-pill:hover { background: var(--accent-primary); color: #fff; }
+
+    .mobile-nav-strip {
+      display: none;
+      position: fixed; top: 64px; left: 0; right: 0; z-index: 190;
+      background: rgba(8, 9, 20, 0.92); backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 6px 12px; gap: 6px; overflow-x: auto;
+      -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    }
+    .mobile-nav-strip::-webkit-scrollbar { display: none; }
+    .mobile-nav-strip .world-tab { font-size: 0.76rem; padding: 5px 11px; flex-shrink: 0; }
+
+    /* WORLD 1: 3D SATURN */
+    .mind-world {
+      position: relative; min-height: max(100vh, 720px); width: 100%;
+      overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 84px clamp(1rem, 3vw, 2rem) 1.5rem; z-index: 2;
+    }
+    .canvas-stage { position: absolute; inset: 0; z-index: 1; }
+    #mindCanvas { width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y; }
+    #mindCanvas:active { cursor: grabbing; }
+
+    .mind-top-overlay { position: relative; z-index: 10; display: flex; justify-content: space-between; align-items: flex-start; gap: 1.25rem; pointer-events: none; }
+    .mind-headline-box { max-width: 520px; pointer-events: auto; position: relative; text-shadow: 0 4px 28px rgba(6, 6, 15, 0.92); }
+    .mind-kicker {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 5px 12px; border-radius: var(--radius-pill);
+      background: var(--accent-soft); border: 1px solid var(--border-bright);
+      color: var(--accent-bright); font-family: var(--font-mono); font-size: 0.7rem;
+      margin-bottom: 0.8rem; backdrop-filter: blur(10px);
+    }
+    .mind-h1 {
+      font-family: var(--font-display); font-size: clamp(1.7rem, 3.4vw, 2.85rem);
+      font-weight: 700; line-height: 1.12; letter-spacing: -0.025em; margin-bottom: 0.75rem;
+      background: linear-gradient(135deg, #ffffff 38%, #c7bfff 74%, #93b4ff 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .mind-lead { font-size: 0.93rem; color: var(--ink-secondary); max-width: 480px; }
+    .mind-lead strong { color: #fff; font-weight: 600; }
+
+    .mind-right-tools { pointer-events: auto; display: flex; flex-direction: column; align-items: flex-end; gap: 9px; }
+    .pill-segmented { display: inline-flex; flex-wrap: wrap; background: rgba(12, 13, 27, 0.84); backdrop-filter: blur(14px); border: 1px solid var(--border-hairline); border-radius: var(--radius-pill); padding: 3px; }
+    .pill-seg-btn { background: transparent; border: none; color: var(--ink-secondary); font-family: var(--font-mono); font-size: 0.72rem; padding: 5px 12px; border-radius: var(--radius-pill); cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+    .pill-seg-btn.active { background: rgba(132,112,255,0.28); color: #fff; }
+    .mind-hint { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-tertiary); background: rgba(6,6,15,0.68); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border-hairline); }
+
+    .node-drawer {
+      position: absolute; right: clamp(1rem, 3vw, 2rem); top: max(218px, calc(50% - 170px));
+      z-index: 15; width: 336px; max-width: calc(100vw - 2rem);
+      background: rgba(12, 13, 27, 0.86); backdrop-filter: blur(22px);
+      border: 1px solid var(--border-bright); border-radius: var(--radius-lg);
+      padding: 1.4rem; box-shadow: 0 24px 60px rgba(0,0,0,0.68);
+    }
+    .node-drawer-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.7rem; gap: 8px; }
+    .node-tag { font-family: var(--font-mono); font-size: 0.68rem; padding: 3px 9px; border-radius: var(--radius-pill); border: 1px solid rgba(165,152,255,0.4); color: var(--accent-bright); background: var(--accent-soft); }
+    .node-drawer-title { font-family: var(--font-display); font-size: 1.18rem; font-weight: 700; color: #fff; margin-bottom: 0.45rem; }
+    .node-drawer-desc { font-size: 0.86rem; color: var(--ink-secondary); line-height: 1.6; margin-bottom: 0.95rem; }
+    .node-drawer-metrics { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1rem; }
+    .mini-chip { font-family: var(--font-mono); font-size: 0.7rem; padding: 3px 8px; border-radius: 6px; background: rgba(132,112,255,0.08); color: #dcd9ff; border: 1px solid var(--border-hairline); }
+    .node-nav-pills { display: flex; flex-wrap: wrap; gap: 5px; padding-top: 0.85rem; border-top: 1px solid var(--border-hairline); margin-bottom: 0.9rem; }
+    .node-nav-btn { background: rgba(255,255,255,0.04); border: 1px solid var(--border-hairline); color: var(--ink-secondary); font-size: 0.72rem; padding: 4px 9px; border-radius: 6px; cursor: pointer; transition: all 0.2s; font-family: inherit; }
+    .node-nav-btn:hover, .node-nav-btn.active { background: var(--accent-primary); color: #fff; border-color: var(--accent-primary); }
+    .node-drawer-cta {
+      width: 100%; background: rgba(132,112,255,0.14); border: 1px solid var(--border-bright);
+      color: #fff; padding: 9px 14px; border-radius: var(--radius-sm);
+      font-family: inherit; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all 0.2s;
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .node-drawer-cta:hover { background: var(--accent-primary); border-color: var(--accent-primary); }
+
+    .explore-list-overlay {
+      position: fixed; inset: 74px 1rem 1rem; z-index: 350;
+      background: rgba(8, 9, 20, 0.96); backdrop-filter: blur(20px);
+      border: 1px solid var(--border-bright); border-radius: var(--radius-lg);
+      padding: clamp(1.1rem, 3vw, 1.8rem); overflow-y: auto; display: none;
+    }
+    .explore-list-overlay.open { display: block; }
+    .explore-list-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.2rem; }
+    .explore-list-item { background: rgba(132,112,255,0.05); border: 1px solid var(--border-hairline); border-radius: var(--radius-md); padding: 1.2rem; cursor: pointer; transition: all 0.2s; }
+    .explore-list-item:hover { border-color: var(--accent-primary); background: rgba(132,112,255,0.12); }
+
+    .story-bar {
+      position: relative; z-index: 15; align-self: flex-start;
+      background: rgba(12, 13, 27, 0.84); backdrop-filter: blur(20px);
+      border: 1px solid var(--border-bright); border-radius: var(--radius-pill);
+      padding: 7px; display: inline-flex; align-items: center;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.55);
+    }
+    .btn-play-story {
+      width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-deep));
+      border: none; color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 22px var(--accent-glow); transition: transform 0.2s;
+    }
+    .btn-play-story:hover { transform: scale(1.06); }
+    .btn-mini-toggle {
+      background: rgba(132,112,255,0.08); border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary); padding: 6px 11px; border-radius: var(--radius-pill);
+      font-family: var(--font-mono); font-size: 0.72rem; cursor: pointer; transition: all 0.2s;
+      white-space: nowrap; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .btn-mini-toggle:hover { color: #fff; border-color: var(--accent-bright); }
+    .btn-mini-toggle.active { color: #fff; border-color: var(--accent-primary); background: rgba(132,112,255,0.22); }
+
+    /* WORLD 2: EDITORIAL PORTFOLIO */
+    .editorial-main { position: relative; z-index: 5; max-width: 1220px; margin: 0 auto; padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 3vw, 1.75rem) 4rem; }
+    .section-block { margin-bottom: clamp(4rem, 7vw, 6.2rem); scroll-margin-top: 112px; }
+    .section-top { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1.25rem; margin-bottom: 2.1rem; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-bright); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.5rem; }
+    .sec-title { font-family: var(--font-display); font-size: clamp(1.55rem, 3.2vw, 2.5rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.18; color: #fff; }
+    .sec-desc { color: var(--ink-secondary); font-size: 0.96rem; max-width: 660px; margin-top: 0.55rem; }
+
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      background: rgba(132,112,255,0.05); border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary); padding: 7px 14px; border-radius: var(--radius-pill);
+      font-family: inherit; font-size: 0.8rem; font-weight: 500; cursor: pointer; transition: all 0.2s;
+    }
+    .filter-btn:hover { color: #fff; border-color: var(--border-bright); }
+    .filter-btn.active { background: rgba(132, 112, 255, 0.24); border-color: var(--accent-primary); color: #fff; }
+
+    .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.25rem; }
+    .span-12 { grid-column: span 12; }
+    .span-8 { grid-column: span 8; }
+    .span-7 { grid-column: span 7; }
+    .span-6 { grid-column: span 6; }
+    .span-5 { grid-column: span 5; }
+    .span-4 { grid-column: span 4; }
+    @media (max-width: 960px) { .span-8, .span-7, .span-6, .span-5, .span-4 { grid-column: span 12; } }
+
+    .bento-card {
+      background: var(--bg-elevated); border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg); padding: clamp(1.25rem, 2.5vw, 1.85rem);
+      position: relative; overflow: hidden; display: flex; flex-direction: column;
+      transition: transform 0.3s var(--ease-out-expo), border-color 0.3s;
+      --mx: 50%; --my: 50%;
+    }
+    .bento-card::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+      background: radial-gradient(480px circle at var(--mx) var(--my), rgba(132, 112, 255, 0.16), transparent 60%);
+      transition: opacity 0.35s;
+    }
+    .bento-card:hover { transform: translateY(-3px); border-color: rgba(132, 112, 255, 0.52); }
+    .bento-card:hover::after { opacity: 1; }
+    .bento-card > * { position: relative; z-index: 2; }
+    .case-card { cursor: pointer; }
+    .case-card.hidden-card, .event-card.hidden-card { display: none; }
+
+    .card-meta-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 0.9rem; }
+    .card-badge { font-family: var(--font-mono); font-size: 0.69rem; padding: 4px 10px; border-radius: var(--radius-pill); background: var(--accent-soft); border: 1px solid rgba(165,152,255,0.3); color: var(--accent-bright); }
+    .card-period { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-tertiary); }
+    .card-h3 { font-family: var(--font-display); font-size: clamp(1.12rem, 2vw, 1.32rem); font-weight: 700; color: #fff; line-height: 1.3; margin-bottom: 0.55rem; }
+    .card-p { font-size: 0.91rem; color: var(--ink-secondary); margin-bottom: 1rem; }
+
+    .par-list { display: flex; flex-direction: column; gap: 9px; margin-bottom: 1.2rem; }
+    .par-item { display: flex; gap: 10px; align-items: flex-start; font-size: 0.86rem; }
+    .par-tag { font-family: var(--font-mono); font-size: 0.65rem; font-weight: 700; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 3px; }
+    .tag-p { background: rgba(244, 114, 182, 0.14); color: #fbcfe8; }
+    .tag-a { background: rgba(132, 112, 255, 0.18); color: #c7bfff; }
+    .tag-r { background: rgba(110, 231, 183, 0.14); color: #a7f3d0; }
+    .par-copy { color: var(--ink-secondary); line-height: 1.56; }
+
+    .card-footer-row { margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border-hairline); display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .tag-group { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tech-tag { font-family: var(--font-mono); font-size: 0.69rem; padding: 3px 9px; border-radius: 6px; background: rgba(132,112,255,0.07); border: 1px solid var(--border-hairline); color: #c9c7e8; }
+    .deep-dive-link { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent-bright); display: inline-flex; align-items: center; gap: 4px; font-weight: 600; text-decoration: none; }
+
+    .ext-link-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: var(--radius-pill);
+      background: rgba(125, 211, 252, 0.10); border: 1px solid rgba(125, 211, 252, 0.32);
+      color: #bae6fd; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+      text-decoration: none; transition: all 0.2s;
+    }
+    .ext-link-pill:hover { background: rgba(125, 211, 252, 0.22); color: #fff; transform: translateY(-1px); }
+
+    /* GAME DEV SHOWCASE CARDS */
+    .game-preview-banner {
+      height: 120px; border-radius: var(--radius-md); margin-bottom: 1rem;
+      border: 1px solid var(--border-hairline); position: relative; overflow: hidden;
+      display: flex; align-items: flex-end; justify-content: space-between; padding: 12px 14px;
+    }
+    .game-status-pill {
+      font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700;
+      padding: 3px 9px; border-radius: var(--radius-pill);
+      background: rgba(6, 6, 15, 0.78); border: 1px solid rgba(253, 230, 138, 0.45); color: var(--accent-yellow);
+      backdrop-filter: blur(8px);
+    }
+
+    /* EVENTS & MEDIA GALLERY CARDS */
+    .event-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+    .event-card {
+      background: var(--bg-elevated); border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md); padding: 1.25rem;
+      display: flex; flex-direction: column; gap: 8px;
+      text-decoration: none; color: inherit;
+      transition: transform 0.25s var(--ease-out-expo), border-color 0.25s, background 0.25s;
+    }
+    .event-card:hover { transform: translateY(-3px); border-color: var(--accent-primary); background: var(--bg-elevated-hover); }
+    .event-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .event-icon { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+    .event-cat-badge { font-family: var(--font-mono); font-size: 0.64rem; padding: 2px 8px; border-radius: var(--radius-pill); }
+    .event-title { font-family: var(--font-display); font-size: 0.98rem; font-weight: 700; color: #fff; line-height: 1.3; }
+    .event-desc { font-size: 0.82rem; color: var(--ink-secondary); line-height: 1.5; flex: 1; }
+    .event-cta { font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-sky); margin-top: 4px; display: inline-flex; align-items: center; gap: 5px; }
+
+    /* PARALLEL DUAL-TRACK TIMELINE */
+    .dual-tl-legend { display: grid; grid-template-columns: 1fr 122px 1fr; gap: 1rem; align-items: center; margin-bottom: 1.5rem; }
+    .tl-col-head {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0.75rem 1.15rem; border-radius: var(--radius-md);
+      background: var(--bg-elevated); border: 1px solid var(--border-hairline);
+      font-family: var(--font-display); font-weight: 700; font-size: 0.92rem;
+    }
+    .tl-col-head.work-head { border-left: 3px solid var(--accent-sky); color: #e0f2fe; }
+    .tl-col-head.growth-head { border-left: 3px solid var(--accent-pink-vivid); color: #fce7f3; }
+    .tl-col-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+    .tl-spine-head { text-align: center; font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent-yellow); letter-spacing: 0.1em; }
+
+    .dual-tl-wrap { position: relative; display: flex; flex-direction: column; gap: 1.35rem; }
+    .dual-tl-wrap::before {
+      content: ''; position: absolute; top: 10px; bottom: 10px; left: 50%;
+      width: 2px; transform: translateX(-50%);
+      background: linear-gradient(180deg, var(--accent-primary), var(--accent-sky), var(--accent-pink-vivid), var(--accent-yellow));
+      opacity: 0.38; pointer-events: none;
+    }
+    .dual-tl-row { display: grid; grid-template-columns: 1fr 122px 1fr; gap: 1rem; align-items: stretch; position: relative; }
+    .tl-year-node { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 1rem; z-index: 2; }
+    .tl-year-pill {
+      background: #0d0e22; border: 1.5px solid var(--accent-primary);
+      color: var(--accent-yellow); font-family: var(--font-mono); font-size: 0.7rem;
+      font-weight: 700; padding: 5px 10px; border-radius: var(--radius-pill);
+      box-shadow: 0 0 18px rgba(132, 112, 255, 0.35); white-space: nowrap;
+    }
+    .tl-slot { display: flex; flex-direction: column; gap: 0.85rem; }
+    .tl-card {
+      background: var(--bg-elevated); border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md); padding: 1.15rem 1.25rem;
+      transition: transform 0.25s var(--ease-out-expo), border-color 0.25s;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .tl-card:hover { transform: translateY(-2px); }
+    .tl-card.work-card { border-top: 2px solid var(--accent-sky); }
+    .tl-card.work-card:hover { border-color: var(--accent-sky); }
+    .tl-card.growth-card { border-top: 2px solid var(--accent-pink-vivid); }
+    .tl-card.growth-card:hover { border-color: var(--accent-pink-vivid); }
+    .tl-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .tl-track-tag { font-family: var(--font-mono); font-size: 0.64rem; font-weight: 600; padding: 2px 8px; border-radius: var(--radius-pill); letter-spacing: 0.04em; }
+    .tag-work { background: rgba(125, 211, 252, 0.14); color: #bae6fd; border: 1px solid rgba(125, 211, 252, 0.3); }
+    .tag-growth { background: rgba(244, 114, 182, 0.14); color: #fbcfe8; border: 1px solid rgba(244, 114, 182, 0.32); }
+    .tag-award { background: rgba(251, 191, 36, 0.16); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.35); }
+    .tl-card-period { font-family: var(--font-mono); font-size: 0.68rem; color: var(--ink-tertiary); }
+    .tl-card-org { font-family: var(--font-display); font-size: 1.02rem; font-weight: 700; color: #fff; }
+    .tl-card-role { font-size: 0.82rem; font-weight: 600; color: var(--accent-bright); }
+    .tl-card-bullets { padding-left: 1.1rem; margin-top: 4px; display: flex; flex-direction: column; gap: 5px; font-size: 0.83rem; color: var(--ink-secondary); line-height: 1.55; }
+    .tl-card-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .tl-empty-spacer { border: 1px dashed rgba(165, 152, 255, 0.12); border-radius: var(--radius-md); min-height: 60px; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 0.68rem; color: rgba(165, 152, 255, 0.25); }
+
+    /* SERVICES / EXPERTISE */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 1.25rem; }
+    .service-card { background: var(--bg-elevated); border: 1px solid var(--border-hairline); border-radius: var(--radius-lg); padding: 1.75rem; display: flex; flex-direction: column; gap: 0.95rem; transition: border-color 0.25s, transform 0.25s; }
+    .service-card:hover { border-color: var(--accent-primary); transform: translateY(-2px); }
+    .service-spec-table { margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border-hairline); display: flex; flex-direction: column; gap: 6px; font-family: var(--font-mono); font-size: 0.72rem; }
+    .spec-line { display: flex; justify-content: space-between; gap: 10px; }
+    .spec-key { color: var(--ink-tertiary); }
+    .spec-val { color: #e8e7ff; text-align: right; }
+
+    /* RECOMMENDATIONS */
+    .rec-disclaimer {
+      margin-bottom: 1.25rem; padding: 0.85rem 1.15rem; border-radius: var(--radius-md);
+      background: rgba(253, 230, 138, 0.08); border: 1px solid rgba(251, 191, 36, 0.28);
+      color: #fef3c7; font-size: 0.84rem; display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 10px;
+    }
+    .quote-mark { font-family: Georgia, serif; font-size: 2.1rem; line-height: 1; color: var(--accent-primary); opacity: 0.8; margin-bottom: 0.45rem; }
+    .quote-body { font-size: 0.89rem; color: #d5d7ee; line-height: 1.65; margin-bottom: 1.25rem; flex: 1; }
+    .quote-author { display: flex; align-items: center; gap: 12px; padding-top: 0.95rem; border-top: 1px solid var(--border-hairline); }
+    .avatar-circle { width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 700; font-size: 0.84rem; color: #fff; border: 1px solid rgba(255,255,255,0.18); }
+
+    /* ASK AI */
+    .ai-panel {
+      background: radial-gradient(circle at top right, rgba(132,112,255,0.2), rgba(12,13,27,0.94) 55%);
+      border: 1px solid rgba(132,112,255,0.4); border-radius: var(--radius-lg);
+      padding: clamp(1.25rem, 3vw, 2rem); box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+    }
+    .ai-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding-bottom: 1.15rem; margin-bottom: 1.15rem; border-bottom: 1px solid var(--border-hairline); }
+    .ai-log { height: 340px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-right: 6px; margin-bottom: 1.1rem; }
+    .ai-log::-webkit-scrollbar { width: 5px; }
+    .ai-log::-webkit-scrollbar-thumb { background: rgba(165,152,255,0.22); border-radius: 4px; }
+    .msg { max-width: 88%; padding: 0.9rem 1.15rem; border-radius: 15px; font-size: 0.9rem; line-height: 1.65; }
+    .msg-ai { align-self: flex-start; background: rgba(132,112,255,0.08); border: 1px solid var(--border-hairline); color: #ebeaff; border-bottom-left-radius: 4px; }
+    .msg-user { align-self: flex-end; background: linear-gradient(135deg, var(--accent-primary), var(--accent-deep)); color: #fff; border-bottom-right-radius: 4px; }
+    .prompt-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1rem; }
+    .prompt-chip { background: rgba(132,112,255,0.07); border: 1px solid var(--border-hairline); color: var(--ink-secondary); padding: 6px 12px; border-radius: var(--radius-pill); font-family: inherit; font-size: 0.78rem; cursor: pointer; transition: all 0.2s; text-align: left; }
+    .prompt-chip:hover { border-color: var(--accent-primary); color: #fff; background: rgba(132,112,255,0.2); }
+    .ai-form { display: flex; gap: 10px; }
+    .ai-input { flex: 1; min-width: 0; background: rgba(0,0,0,0.35); border: 1px solid var(--border-bright); border-radius: var(--radius-md); padding: 12px 15px; color: #fff; font-family: inherit; font-size: 0.9rem; outline: none; }
+    .ai-input:focus { border-color: var(--accent-primary); box-shadow: 0 0 0 3px rgba(132,112,255,0.2); }
+
+    .closing-cta {
+      background: linear-gradient(135deg, rgba(132,112,255,0.18), rgba(147,180,255,0.08));
+      border: 1px solid rgba(165,152,255,0.34); border-radius: var(--radius-lg);
+      padding: clamp(2rem, 4vw, 3rem) clamp(1.25rem, 3vw, 2.2rem); text-align: center; margin-top: 2rem;
+    }
+
+    footer { border-top: 1px solid var(--border-hairline); padding: 2.2rem clamp(1rem, 3vw, 1.75rem); background: rgba(6,6,15,0.96); position: relative; z-index: 5; }
+    .footer-inner { max-width: 1220px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.25rem; }
+
+    /* MODALS */
+    .modal-backdrop { position: fixed; inset: 0; z-index: 600; background: rgba(4, 4, 12, 0.84); backdrop-filter: blur(10px); display: none; align-items: center; justify-content: center; padding: 1rem; }
+    .modal-backdrop.open { display: flex; }
+    .modal-box { background: #0d0e1f; border: 1px solid var(--border-bright); border-radius: var(--radius-lg); width: 100%; max-width: 680px; max-height: 88vh; overflow-y: auto; padding: clamp(1.35rem, 3vw, 2.1rem); position: relative; box-shadow: 0 30px 80px rgba(0,0,0,0.8); }
+    .modal-close { position: absolute; top: 1rem; right: 1rem; width: 34px; height: 34px; border-radius: 50%; background: rgba(132,112,255,0.1); border: 1px solid var(--border-hairline); color: var(--ink-secondary); font-size: 1.2rem; cursor: pointer; }
+    .modal-close:hover { color: #fff; background: var(--accent-primary); }
+    .contact-card-link { display: flex; align-items: center; gap: 14px; padding: 12px 15px; background: rgba(132,112,255,0.06); border: 1px solid var(--border-hairline); border-radius: var(--radius-sm); color: #f8fafc; text-decoration: none; margin-bottom: 10px; transition: all 0.2s; }
+    .contact-card-link:hover { border-color: var(--accent-primary); background: rgba(132,112,255,0.16); }
+    .handoff-box { background: rgba(0,0,0,0.38); border: 1px solid var(--border-hairline); border-radius: var(--radius-sm); padding: 12px; font-family: var(--font-mono); font-size: 0.75rem; color: #dcd9ff; max-height: 140px; overflow-y: auto; white-space: pre-wrap; margin: 10px 0; }
+
+    /* RESPONSIVE */
+    @media (max-width: 1320px) {
+      .brand-role { display: none; }
+    }
+    @media (max-width: 1180px) {
+      .world-switcher { display: none; }
+      .mobile-nav-strip { display: flex; }
+      .mind-world { padding-top: 118px; min-height: max(100vh, 760px); }
+      .node-drawer { top: 252px; }
+    }
+    @media (max-width: 920px) {
+      .mind-world { height: auto; min-height: auto; gap: 1rem; padding-bottom: 1.75rem; }
+      .mind-top-overlay { flex-direction: column; align-items: stretch; gap: 0.9rem; order: 1; }
+      .mind-headline-box { max-width: 100%; width: 100%; }
+      .mind-lead { max-width: 100%; }
+      .mind-right-tools { align-items: flex-start; width: 100%; gap: 8px; }
+      .pill-segmented { width: 100%; justify-content: space-between; }
+      .pill-seg-btn { flex: 1; text-align: center; padding: 6px 8px; }
+      .canvas-stage {
+        position: relative; inset: auto; width: 100%; height: 340px;
+        border-radius: var(--radius-lg); overflow: hidden;
+        border: 1px solid var(--border-hairline);
+        background: radial-gradient(circle at 50% 50%, rgba(22, 20, 52, 0.55), rgba(6, 6, 15, 0.9));
+        order: 2;
+      }
+      .node-drawer { position: static; transform: none; width: 100%; max-width: 100%; order: 3; }
+      .story-bar { order: 4; align-self: flex-start; }
+      .dual-tl-legend { display: none; }
+      .dual-tl-wrap::before { left: 14px; transform: none; }
+      .dual-tl-row { grid-template-columns: 1fr; padding-left: 34px; gap: 0.75rem; }
+      .tl-year-node { align-items: flex-start; padding-top: 0; margin-left: -34px; }
+      .tl-empty-spacer { display: none; }
+    }
+    @media (max-width: 600px) {
+      .brand-role { display: none; }
+      .brand-name { font-size: 0.88rem; }
+      .btn-talk-pill { padding: 5px 10px; font-size: 0.74rem; }
+      .canvas-stage { height: 310px; }
+      .ai-form { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grain-overlay"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- ENTRY GATE -->
+  <div id="entryGate" class="entry-gate">
+    <div class="gate-lang-row">
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" data-lang-btn="en" onclick="setLanguage('en')">EN</button>
+        <button class="lang-btn" data-lang-btn="th" onclick="setLanguage('th')">TH</button>
+      </div>
+    </div>
+    <div class="gate-pulse-ring"><span class="gate-monogram">KA</span></div>
+    <div class="gate-eyebrow" data-i18n="gateEyebrow">INTERACTIVE PORTFOLIO · KITTIYA ASAISART (KATHY)</div>
+    <h1 class="gate-title" data-i18n="gateTitle">A career shaped by technology, product thinking, and continuous learning.</h1>
+    <p class="gate-sub" data-i18n="gateSub">Explore my interactive 3D Saturn universe, case studies, game projects, awards, and career timeline.</p>
+    <div class="gate-actions">
+      <button id="btnStepInside" class="btn-primary-glow">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        <span data-i18n="gateEnter">Step inside</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" data-spec="Nav / Global Shell">
+    <a href="#mind-universe" class="nav-brand">
+      <div class="brand-badge">K</div>
+      <div class="brand-info">
+        <span class="brand-name">Kittiya Asaisart</span>
+        <span class="brand-role"><span class="live-dot"></span> Product & Project Management · GenAI Examiner</span>
+      </div>
+    </a>
+
+    <nav class="world-switcher" aria-label="Primary Navigation">
+      <a href="#mind-universe" class="world-tab active" data-section="mind-universe" data-i18n="navMind">Overview</a>
+      <a href="#work" class="world-tab" data-section="work" data-i18n="navWork">Work</a>
+      <a href="#services" class="world-tab" data-section="services" data-i18n="navServices">Expertise</a>
+      <a href="#journey" class="world-tab" data-section="journey" data-i18n="navJourney">Experience</a>
+      <a href="#awards" class="world-tab" data-section="awards" data-i18n="navAwards">Awards</a>
+      <a href="#games" class="world-tab" data-section="games" data-i18n="navGames">Games</a>
+      <a href="#events" class="world-tab" data-section="events" data-i18n="navEvents">Events</a>
+      <a href="#about" class="world-tab" data-section="about" data-i18n="navEdu">Education</a>
+      <a href="#endorsements" class="world-tab" data-section="endorsements" data-i18n="navProof">Proof</a>
+      <a href="#ask-ai" class="world-tab" data-section="ask-ai" data-i18n="navAI">Ask AI</a>
+    </nav>
+
+    <div class="nav-right">
+      <button id="navBgmBtn" class="btn-bgm-nav" title="Toggle Space Ambient BGM Loop" aria-label="Toggle Space Ambient BGM Loop">
+        <span class="bgm-eq"><span></span><span></span><span></span></span>
+        <span id="navBgmLabel">BGM</span>
+      </button>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" data-lang-btn="en" onclick="setLanguage('en')">EN</button>
+        <button class="lang-btn" data-lang-btn="th" onclick="setLanguage('th')">TH</button>
+      </div>
+      <button id="openContactTop" class="btn-talk-pill" data-i18n="navTalk">Talk to Kathy</button>
+    </div>
+  </header>
+
+  <!-- MOBILE HORIZONTAL NAV STRIP -->
+  <nav class="mobile-nav-strip" aria-label="Mobile Navigation">
+    <a href="#mind-universe" class="world-tab active" data-section="mind-universe" data-i18n="navMind">Overview</a>
+    <a href="#work" class="world-tab" data-section="work" data-i18n="navWork">Work</a>
+    <a href="#services" class="world-tab" data-section="services" data-i18n="navServices">Expertise</a>
+    <a href="#journey" class="world-tab" data-section="journey" data-i18n="navJourney">Experience</a>
+    <a href="#awards" class="world-tab" data-section="awards" data-i18n="navAwards">Awards</a>
+    <a href="#games" class="world-tab" data-section="games" data-i18n="navGames">Games</a>
+    <a href="#events" class="world-tab" data-section="events" data-i18n="navEvents">Events</a>
+    <a href="#about" class="world-tab" data-section="about" data-i18n="navEdu">Education</a>
+    <a href="#endorsements" class="world-tab" data-section="endorsements" data-i18n="navProof">Proof</a>
+    <a href="#ask-ai" class="world-tab" data-section="ask-ai" data-i18n="navAI">Ask AI</a>
+  </nav>
+
+  <!-- WORLD 1: 3D SATURN -->
+  <section id="mind-universe" class="mind-world" data-spec="World 1 / 3D Volumetric Saturn">
+    <div class="canvas-stage" id="canvasStage"><canvas id="mindCanvas"></canvas></div>
+
+    <div class="mind-top-overlay">
+      <div class="mind-headline-box" data-spec="Heading / Hero Display">
+        <div class="mind-kicker" data-i18n="heroKicker">● WORLD 01 · SATURN MIND UNIVERSE</div>
+        <h1 class="mind-h1" data-i18n="heroH1">Connecting technology, product thinking, and real-world work.</h1>
+        <p class="mind-lead" id="heroLead"></p>
+      </div>
+
+      <div class="mind-right-tools">
+        <div class="pill-segmented" role="group" aria-label="3D Formation Mode">
+          <button class="pill-seg-btn active" onclick="setFormation('saturn', this)" data-i18n="formSaturn">Saturn</button>
+          <button class="pill-seg-btn" onclick="setFormation('ring', this)" data-i18n="formRing">Starlight Ring</button>
+          <button class="pill-seg-btn" onclick="setFormation('wave', this)" data-i18n="formWave">Aurora Wave</button>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button id="toggleExploreListBtn" class="btn-mini-toggle" data-i18n="btnExplore2D">☰ Explore List (2D)</button>
+          <button id="replayGateBtn" class="btn-mini-toggle" data-i18n="btnReplayIntro">↺ Intro</button>
+        </div>
+        <div class="mind-hint" data-i18n="mindHint">Drag to orbit Saturn · Tap a moon to explore</div>
+      </div>
+    </div>
+
+    <aside class="node-drawer" id="nodeDrawer" data-spec="Panel / 3D Node Inspector">
+      <div class="node-drawer-header">
+        <span class="node-tag" id="drawerCategory">HEALTHCARE · PRESENT</span>
+        <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-tertiary);" id="drawerIndex">01 / 06</span>
+      </div>
+      <h2 class="node-drawer-title" id="drawerTitle">Wansida Clinic</h2>
+      <p class="node-drawer-desc" id="drawerDesc"></p>
+      <div class="node-drawer-metrics" id="drawerChips"></div>
+      <div class="node-nav-pills" id="nodeNavPills"></div>
+      <button class="node-drawer-cta" id="drawerActionBtn">
+        <span id="drawerActionLabel">Open Case Study</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </aside>
+
+    <div id="exploreListOverlay" class="explore-list-overlay">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+        <div>
+          <div class="eyebrow" style="margin-bottom:4px;" data-i18n="listEyebrow">ACCESSIBLE 2D MODE · ALL 6 MOONS</div>
+          <h3 style="font-family:var(--font-display); font-size:1.3rem;" data-i18n="listTitle">Explore Kathy's Universe</h3>
+        </div>
+        <button id="closeExploreListBtn" class="btn-mini-toggle" data-i18n="btnBack3D">✕ Back to 3D</button>
+      </div>
+      <div class="explore-list-grid" id="exploreListGrid"></div>
+    </div>
+
+    <div class="story-bar" data-spec="Audio / BGM Play">
+      <button id="bgmPlayBtn" class="btn-play-story" aria-label="Play or pause space ambient BGM loop" title="Play / Pause Space Ambient BGM">
+        <svg id="bgmPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="bgmPauseIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- WORLD 2: EDITORIAL PORTFOLIO -->
+  <main class="editorial-main">
+
+    <!-- 01. SELECTED WORK & CASE STUDIES -->
+    <section id="work" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="workEyebrow">01 / SELECTED WORK & CASE STUDIES</div>
+          <h2 class="sec-title" data-spec="Heading / Selected Work" data-i18n="workTitle">Hands-on projects across product, tech, and operations.</h2>
+          <p class="sec-desc" data-i18n="workDesc">Click any card to view project details, responsibilities, and outcomes.</p>
+        </div>
+        <div class="filter-bar" role="tablist" id="caseFilterBar">
+          <button class="filter-btn active" onclick="filterCases('all', this)" data-i18n="fltAll">All (5)</button>
+          <button class="filter-btn" onclick="filterCases('product', this)" data-i18n="fltProduct">Product & Ops</button>
+          <button class="filter-btn" onclick="filterCases('fintech', this)" data-i18n="fltFintech">Finance & DID</button>
+          <button class="filter-btn" onclick="filterCases('community', this)" data-i18n="fltCommunity">Wellness & Training</button>
+        </div>
+      </div>
+      <div class="bento-grid" id="workBentoGrid"></div>
+    </section>
+
+    <!-- 02. AREAS OF EXPERTISE & COLLABORATION -->
+    <section id="services" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="servicesEyebrow">02 / AREAS OF EXPERTISE & COLLABORATION</div>
+          <h2 class="sec-title" data-spec="Heading / Expertise" data-i18n="servicesTitle">Areas where I can contribute and collaborate.</h2>
+          <p class="sec-desc" data-i18n="servicesDesc">A practical summary of my experience and the types of roles or projects I am open to contributing to.</p>
+        </div>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </section>
+
+    <!-- 03. PARALLEL DUAL-TRACK TIMELINE -->
+    <section id="journey" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="journeyEyebrow">03 / PARALLEL DUAL-TRACK TIMELINE</div>
+          <h2 class="sec-title" data-spec="Heading / Career Journey" data-i18n="journeyTitle">Work Career alongside Self-Growth & Official Appointments.</h2>
+          <p class="sec-desc" data-i18n="journeyDesc">A clear side-by-side timeline of full-time roles alongside testing center operations, training, game development, and academic milestones.</p>
+        </div>
+      </div>
+
+      <div class="dual-tl-legend" id="dualTimelineLegend">
+        <div class="tl-col-head work-head">
+          <span class="tl-col-dot" style="background:var(--accent-sky); box-shadow:0 0 10px var(--accent-sky);"></span>
+          <span data-i18n="tlWorkHead">Work & Full-Time Career Track</span>
+        </div>
+        <div class="tl-spine-head" data-i18n="tlYearHead">YEAR</div>
+        <div class="tl-col-head growth-head">
+          <span class="tl-col-dot" style="background:var(--accent-pink-vivid); box-shadow:0 0 10px var(--accent-pink-vivid);"></span>
+          <span data-i18n="tlGrowthHead">Appointments, Side Projects & Community</span>
+        </div>
+      </div>
+
+      <div class="dual-tl-wrap" id="dualTimelineWrap" data-spec="Module / Parallel Dual-Track Timeline"></div>
+    </section>
+
+    <!-- 04. HONORS, AWARDS & COMPETITIONS -->
+    <section id="awards" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="awardsEyebrow">04 / HONORS, AWARDS & COMPETITIONS</div>
+          <h2 class="sec-title" data-spec="Heading / Honors & Awards" data-i18n="awardsTitle">Competitions, academic honors, and official appointments.</h2>
+          <p class="sec-desc" data-i18n="awardsDesc">Selected competition awards, academic recognition, and official national appointments earned across technology and wellness.</p>
+        </div>
+        <a href="https://www.linkedin.com/in/ayittik/details/certifications/" target="_blank" rel="noopener" class="ext-link-pill" data-i18n="awardsMoreLink">Full Certifications on LinkedIn ↗</a>
+      </div>
+      <div class="bento-grid" id="awardsBentoGrid"></div>
+    </section>
+
+    <!-- 05. DEDICATED GAME DEVELOPMENT SECTION -->
+    <section id="games" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="gamesEyebrow">05 / GAME DEVELOPMENT & INTERACTIVE LAB</div>
+          <h2 class="sec-title" data-spec="Heading / Game Development" data-i18n="gamesTitle">Games Currently in Development (3 Active Titles).</h2>
+          <p class="sec-desc" data-i18n="gamesDesc">Currently developing 3 independent game projects using modern technologies alongside AI-assisted workflows: Fill a Word (Thai Edition), Tiny Paw Island, and Forgotten Island.</p>
+        </div>
+        <a href="https://www.linkedin.com/in/ayittik/" target="_blank" rel="noopener" class="ext-link-pill" data-i18n="gamesFollowLink">Latest Updates on LinkedIn ↗</a>
+      </div>
+      <div class="bento-grid" id="gamesBentoGrid"></div>
+    </section>
+
+    <!-- 06. EVENTS, TRAINING & ACTIVITIES -->
+    <section id="events" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="eventsEyebrow">06 / EVENTS, TRAINING & ACTIVITIES</div>
+          <h2 class="sec-title" data-spec="Heading / Events Gallery" data-i18n="eventsTitle">Industry work, trainings, esports, seminars, campus & volunteer highlights.</h2>
+          <p class="sec-desc" data-i18n="eventsDesc">Highlights across industry projects, DSD workshops, esports staffing, public-sector seminars, university leadership, MV production, and volunteer camps.</p>
+        </div>
+        <div class="filter-bar" role="tablist">
+          <button class="filter-btn active" onclick="filterEvents('all', this)" data-i18n="evAll">All</button>
+          <button class="filter-btn" onclick="filterEvents('industry', this)" data-i18n="evIndustry">Industry</button>
+          <button class="filter-btn" onclick="filterEvents('training', this)" data-i18n="evTrain">Training & Speaking</button>
+          <button class="filter-btn" onclick="filterEvents('esport', this)" data-i18n="evEsport">Esport</button>
+          <button class="filter-btn" onclick="filterEvents('seminar', this)" data-i18n="evSeminar">Seminars</button>
+          <button class="filter-btn" onclick="filterEvents('university', this)" data-i18n="evUniv">University</button>
+          <button class="filter-btn" onclick="filterEvents('mv', this)" data-i18n="evMV">Entertainment</button>
+          <button class="filter-btn" onclick="filterEvents('volunteer', this)" data-i18n="evVolunteer">Volunteer</button>
+        </div>
+      </div>
+
+      <div style="margin-bottom:1.25rem; display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="https://www.linkedin.com/in/ayittik/details/certifications/" target="_blank" rel="noopener" class="ext-link-pill" style="border-color:rgba(253,230,138,0.38); color:#fde68a; background:rgba(251,191,36,0.1);" data-i18n="evOpenCerts">🏅 View All Licenses & Certifications on LinkedIn ↗</a>
+      </div>
+
+      <div class="event-grid" id="eventsGalleryGrid" data-spec="Grid / Events & Highlights"></div>
+    </section>
+
+    <!-- 07. ABOUT, EDUCATION & CREDENTIALS -->
+    <section id="about" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="aboutEyebrow">07 / ABOUT, EDUCATION & CREDENTIALS</div>
+          <h2 class="sec-title" data-spec="Heading / About & Education" data-i18n="aboutTitle">Curiosity about technology, carried into practice.</h2>
+        </div>
+      </div>
+      <div class="bento-grid" id="aboutGrid"></div>
+    </section>
+
+    <!-- 08. LINKEDIN RECOMMENDATIONS (BILINGUAL + DISCLAIMER) -->
+    <section id="endorsements" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="proofEyebrow">08 / LINKEDIN RECOMMENDATIONS</div>
+          <h2 class="sec-title" data-spec="Heading / Social Proof" data-i18n="proofTitle">What teammates and collaborators say.</h2>
+          <p class="sec-desc" data-i18n="proofDesc">Recommendations shared by former colleagues and professional connections on LinkedIn.</p>
+        </div>
+        <a href="https://www.linkedin.com/in/ayittik/details/recommendations/" target="_blank" rel="noopener" class="ext-link-pill" data-i18n="proofViewLinkedIn">View Originals on LinkedIn ↗</a>
+      </div>
+
+      <div id="recDisclaimerBox" class="rec-disclaimer" style="display:none;">
+        <span data-i18n="recDisclaimerText">หมายเหตุ: ข้อความคำแนะนำด้านล่างแปลเป็นภาษาไทยเพื่อให้สอดคล้องกับภาษาของหน้าเว็บ โดยต้นฉบับทั้งหมดเป็นภาษาอังกฤษที่เพื่อนร่วมงานเขียนไว้บน LinkedIn</span>
+        <a href="https://www.linkedin.com/in/ayittik/details/recommendations/" target="_blank" rel="noopener" style="color:#fde68a; font-family:var(--font-mono); font-size:0.74rem; text-decoration:underline;">อ่านต้นฉบับบน LinkedIn ↗</a>
+      </div>
+
+      <div class="bento-grid" id="recommendationsGrid"></div>
+    </section>
+
+    <!-- 09. ASK KATHY'S AI -->
+    <section id="ask-ai" class="section-block">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" data-i18n="aiEyebrow">08 / TALK TO KATHY'S MIND</div>
+          <h2 class="sec-title" data-spec="Heading / Ask Kathy AI" data-i18n="aiTitle">Chat with Kathy's AI, then hand off directly to me.</h2>
+          <p class="sec-desc" data-i18n="aiDesc">Ask about my work experience, Finema E-Cert & ETDA projects, 3 game projects, credentials, or recommendations, then click "Talk to the real Kathy" to email me directly.</p>
+        </div>
+      </div>
+
+      <div class="ai-panel" data-spec="Module / Conversational AI">
+        <div class="ai-top">
+          <div style="display:flex; align-items:center; gap:14px;">
+            <div style="width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg,var(--accent-primary),var(--accent-ice)); display:flex; align-items:center; justify-content:center; font-weight:800; font-family:var(--font-display); box-shadow:0 0 22px var(--accent-glow);">AI</div>
+            <div>
+              <div style="font-weight:700; font-size:1.02rem; color:#fff;" data-i18n="aiName">Kathy's Mind Assistant</div>
+              <div style="font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-bright);" data-i18n="aiStatus">● Grounded in verified career profile, Drive archive & LinkedIn</div>
+            </div>
+          </div>
+          <button id="handoffBtn" class="btn-primary-glow" style="padding:9px 18px; font-size:0.84rem;">
+            <span data-i18n="aiHandoffBtn">✉ Talk to the real Kathy</span>
+          </button>
+        </div>
+
+        <div id="aiLog" class="ai-log"></div>
+        <div class="prompt-chips" id="promptChips"></div>
+
+        <form class="ai-form" onsubmit="event.preventDefault(); handleUserQuery();">
+          <input id="aiInput" class="ai-input" type="text" placeholder="Ask about Kathy's experience, games, E-Cert, or credentials...">
+          <button type="submit" class="btn-primary-glow" style="padding:10px 22px; border-radius:var(--radius-md);" data-i18n="aiSend">Send</button>
+        </form>
+      </div>
+
+      <div class="closing-cta" data-spec="CTA / Direct Closing">
+        <div class="eyebrow" style="margin-bottom:0.7rem;" data-i18n="ctaEyebrow">DIRECT CONVERSATION</div>
+        <h3 style="font-family:var(--font-display); font-size:clamp(1.4rem, 3vw, 2.15rem); font-weight:700; margin-bottom:0.7rem;" data-i18n="ctaTitle">Let's start with a conversation.</h3>
+        <p style="color:var(--ink-secondary); max-width:560px; margin:0 auto 1.6rem;" data-i18n="ctaDesc">Whether it's a Product Owner, Business Analyst, Game Dev, or Training opportunity, feel free to reach out to Kathy directly.</p>
+        <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+          <button onclick="openContactModal(true)" class="btn-primary-glow" data-i18n="ctaBtn">Talk to Kathy directly</button>
+          <a href="https://www.linkedin.com/in/ayittik/" target="_blank" rel="noopener" class="btn-ghost">LinkedIn Profile ↗</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer data-spec="Footer / Global">
+    <div class="footer-inner">
+      <div>
+        <div style="font-family:var(--font-display); font-weight:700; color:#fff;">Kittiya Asaisart (Kathy)</div>
+        <div style="font-size:0.82rem; color:var(--ink-secondary);" data-i18n="footerRole">Bangkok, Thailand · Product & Project Management · Generative AI Examiner</div>
+      </div>
+      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+        <a href="mailto:kt.bkkwork@gmail.com" class="tech-tag" style="text-decoration:none; color:#e9e6ff;">kt.bkkwork@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ayittik/" target="_blank" rel="noopener" class="tech-tag" style="text-decoration:none; color:var(--accent-bright);">linkedin.com/in/ayittik ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div id="caseModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeCaseModal()" aria-label="Close">&times;</button>
+      <div id="caseModalContent"></div>
+    </div>
+  </div>
+
+  <!-- TALK TO REAL KATHY MODAL -->
+  <div id="contactModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:560px;">
+      <button class="modal-close" onclick="closeContactModal()" aria-label="Close">&times;</button>
+      <div class="eyebrow" style="margin-bottom:6px;" data-i18n="modalEyebrow">DIRECT HANDOFF</div>
+      <h3 style="font-family:var(--font-display); font-size:1.5rem; font-weight:700; margin-bottom:0.4rem;" data-i18n="modalTitle">Talk to the real Kathy</h3>
+      <p style="font-size:0.88rem; color:var(--ink-secondary); margin-bottom:1.15rem;" data-i18n="modalDesc">Reach out directly via email or LinkedIn. If you chatted with my AI, your conversation summary is ready to attach below.</p>
+
+      <div id="handoffSummaryWrap" style="display:none;">
+        <div style="font-family:var(--font-mono); font-size:0.7rem; color:var(--accent-bright);" data-i18n="modalContextLbl">CONVERSATION CONTEXT TO ATTACH:</div>
+        <div id="handoffSummaryText" class="handoff-box"></div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:1.15rem;">
+          <a id="mailtoWithContext" href="mailto:kt.bkkwork@gmail.com" class="btn-primary-glow" style="padding:9px 16px; font-size:0.82rem;" data-i18n="modalEmailBtn">✉ Open Email with Context</a>
+          <button id="copyHandoffBtn" class="btn-ghost" style="padding:9px 14px; font-size:0.8rem;" data-i18n="modalCopyBtn">Copy Summary</button>
+        </div>
+      </div>
+
+      <a href="mailto:kt.bkkwork@gmail.com" class="contact-card-link">
+        <span style="font-size:1.15rem;">📧</span>
+        <div><div style="font-weight:600; font-size:0.9rem;">Direct Email</div><div style="font-size:0.8rem; color:var(--ink-secondary);">kt.bkkwork@gmail.com</div></div>
+      </a>
+      <a href="https://www.linkedin.com/in/ayittik/" target="_blank" rel="noopener" class="contact-card-link">
+        <span style="font-size:1.15rem;">💼</span>
+        <div><div style="font-weight:600; font-size:0.9rem;">LinkedIn (Most Updated)</div><div style="font-size:0.8rem; color:var(--ink-secondary);">linkedin.com/in/ayittik</div></div>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       1. BILINGUAL DICTIONARY (EN DEFAULT + NATURAL THAI WITH TECH TERMS IN EN)
+       ========================================================================= */
+    let currentLang = 'en';
+
+    const UI_COPY = {
+      en: {
+        gateEyebrow: 'INTERACTIVE PORTFOLIO · KITTIYA ASAISART (KATHY)',
+        gateTitle: 'A career shaped by technology, product thinking, and continuous learning.',
+        gateSub: 'Explore my interactive 3D Saturn universe, case studies, game projects, awards, and career timeline.',
+        gateEnter: 'Step inside',
+        navMind: 'Overview', navWork: 'Work', navServices: 'Expertise', navJourney: 'Experience', navAwards: 'Awards', navGames: 'Games', navEvents: 'Events', navEdu: 'Education', navProof: 'Proof', navAI: 'Ask AI', navTalk: 'Talk to Kathy',
+        heroKicker: '● WORLD 01 · SATURN MIND UNIVERSE',
+        heroH1: 'Connecting technology, product thinking, and real-world work.',
+        heroLead: '<strong>Kittiya Asaisart (Kathy)</strong> · Product & Project Management, Technology & Business Operations, Independent Game Development, and National Skill Standard Testing Examiner (Generative AI Level 2).',
+        formSaturn: 'Saturn', formRing: 'Starlight Ring', formWave: 'Aurora Wave',
+        btnExplore2D: '☰ Explore List (2D)', btnReplayIntro: '↺ Intro',
+        mindHint: 'Drag to orbit Saturn · Tap a moon to explore',
+        listEyebrow: 'ACCESSIBLE 2D MODE · ALL 7 MOONS', listTitle: 'Explore Kathy\'s Universe', btnBack3D: '✕ Back to 3D',
+        workEyebrow: '01 / SELECTED WORK & CASE STUDIES',
+        workTitle: 'Hands-on projects across product, tech, and operations.',
+        workDesc: 'Click any card to view project details, responsibilities, and outcomes.',
+        fltAll: 'All (5)', fltProduct: 'Product & Ops', fltFintech: 'Finance & DID', fltCommunity: 'Wellness & Training',
+        readFullCase: 'Read details →', openCaseStudy: 'Open Project Details', viewTimeline: 'View Experience Timeline', viewGames: 'View Game Projects',
+        servicesEyebrow: '02 / AREAS OF EXPERTISE & COLLABORATION',
+        servicesTitle: 'Areas where I can contribute and collaborate.',
+        servicesDesc: 'A practical summary of my experience and the types of roles or projects I am open to contributing to.',
+        journeyEyebrow: '03 / PARALLEL DUAL-TRACK TIMELINE',
+        journeyTitle: 'Work Career alongside Self-Growth & Official Appointments.',
+        journeyDesc: 'A clear side-by-side timeline of full-time roles alongside testing center operations, training, game development, and academic milestones.',
+        tlWorkHead: 'Work & Full-Time Career Track', tlYearHead: 'YEAR', tlGrowthHead: 'Appointments, Side Projects & Community',
+        tlBadgeWork: 'WORK CAREER', tlBadgeGrowth: 'SIDE PROJECTS', tlBadgeAward: 'APPOINTMENTS & EDU',
+        awardsEyebrow: '04 / HONORS, AWARDS & COMPETITIONS',
+        awardsTitle: 'Competitions, academic honors, and official appointments.',
+        awardsDesc: 'Selected competition awards, academic recognition, and official national appointments earned across technology and wellness.',
+        awardsMoreLink: 'Full Certifications on LinkedIn ↗',
+        gamesEyebrow: '05 / GAME DEVELOPMENT & INTERACTIVE LAB',
+        gamesTitle: 'Games Currently in Development (3 Active Titles).',
+        gamesDesc: 'Currently developing 3 independent game projects using modern technologies alongside AI-assisted workflows: Fill a Word (Thai Edition), Tiny Paw Island, and Forgotten Island.',
+        gamesFollowLink: 'Latest Updates on LinkedIn ↗',
+        eventsEyebrow: '06 / EVENTS, TRAINING & ACTIVITIES',
+        eventsTitle: 'Industry work, trainings, esports, seminars, campus & volunteer highlights.',
+        eventsDesc: 'Highlights across industry projects, DSD workshops, esports staffing, public-sector seminars, university leadership, MV production, and volunteer camps.',
+        evAll: 'All', evIndustry: 'Industry', evTrain: 'Training & Speaking', evEsport: 'Esport', evSeminar: 'Seminars', evUniv: 'University', evMV: 'Entertainment', evVolunteer: 'Volunteer',
+        evOpenCerts: '🏅 View All Licenses & Certifications on LinkedIn ↗',
+        aboutEyebrow: '07 / ABOUT, EDUCATION & CREDENTIALS',
+        aboutTitle: 'Curiosity about technology, carried into practice.',
+        proofEyebrow: '08 / LINKEDIN RECOMMENDATIONS',
+        proofTitle: 'What teammates and collaborators say.',
+        proofDesc: 'Recommendations shared by former colleagues and professional connections on LinkedIn.',
+        proofViewLinkedIn: 'View Originals on LinkedIn ↗',
+        recDisclaimerText: 'Note: All recommendations below are shown in their original English from LinkedIn.',
+        aiEyebrow: '09 / TALK TO KATHY\'S MIND',
+        aiTitle: 'Chat with Kathy\'s AI, then hand off directly to me.',
+        aiDesc: 'Ask about my work experience, AIS RSP project, Finema E-Cert & ETDA, 3 game titles, awards, or recommendations, then click "Talk to the real Kathy" to email me directly.',
+        aiName: 'Kathy\'s Mind Assistant',
+        aiStatus: '● Grounded in verified career profile & LinkedIn',
+        aiHandoffBtn: '✉ Talk to the real Kathy',
+        aiPlaceholder: 'Ask about Kathy\'s experience, games, awards, or credentials...',
+        aiSend: 'Send',
+        aiWelcome: 'Hi! I\'m <strong>Kathy\'s Mind Assistant</strong>. Ask me anything about Kittiya\'s experience across Wansida Clinic, Wansida Skill Standard Testing Center, Cfx.re Game Admin, HODCOT (AIS RSP), Rabbit Finance, Finema (Verifined, E-Cert, ETDA), Efficient dot GURU, Penguin Digital, DCS, her 3 games in development, or her LinkedIn recommendations.<br><br>Pick a topic below or type your question. When ready, click <strong>"Talk to the real Kathy"</strong> to email her with our chat summary attached.',
+        ctaEyebrow: 'DIRECT CONVERSATION', ctaTitle: 'Let\'s start with a conversation.',
+        ctaDesc: 'Whether it\'s a Product Owner, Business Analyst, Game Dev, or Training opportunity, feel free to reach out to Kathy directly.',
+        ctaBtn: 'Talk to Kathy directly',
+        footerRole: 'Bangkok, Thailand · Product & Project Management · Generative AI Examiner',
+        modalEyebrow: 'DIRECT HANDOFF', modalTitle: 'Talk to the real Kathy',
+        modalDesc: 'Reach out directly via email or LinkedIn. If you chatted with my AI, your conversation summary is ready to attach below.',
+        modalContextLbl: 'CONVERSATION CONTEXT TO ATTACH:', modalEmailBtn: '✉ Open Email with Context', modalCopyBtn: 'Copy Summary',
+        lblProblem: 'CONTEXT', lblAction: 'ROLE & WORK', lblResult: 'OUTCOME',
+        modalChallenge: '01 · CONTEXT & NEED', modalBuilt: '02 · WHAT KATHY DID', modalOutcome: '03 · RESULT & TAKEAWAY',
+        modalDiscuss: 'Discuss a similar project', modalAskAI: 'Ask Kathy\'s AI about this'
+      },
+      th: {
+        gateEyebrow: 'พอร์ตโฟลิโอแบบอินเทอร์แอกทีฟ · กฤตติยา อาศัยศาสน์ (เคธ / KATHY)',
+        gateTitle: 'เส้นทางการทำงานที่เติบโตจากเทคโนโลยี การคิดเชิง Product และการเรียนรู้อย่างต่อเนื่อง',
+        gateSub: 'สำรวจจักรวาลดาวเสาร์ 3 มิติ ผลงาน โปรเจกต์เกม รางวัล และเส้นทางประสบการณ์การทำงาน',
+        gateEnter: 'เข้าชมพอร์ตโฟลิโอ',
+        navMind: 'ภาพรวม', navWork: 'ผลงาน', navServices: 'ความเชี่ยวชาญ', navJourney: 'ประสบการณ์', navAwards: 'รางวัล', navGames: 'โปรเจกต์เกม', navEvents: 'กิจกรรม', navEdu: 'การศึกษา', navProof: 'คำแนะนำ', navAI: 'ถาม AI', navTalk: 'ติดต่อเคธ',
+        heroKicker: '● โซน 01 · SATURN MIND UNIVERSE',
+        heroH1: 'เชื่อมโยง Technology, Product Thinking และการทำงานจริงเข้าด้วยกัน',
+        heroLead: '<strong>กฤตติยา อาศัยศาสน์ (เคธ)</strong> · ผู้มีประสบการณ์ด้าน Product & Project Management, Technology & Business Operations, การพัฒนาเกมอิสระ และผู้ทดสอบมาตรฐานฝีมือแรงงาน สาขา Generative AI ระดับ 2',
+        formSaturn: 'ดาวเสาร์', formRing: 'วงแหวนดาว', formWave: 'คลื่นแสง',
+        btnExplore2D: '☰ ดูแบบรายการ (2D)', btnReplayIntro: '↺ หน้าเปิด',
+        mindHint: 'ลากหมุนดาวเสาร์ได้ · กดที่ดวงจันทร์เพื่อดูรายละเอียด',
+        listEyebrow: 'โหมดรายการ · ครบทั้ง 7 มิติ', listTitle: 'สำรวจเส้นทางและความเชี่ยวชาญของเคธ', btnBack3D: '✕ กลับสู่โหมด 3D',
+        workEyebrow: '01 / ผลงานและโปรเจกต์ที่รับผิดชอบ',
+        workTitle: 'ประสบการณ์การทำงานจริงทั้งฝั่ง Product, Technology และ Operations',
+        workDesc: 'คลิกที่การ์ดแต่ละโปรเจกต์เพื่อดูรายละเอียด บริบทการทำงาน บทบาท และผลลัพธ์',
+        fltAll: 'ทั้งหมด (5)', fltProduct: 'Product & Ops', fltFintech: 'Finance & DID', fltCommunity: 'Wellness & Training',
+        readFullCase: 'ดูรายละเอียด →', openCaseStudy: 'เปิดดูรายละเอียดโปรเจกต์', viewTimeline: 'ดูไทม์ไลน์ประสบการณ์', viewGames: 'ดูโปรเจกต์เกมที่กำลังพัฒนา',
+        servicesEyebrow: '02 / AREAS OF EXPERTISE & COLLABORATION',
+        servicesTitle: 'ขอบเขตความเชี่ยวชาญและแนวทางการร่วมงาน',
+        servicesDesc: 'สรุปด้านที่มีประสบการณ์ตรงและรูปแบบงานที่สามารถร่วมพัฒนาหรือสนับสนุนทีมได้',
+        journeyEyebrow: '03 / ไทม์ไลน์คู่ขนาน (งานประจำ × บทบาทและการพัฒนาควบคู่)',
+        journeyTitle: 'เส้นทางงานประจำ ควบคู่กับการบริหารศูนย์ทดสอบฯ งานสอน และการพัฒนาตนเอง',
+        journeyDesc: 'แสดงภาพรวมการทำงานประจำในแต่ละช่วงปี ควบคู่กับบทบาทในศูนย์ทดสอบมาตรฐานฝีมือแรงงาน งานวิทยากร โปรเจกต์เกม และกิจกรรมพัฒนาตนเอง',
+        tlWorkHead: 'เส้นทางงานประจำ (Work & Full-Time)', tlYearHead: 'ปี', tlGrowthHead: 'บทบาทเพิ่มเติม, โปรเจกต์ส่วนตัว & การศึกษา',
+        tlBadgeWork: 'งานประจำ', tlBadgeGrowth: 'โปรเจกต์ควบคู่', tlBadgeAward: 'การแต่งตั้ง & การศึกษา',
+        awardsEyebrow: '04 / รางวัล เกียรติประวัติ และการแข่งขัน',
+        awardsTitle: 'รางวัลจากการแข่งขัน เกียรติประวัติด้านการศึกษา และการแต่งตั้งอย่างเป็นทางการ',
+        awardsDesc: 'รวบรวมรางวัลด้านวิชาการ การแข่งขัน และการแต่งตั้งในระดับประเทศทั้งด้านเทคโนโลยีและวิชาชีพสุขภาพ',
+        awardsMoreLink: 'ดูวุฒิบัตรทั้งหมดบน LinkedIn ↗',
+        gamesEyebrow: '05 / GAME DEVELOPMENT & INTERACTIVE LAB',
+        gamesTitle: 'โปรเจกต์เกมที่อยู่ภายใต้การพัฒนา (3 เกม)',
+        gamesDesc: 'ปัจจุบันอยู่ระหว่างการพัฒนาเกมอิสระ 3 โปรเจกต์ ได้แก่ Fill a Word (Thai Edition), Tiny Paw Island และ Forgotten Island โดยนำเทคโนโลยีที่หลากหลายมาประยุกต์ใช้ควบคู่กับเทคโนโลยี AI',
+        gamesFollowLink: 'ติดตามอัปเดตล่าสุดบน LinkedIn ↗',
+        eventsEyebrow: '06 / กิจกรรม งานสัมมนา และงานอบรม',
+        eventsTitle: 'อุตสาหกรรม งานวิทยากร อีสปอร์ต สัมมนา มหาวิทยาลัย งานด้านความบันเทิง และงานอาสา',
+        eventsDesc: 'ภาพรวมกิจกรรมจริงที่เข้าร่วมและมีส่วนร่วม ทั้งงานในอุตสาหกรรม งานอบรมกรมพัฒนาฝีมือแรงงาน อีสปอร์ต งานสัมมนา กิจกรรมมหาวิทยาลัย งานด้านความบันเทิง และค่ายอาสา',
+        evAll: 'ทั้งหมด', evIndustry: 'อุตสาหกรรม', evTrain: 'งานวิทยากร & อบรม', evEsport: 'อีสปอร์ต', evSeminar: 'สัมมนา', evUniv: 'มหาวิทยาลัย', evMV: 'งานด้านความบันเทิง', evVolunteer: 'อาสา',
+        evOpenCerts: '🏅 ดูใบรับรองและวุฒิบัตรทั้งหมดบน LinkedIn ↗',
+        aboutEyebrow: '07 / เกี่ยวกับเคธ การศึกษา และคุณวุฒิ',
+        aboutTitle: 'ความสนใจด้านเทคโนโลยีตั้งแต่เยาว์วัย ที่ต่อยอดสู่การทำงานจริง',
+        proofEyebrow: '08 / LINKEDIN RECOMMENDATIONS',
+        proofTitle: 'คำแนะนำจากเพื่อนร่วมงานและผู้ที่เคยร่วมงาน',
+        proofDesc: 'คำรับรองจากเพื่อนร่วมงานและผู้ร่วมโปรเจกต์ที่เผยแพร่ผ่าน LinkedIn',
+        proofViewLinkedIn: 'ดูต้นฉบับบน LinkedIn ↗',
+        recDisclaimerText: 'หมายเหตุ: ข้อความคำแนะนำด้านล่างแปลเป็นภาษาไทยเพื่อให้สอดคล้องกับภาษาของหน้าเว็บ โดยต้นฉบับทั้งหมดเป็นภาษาอังกฤษที่เพื่อนร่วมงานเขียนไว้บน LinkedIn',
+        aiEyebrow: '09 / พูดคุยกับผู้ช่วยข้อมูลของเคธ',
+        aiTitle: 'สอบถามข้อมูลเกี่ยวกับประสบการณ์และผลงานของเคธ',
+        aiDesc: 'สอบถามข้อมูลเกี่ยวกับประสบการณ์ทำงาน โครงการ AIS RSP, Finema E-Cert / ETDA โปรเจกต์เกม 3 เกม หรือรางวัลที่ได้รับ และกด "ติดต่อเคธโดยตรง" เพื่อส่งสรุปไปยังอีเมลได้ทันที',
+        aiName: 'ผู้ช่วยข้อมูลของเคธ',
+        aiStatus: '● อ้างอิงจากประวัติการทำงานจริงและข้อมูลบน LinkedIn',
+        aiHandoffBtn: '✉ ติดต่อเคธโดยตรง',
+        aiPlaceholder: 'พิมพ์คำถามที่ต้องการทราบ เช่น โปรเจกต์เกมที่กำลังพัฒนา หรือผลงานที่ Finema',
+        aiSend: 'ส่งคำถาม',
+        aiWelcome: 'สวัสดีค่ะ ยินดีต้อนรับสู่ <strong>ผู้ช่วยข้อมูลของเคธ</strong> สามารถเลือกหัวข้อด้านล่างหรือพิมพ์คำถามที่สนใจได้เลยค่ะ',
+        ctaEyebrow: 'ช่องทางติดต่อโดยตรง', ctaTitle: 'ยินดีรับฟังและพูดคุยเกี่ยวกับโอกาสร่วมงาน',
+        ctaDesc: 'ไม่ว่าจะเป็นบทบาท Product Owner, Business Analyst, งานด้าน Game Development หรืองานวิทยากร สามารถติดต่อพูดคุยกับเคธได้โดยตรง',
+        ctaBtn: 'ติดต่อเคธโดยตรง',
+        footerRole: 'กรุงเทพฯ · Product & Project Management · ผู้ทดสอบมาตรฐานฝีมือแรงงาน Generative AI',
+        modalEyebrow: 'ติดต่อโดยตรง', modalTitle: 'ติดต่อเคธโดยตรง',
+        modalDesc: 'เลือกช่องทางการติดต่อที่สะดวกผ่านอีเมลหรือ LinkedIn หากมีการสอบถามข้อมูลค้างไว้ ระบบได้จัดเตรียมสรุปสำหรับแนบไปกับอีเมลให้เรียบร้อยแล้ว',
+        modalContextLbl: 'สรุปหัวข้อที่สอบถามไว้ (พร้อมแนบไปในอีเมล):', modalEmailBtn: '✉ เปิดอีเมลพร้อมแนบสรุป', modalCopyBtn: 'คัดลอกข้อความ',
+        lblProblem: 'บริบทงาน', lblAction: 'บทบาทและสิ่งที่ทำ', lblResult: 'ผลลัพธ์',
+        modalChallenge: '01 · บริบทและโจทย์ของงาน', modalBuilt: '02 · บทบาทและสิ่งที่รับผิดชอบ', modalOutcome: '03 · ผลลัพธ์และสิ่งที่ได้รับ',
+        modalDiscuss: 'พูดคุยเกี่ยวกับงานลักษณะนี้', modalAskAI: 'สอบถามข้อมูลเพิ่มเติม'
+      }
+    };
+
+    const MIND_NODES = [
+      {
+        id: 'about-me', color: '#8470FF', targetSection: 'about',
+        en: {
+          category: '01 · IDENTITY & ROOTS', title: 'About Me', short: 'About Me',
+          desc: 'Curiosity about computers since age 3, admitted to IT KMITL via Quota (Science Talent Type 2), and grew into a hybrid professional connecting technology, product thinking, and business operations.',
+          chips: ['IT KMITL (Quota)', 'Tech + Product Hybrid', 'Continuous Learner'],
+          cta: 'Go to About & Education'
+        },
+        th: {
+          category: '01 · ตัวตนและจุดเริ่มต้น', title: 'About Me', short: 'About Me',
+          desc: 'มีความสนใจด้านคอมพิวเตอร์มาตั้งแต่วัยเด็ก เข้าศึกษาคณะเทคโนโลยีสารสนเทศ สจล. ผ่านรอบโควต้าความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2 และพัฒนาสายงานในฐานะผู้เชื่อมโยงระหว่าง Technology และ Product',
+          chips: ['IT สจล. (รอบโควต้า)', 'Tech + Product Hybrid', 'การเรียนรู้อย่างต่อเนื่อง'],
+          cta: 'ดูประวัติและการศึกษา'
+        }
+      },
+      {
+        id: 'product-ba', color: '#7DD3FC', targetSection: 'work',
+        en: {
+          category: '02 · PRODUCT & ANALYSIS', title: 'Product & BA', short: 'Product & BA',
+          desc: 'Hands-on Product Owner, Business Analyst, and Project Coordinator experience across Finema (public & private clients: Verifined, E-Cert, ETDA), Rabbit Finance, Efficient dot GURU, HODCOT (AIS RSP), and Wansida Clinic.',
+          chips: ['Finema & ETDA', 'Rabbit Finance', 'AIS RSP', 'Wansida Clinic'],
+          cta: 'Explore Work & Case Studies'
+        },
+        th: {
+          category: '02 · PRODUCT & BA', title: 'Product & BA', short: 'Product & BA',
+          desc: 'ประสบการณ์ทำงานจริงในบทบาท Product Owner, Business Analyst และ Project Coordinator ทั้งที่ Finema (ลูกค้าภาครัฐและเอกชน), Rabbit Finance, Efficient dot GURU, โครงการ AIS RSP และ Wansida Clinic',
+          chips: ['Finema & ETDA', 'Rabbit Finance', 'AIS RSP', 'Wansida Clinic'],
+          cta: 'ดูผลงานและ Case Studies'
+        }
+      },
+      {
+        id: 'game-dev', color: '#FDE68A', targetSection: 'games',
+        en: {
+          category: '03 · INTERACTIVE & GAMES', title: 'Game Dev', short: 'Game Dev',
+          desc: 'Developing 3 active game titles (Fill a Word: Thai Edition, Tiny Paw Island, Forgotten Island) using modern technologies alongside AI, backed by full-time experience as a Video Game Administrator & Community Manager.',
+          chips: ['Fill a Word (TH)', 'Tiny Paw Island', 'Forgotten Island'],
+          cta: 'Explore Game Projects'
+        },
+        th: {
+          category: '03 · GAME DEVELOPMENT', title: 'Game Dev', short: 'Game Dev',
+          desc: 'ปัจจุบันมีเกมที่อยู่ภายใต้การพัฒนา 3 เกม ได้แก่ Fill a Word (Thai Edition), Tiny Paw Island และ Forgotten Island โดยนำเทคโนโลยีต่างๆ มาใช้ควบคู่กับ AI พร้อมประสบการณ์ทำงานประจำในอุตสาหกรรมเกม',
+          chips: ['Fill a Word (TH)', 'Tiny Paw Island', 'Forgotten Island'],
+          cta: 'ดูโปรเจกต์เกมที่กำลังพัฒนา'
+        }
+      },
+      {
+        id: 'tech-security', color: '#F472B6', targetSection: 'journey',
+        en: {
+          category: '04 · ENGINEERING ROOTS', title: 'Tech & Security', short: 'Tech & Security',
+          desc: 'Practical foundations in Network & Systems (Wireless Positioning RSSI & ED), Security Engineer Internship at Datapro Computer Systems (DCS), and Full-Stack Development at Penguin Digital & Efficient dot GURU.',
+          chips: ['Network & Systems', 'DCS Security Intern', 'Full-Stack Dev'],
+          cta: 'View Experience Timeline'
+        },
+        th: {
+          category: '04 · พื้นฐานสายเทค & เน็ตเวิร์ก', title: 'Tech & Security', short: 'Tech & Security',
+          desc: 'พื้นฐานด้านระบบเครือข่ายจากแขนง Network & Systems (สจล.), ประสบการณ์ฝึกงาน Security Engineer ที่ Datapro Computer Systems (DCS) และงานพัฒนา Full-Stack ที่ Penguin Digital กับ Efficient dot GURU',
+          chips: ['Network & Systems', 'DCS Security', 'Full-Stack Dev'],
+          cta: 'ดูไทม์ไลน์ประสบการณ์'
+        }
+      },
+      {
+        id: 'trainer-examiner', color: '#6EE7B7', targetSection: 'awards',
+        en: {
+          category: '05 · OFFICIAL APPOINTMENTS', title: 'Trainer & Examiner', short: 'Trainer & DSD',
+          desc: 'Appointed National Skill Standard Testing Examiner in 3 fields (Generative AI Level 2, Thai Massage Level 1-2, Western Spa Level 1), IT Officer & E-Testing Admin at Wansida Testing Center, and DSD External Trainer.',
+          chips: ['3 DSD Fields', 'E-Testing Admin', 'External Trainer'],
+          cta: 'View Awards & Appointments'
+        },
+        th: {
+          category: '05 · ผู้ทดสอบมาตรฐานฯ & วิทยากร', title: 'Trainer & Examiner', short: 'วิทยากร & กรมพัฒน์ฯ',
+          desc: 'ผู้ทดสอบมาตรฐานฝีมือแรงงาน 3 สาขา (Generative AI ระดับ 2, พนักงานนวดไทย ระดับ 1-2, สปาตะวันตก ระดับ 1), เจ้าหน้าที่สารสนเทศและผู้ดูแลระบบ E-Testing ศูนย์ทดสอบฯ วรรษิดา และวิทยากรบุคคลภายนอกกรมพัฒนาฝีมือแรงงาน',
+          chips: ['ผู้ทดสอบฯ 3 สาขา', 'E-Testing Admin', 'วิทยากรกรมพัฒน์ฯ'],
+          cta: 'ดูรางวัลและการแต่งตั้ง'
+        }
+      },
+      {
+        id: 'events-beyond', color: '#A598FF', targetSection: 'events',
+        en: {
+          category: '06 · EVENTS & COMMUNITY', title: 'Events & Beyond', short: 'Events & Beyond',
+          desc: 'Real-world involvement across ETDA Testbed seminars, provincial DSD training workshops, U-League Esport staffing, Inphonic Music Club, MV production, and rural school building volunteer camps.',
+          chips: ['ETDA Testbed', 'DSD Workshops', 'MV & Esport', 'Volunteer Camps'],
+          cta: 'Explore Events & Activities'
+        },
+        th: {
+          category: '06 · กิจกรรม & คอมมูนิตี้', title: 'Events & Beyond', short: 'Events & Beyond',
+          desc: 'ประสบการณ์ภาคสนามทั้งงานสัมมนา ETDA Testbed, งานอบรมและวิทยากรกรมพัฒนาฝีมือแรงงาน, สตาฟท์ U-League Esport, ประธานชมรมดนตรี Inphonic, เบื้องหลังการถ่ายทำ MV และค่ายอาสาสร้างโรงเรียน',
+          chips: ['ETDA Testbed', 'วิทยากรกรมพัฒน์ฯ', 'MV & Esport', 'ค่ายอาสา'],
+          cta: 'ดูกิจกรรมและงานอบรม'
+        }
+      },
+      {
+        id: 'recommendations', color: '#93B4FF', targetSection: 'endorsements',
+        en: {
+          category: '07 · ENDORSEMENTS', title: 'Recommendations', short: 'Recommendations',
+          desc: '6 verified LinkedIn recommendations from Product Owners, Software Engineers, and Entrepreneurs highlighting versatility, Agile ownership, and problem-solving energy.',
+          chips: ['6 Colleagues', 'Blockfint · ttb · Bitkub', 'Verified on LinkedIn'],
+          cta: 'Read Recommendations'
+        },
+        th: {
+          category: '07 · คำแนะนำจากเพื่อนร่วมงาน', title: 'Recommendations', short: 'คำแนะนำ',
+          desc: 'คำแนะนำจริงจากเพื่อนร่วมงานและผู้ร่วมโปรเจกต์ 6 ท่านบน LinkedIn ทั้งสาย Product Owner, Software Engineer และผู้ประกอบการ',
+          chips: ['เพื่อนร่วมงาน 6 ท่าน', 'Blockfint · ttb · Bitkub', 'ต้นฉบับบน LinkedIn'],
+          cta: 'อ่านคำแนะนำทั้งหมด'
+        }
+      }
+    ];
+
+    const CASE_STUDIES = [
+      {
+        key: 'wansida', span: 'span-8', category: 'product',
+        driveLink: null,
+        en: {
+          badge: 'TECHNOLOGY & BUSINESS OPERATIONS', period: 'FEB 2022 - PRESENT',
+          title: 'Wansida Clinic | Digital Booking Queue & Operations',
+          summary: 'Joined the family clinic to handle technology first, applying Product Owner skills and workflows to move away from paper-based queues, before expanding into both tech and business operations.',
+          problem: 'The clinic originally relied on a traditional paper-based queue system, creating an opportunity to make appointment booking clearer and more organized.',
+          action: [
+            'Applied Product Owner practices to identify operational needs, initiate the idea, and define clear requirements for a digital booking queue system.',
+            'Coordinated directly with the developer responsible for building the system and supported day-to-day usage at the clinic.',
+            'Later expanded into broader business operations, client coordination, training, and representing Wansida Clinic at technology and wellness seminars.'
+          ],
+          result: 'Brought a practical digital booking queue into daily use while keeping technology connected with business operations and external outreach.',
+          tags: ['Product Owner Practices', 'Requirements', 'Booking Queue System', 'Business Operations']
+        },
+        th: {
+          badge: 'TECHNOLOGY & BUSINESS OPERATIONS', period: 'ก.พ. 2022 - ปัจจุบัน',
+          title: 'Wansida Clinic | ระบบจองคิวดิจิทัล & Business Operations',
+          summary: 'เริ่มต้นจากการเข้ามาช่วยดูฝั่ง Tech ให้กิจการคลินิกของครอบครัว โดยใช้ทักษะและกระบวนการทำงานแบบ Product Owner พัฒนาระบบจองคิว ก่อนขยายมาดูแลทั้งฝั่ง Tech และ Business Operations ควบคู่กันค่ะ',
+          problem: 'ช่วงแรกคลินิกยังใช้วิธีจดคิวบนกระดาษแบบเดิม จึงมองเห็นโอกาสในการปรับระบบนัดหมายให้เป็นระเบียบและใช้งานสะดวกขึ้น',
+          action: [
+            'ใช้กระบวนการแบบ Product Owner ตั้งแต่จับโจทย์หน้างาน ริเริ่มไอเดีย และเขียน Requirements สำหรับระบบจองคิวดิจิทัล',
+            'ประสานงานกับ Developer ที่พัฒนาเว็บแอปพลิเคชัน และดูแลการใช้งานจริงภายในคลินิก',
+            'ต่อมาขยายความรับผิดชอบมาดูแลฝั่ง Business Operations ทั้งคุยลูกค้า ประสานงาน สอนงาน และเป็นตัวแทนคลินิกไปร่วมงานสัมมนาด้าน Technology และ Wellness'
+          ],
+          result: 'มีระบบจองคิวดิจิทัลใช้งานจริงในคลินิก และได้พัฒนาทักษะรอบด้านทั้งฝั่ง Tech และฝั่งการบริหารงานธุรกิจค่ะ',
+          tags: ['Product Owner Practices', 'Requirements', 'ระบบจองคิวดิจิทัล', 'Business Operations']
+        }
+      },
+      {
+        key: 'finema', span: 'span-6', category: 'fintech',
+        en: {
+          badge: 'BLOCKCHAIN · DID & E-CERT', period: 'JUL 2020 - MAR 2021',
+          title: 'Finema | Verifined e-KYC, E-Cert & Blockchain Products',
+          summary: 'My most technically intensive startup experience, working as Product Owner and Business Analyst across Finema\'s own Blockchain-based Digital Identity products (Verifined e-KYC, E-Cert) and client software projects.',
+          problem: 'Building Blockchain-based identity verification and electronic certificate (E-Cert) solutions required balancing strict security and compliance with practical usability for both enterprise and government clients.',
+          action: [
+            'Worked as PO and BA on Verifined (e-KYC & Decentralized Identity) and E-Cert solutions, coordinating requirements, backlog priorities, and development sprints.',
+            'Supported both in-house tech products and software-house projects (many through government e-bidding) to understand how product and project delivery differ.'
+          ],
+          result: 'Gained deep hands-on experience in Blockchain, Decentralized Identity, e-KYC, and E-Cert workflows across technical and public-sector contexts.',
+          tags: ['Blockchain', 'Verifined e-KYC', 'E-Cert', 'Decentralized ID', 'PO & BA']
+        },
+        th: {
+          badge: 'BLOCKCHAIN · DID & E-CERT', period: 'ก.ค. 2020 - มี.ค. 2021',
+          title: 'Finema | ระบบ Verifined e-KYC, E-Cert & Blockchain',
+          summary: 'เป็นที่ที่เคธได้สัมผัสงาน Tech และ Blockchain เข้มข้นที่สุดค่ะ ทำทั้งตำแหน่ง Product Owner และ Business Analyst ดูแลทั้งโปรดักต์ของบริษัทเอง (ระบบยืนยันตัวตน Verifined, ระบบ E-Cert) และงานพัฒนาซอฟต์แวร์ให้ลูกค้า',
+          problem: 'ระบบพิสูจน์ยืนยันตัวตนและใบรับรองอิเล็กทรอนิกส์ (E-Cert) บน Blockchain มีความซับซ้อนทั้งเรื่อง Security และมาตรฐานใช้งานจริงกับลูกค้าองค์กรและภาครัฐ',
+          action: [
+            'ดูแล Backlog, เก็บ Requirements และประสานงานทีมพัฒนาสำหรับผลิตภัณฑ์ Verifined (e-KYC / DID) และระบบ E-Cert',
+            'ทำงานครอบคลุมทั้งฝั่ง Product ของบริษัทเองและฝั่งรับพัฒนาซอฟต์แวร์ (ส่วนใหญ่เป็นงาน E-Bidding ภาครัฐ) ทำให้เห็นความต่างของงานทั้ง 2 แบบชัดเจน'
+          ],
+          result: 'ได้ประสบการณ์เชิงลึกด้าน Blockchain, Digital Identity, e-KYC และ E-Cert รวมถึงการทำงานร่วมกับทีม Developer ในสตาร์ทอัพสายเทคอย่างใกล้ชิดค่ะ',
+          tags: ['Blockchain', 'Verifined e-KYC', 'E-Cert', 'Decentralized ID', 'PO & BA']
+        }
+      },
+      {
+        key: 'finema-etda', span: 'span-6', category: 'product',
+        en: {
+          badge: 'PROJECT COORDINATION · PUBLIC SECTOR', period: 'JAN 2021 - MAR 2021',
+          title: 'Finema | ETDA Social Media Mobile Application & Testbed',
+          summary: 'Alongside PO & BA duties at Finema, coordinated delivery of a Social Media Mobile Application for ETDA from requirements to handover, and participated in ETDA Testbed on electronic documents for medical reimbursement.',
+          problem: 'A public-sector mobile app project required tight alignment between ETDA stakeholders, TOR documentation, outsourced developers, onsite training, and financial sign-offs.',
+          action: [
+            'Coordinated client meetings, gathered business requirements, prepared Terms of Reference (TOR), and designed application UX/UI and functional specs.',
+            'Worked with outsourced developers through planning, development, launch, and final handover.',
+            'Organized 2 onsite training sessions at ETDA (Admin Training & Developer Training) including venue, equipment, and live broadcast, and prepared project financial documents (billing, invoices, receipts) for executive approval.'
+          ],
+          result: 'Successfully coordinated the mobile application through launch, onsite training, and final handover to ETDA.',
+          tags: ['Project Coordinator', 'ETDA', 'ETDA Testbed', 'TOR & UX/UI', 'Client Handover']
+        },
+        th: {
+          badge: 'PROJECT COORDINATION · ภาครัฐ', period: 'ม.ค. 2021 - มี.ค. 2021',
+          title: 'Finema | โครงการ Mobile Application (ETDA) & ETDA Testbed',
+          summary: 'ช่วงท้ายที่ Finema ได้รับผิดชอบงาน Project Coordinator เพิ่มเติม สำหรับโครงการพัฒนา Social Media Mobile Application ให้ ETDA ตั้งแต่ต้นจนส่งมอบงาน รวมถึงร่วมงานสัมมนา ETDA Testbed ด้านเอกสารอิเล็กทรอนิกส์สำหรับกระบวนการเบิกค่ารักษาพยาบาลค่ะ',
+          problem: 'โครงการภาครัฐต้องประสานงานหลายส่วนให้ตรงตามกรอบ TOR ทั้งฝั่งลูกค้า ทีม Outsourced Developers การจัดอบรมหน้างาน และเอกสารการเงินโครงการ',
+          action: [
+            'ประสานประชุมกับลูกค้า เก็บ Business Requirements จัดทำ TOR, เอกสารโครงการ และออกแบบ UX/UI รวมถึง Functional Requirements',
+            'ประสานงานกับทีม Outsourced Developers ตั้งแต่ช่วงวางแผน พัฒนา เปิดใช้งาน จนถึงวันส่งมอบงานให้ลูกค้า',
+            'จัดอบรม Onsite ที่ ETDA 2 รอบ (Admin Training และ Developer Training) ดูแลสถานที่ อุปกรณ์ และ Live Broadcast รวมถึงเตรียมเอกสารการเงิน (วางบิล ใบแจ้งหนี้ ใบเสร็จ) เสนอผู้บริหารอนุมัติ'
+          ],
+          result: 'ประสานงานโครงการจนเปิดใช้งาน จัดอบรม และส่งมอบงานให้ ETDA ได้ครบถ้วนตามแผนค่ะ',
+          tags: ['Project Coordinator', 'ETDA', 'ETDA Testbed', 'TOR & UX/UI', 'Client Handover']
+        }
+      },
+      {
+        key: 'rabbit', span: 'span-6', category: 'fintech',
+        en: {
+          badge: 'FINANCE & INSURANCE', period: 'MAR 2021 - AUG 2021',
+          title: 'Rabbit Finance (now Rabbit Care) | Auto Insurance & Sales Tools',
+          summary: 'Product Owner at Rabbit Finance (later renamed Rabbit Care), working on auto-insurance products with Rabbit Care Broker Co., Ltd. alongside analytics, design, and engineering teams.',
+          problem: 'Leadership needed better visibility into nationwide sales performance, while sales reps and call-center staff needed smoother tools for call recording and note-taking.',
+          action: [
+            'Collaborated with stakeholders, analytics, design, engineering, and user enablement teams in an Agile environment.',
+            'Contributed to a backend executive dashboard for monitoring sales performance across Thailand.',
+            'Gathered requirements directly from insurance sales staff and call-center users to support streamlined call-recording and note-taking tools.'
+          ],
+          result: 'Helped connect front-line telesales needs with product requirements and supported executive sales monitoring.',
+          tags: ['Product Owner', 'Auto Insurance', 'Sales Dashboard', 'Call Center UX', 'Agile']
+        },
+        th: {
+          badge: 'การเงิน & ประกันภัย', period: 'มี.ค. 2021 - ส.ค. 2021',
+          title: 'Rabbit Finance (ปัจจุบันคือ Rabbit Care) | ระบบประกันรถยนต์ & Sales Tools',
+          summary: 'ทำงานในตำแหน่ง Product Owner ที่ Rabbit Finance (ภายหลังเปลี่ยนชื่อเป็น Rabbit Care) ดูแลผลิตภัณฑ์ประกันรถยนต์ร่วมกับ Rabbit Care Broker และประสานงานทีมข้ามสายงานค่ะ',
+          problem: 'ผู้บริหารต้องการติดตามยอดขายประกันได้สะดวกขึ้น ส่วนทีมขายและ Call Center ก็มีขั้นตอนการจดโน้ตและจัดการข้อมูลการโทรที่อยากให้คล่องตัวกว่าเดิม',
+          action: [
+            'ประสานงานกับทีม Business, Analytics, Design, Engineering และ User Enablement ในรูปแบบ Agile',
+            'มีส่วนร่วมในการพัฒนา Backend Dashboard ให้ผู้บริหารติดตามผลการขายทั่วประเทศ',
+            'ลงไปเก็บ Requirements จากพนักงานขายประกันและ Call Center โดยตรง เพื่อปรับปรุงเครื่องมือช่วยบันทึกการโทรและจดโน้ต'
+          ],
+          result: 'ช่วยเชื่อมโจทย์หน้างานของทีมขายให้กลายเป็นฟีเจอร์ที่ใช้งานได้จริง และสนับสนุนการติดตามยอดขายของผู้บริหารค่ะ',
+          tags: ['Product Owner', 'ประกันรถยนต์', 'Sales Dashboard', 'Call Center UX', 'Agile']
+        }
+      },
+      {
+        key: 'spa', span: 'span-6', category: 'community',
+        en: {
+          badge: 'IT & TRAINING SUPPORT · 12+ YRS', period: 'NOV 2014 - PRESENT',
+          title: 'Massage & Spa Club for Holistic Health Care',
+          summary: 'Long-term IT & Training support for Thai traditional medicine and spa therapy education, combining e-learning support, job placement coordination, and English instruction.',
+          problem: 'Learners needed dependable IT support for training and e-learning, practical English for international guests, and guidance into wellness careers.',
+          action: [
+            'Supported IT and technology infrastructure for in-person training courses and e-learning platforms.',
+            'Assisted with job placement coordination connecting graduates with wellness industry opportunities.',
+            'Taught English tailored for massage & spa professionals (starting at age 18), alongside photography, graphic design, and PR.'
+          ],
+          result: 'Helped learners build both practical and communication skills to create sustainable income in the wellness industry.',
+          tags: ['IT Support', 'E-Learning', 'English Instruction', 'Job Placement', 'PR & Design']
+        },
+        th: {
+          badge: 'งาน IT & งานสอน · กว่า 12 ปี', period: 'พ.ย. 2014 - ปัจจุบัน',
+          title: 'ชมรมอาชีพนวดและสปาเพื่อส่งเสริมสุขภาพแบบองค์รวม',
+          summary: 'ช่วยดูแลงานด้าน IT และการฝึกอบรมให้ชมรมฯ มาอย่างต่อเนื่องกว่า 12 ปี ทั้งระบบ E-Learning การประสานงานจัดหางาน และการสอนภาษาอังกฤษเฉพาะทางสายนวดและสปาค่ะ',
+          problem: 'ผู้เรียนสายอาชีพนวดและสปาต้องการระบบช่วยเรียนออนไลน์ที่ใช้ง่าย ทักษะภาษาอังกฤษสำหรับสื่อสารกับลูกค้าต่างชาติ และช่องทางต่อยอดสู่การทำงานจริง',
+          action: [
+            'ดูแลระบบ IT สำหรับการอบรมหน้างานและแพลตฟอร์ม E-Learning ของชมรมฯ',
+            'ช่วยประสานงานจัดหางาน (Job Placement) เชื่อมต่อผู้เรียนที่จบหลักสูตรกับสถานประกอบการ',
+            'สอนภาษาอังกฤษพื้นฐานสำหรับพนักงานนวดและสปา (เริ่มสอนตั้งแต่อายุ 18) รวมถึงช่วยถ่ายภาพ ทำโปสเตอร์ และประชาสัมพันธ์'
+          ],
+          result: 'ช่วยสนับสนุนผู้เรียนให้มีทั้งทักษะอาชีพและภาษาอังกฤษ เพื่อนำไปต่อยอดสร้างรายได้ในสายงานสุขภาพได้อย่างต่อเนื่องค่ะ',
+          tags: ['IT Support', 'E-Learning', 'สอนภาษาอังกฤษ', 'Job Placement', 'PR & Design']
+        }
+      }
+    ];
+
+    const GAME_PROJECTS = [
+      {
+        code: 'GAME 01 · IN DEVELOPMENT',
+        gradient: 'linear-gradient(135deg, rgba(132,112,255,0.34), rgba(125,211,252,0.18), rgba(12,13,27,0.92))',
+        icon: '🔤',
+        en: {
+          title: 'Fill a Word (Thai Edition)',
+          status: 'In Active Development',
+          desc: 'A Thai-language word puzzle game currently in development, focusing on engaging vocabulary mechanics, intuitive mobile-friendly UI, and combining modern development tools with AI-assisted workflows.',
+          tags: ['Word Puzzle', 'Thai Edition', 'Game Design', 'AI-Assisted Dev']
+        },
+        th: {
+          title: 'Fill a Word (Thai Edition)',
+          status: 'อยู่ระหว่างการพัฒนา',
+          desc: 'เกมปริศนาเติมคำภาษาไทยที่กำลังพัฒนา โดยเน้นการออกแบบระบบคำศัพท์ให้เล่นสนุก เข้าใจง่าย ใช้งานสะดวก และนำเทคโนโลยีหลากหลายมาประยุกต์ใช้ควบคู่กับเทคโนโลยี AI ในกระบวนการพัฒนา',
+          tags: ['Word Puzzle', 'Thai Edition', 'Game Design', 'AI-Assisted Dev']
+        }
+      },
+      {
+        code: 'GAME 02 · IN DEVELOPMENT',
+        gradient: 'linear-gradient(135deg, rgba(244,114,182,0.28), rgba(132,112,255,0.22), rgba(12,13,27,0.92))',
+        icon: '🐾',
+        en: {
+          title: 'Tiny Paw Island',
+          status: 'In Active Development',
+          desc: 'A cozy island game project currently in development, exploring charming world-building, player progression loops, and applying product design alongside AI-assisted development tools.',
+          tags: ['Cozy Island', 'World Building', 'Gameplay Systems', 'AI Workflow']
+        },
+        th: {
+          title: 'Tiny Paw Island',
+          status: 'อยู่ระหว่างการพัฒนา',
+          desc: 'โปรเจกต์เกมแนวเกาะแสนอบอุ่นที่อยู่ระหว่างการพัฒนา เน้นการออกแบบบรรยากาศ ระบบการเล่น และประสบการณ์ผู้เล่น โดยนำเทคโนโลยีสมัยใหม่และ AI เข้ามาช่วยสนับสนุนการสร้างสรรค์',
+          tags: ['Cozy Island', 'World Building', 'Gameplay Systems', 'AI Workflow']
+        }
+      },
+      {
+        code: 'GAME 03 · IN DEVELOPMENT',
+        gradient: 'linear-gradient(135deg, rgba(253,230,138,0.24), rgba(110,231,183,0.16), rgba(12,13,27,0.92))',
+        icon: '🏝️',
+        en: {
+          title: 'Forgotten Island',
+          status: 'In Active Development',
+          desc: 'An exploration-themed island game project currently in development, combining interactive systems, gameplay prototyping, and AI-assisted development (including MCP and exploring Unity Spark).',
+          tags: ['Exploration', 'Prototyping', 'MCP & AI Tools', 'Unity Spark']
+        },
+        th: {
+          title: 'Forgotten Island',
+          status: 'อยู่ระหว่างการพัฒนา',
+          desc: 'โปรเจกต์เกมแนวผจญภัยและสำรวจเกาะที่อยู่ระหว่างการพัฒนา โดยผสมผสานการวางระบบเกม การทำ Prototype และการประยุกต์ใช้เครื่องมือ AI (รวมถึง MCP และการทดลอง Unity Spark)',
+          tags: ['Exploration', 'Prototyping', 'MCP & AI Tools', 'Unity Spark']
+        }
+      }
+    ];
+
+    const DUAL_TIMELINE_DATA = [
+      {
+        year: '2022 - PRESENT',
+        work: [
+          {
+            period: 'Feb 2022 - Present', org: 'Wansida Clinic',
+            en: {
+              role: 'Technology & Business Operations',
+              bullets: [
+                'Initially applied Product Owner skills and workflows to define requirements and coordinate development of a digital booking queue system.',
+                'Expanded into broader business operations, client coordination, training, and representing Wansida Clinic at technology and wellness seminars.'
+              ]
+            },
+            th: {
+              role: 'Technology & Business Operations',
+              bullets: [
+                'ระยะแรกดูแลด้าน Technology โดยนำทักษะและกระบวนการทำงานแบบ Product Owner มาใช้ในการเก็บโจทย์ กำหนด Requirements และประสานงาน Developer เพื่อพัฒนาระบบจองคิวดิจิทัล',
+                'ต่อมาขยายขอบเขตสู่การบริหารจัดการฝั่ง Business Operations ทั้งการประสานงานลูกค้า การฝึกอบรม และเป็นตัวแทนคลินิกเข้าร่วมงานสัมมนาด้าน Technology และ Wellness'
+              ]
+            }
+          },
+          {
+            period: 'Aug 2022 - Jul 2023 (Full-Time · Night Shift)', org: 'Cfx.re Community (Public Town & RealPlay)',
+            en: {
+              role: 'Video Game Administrator & Community Manager',
+              bullets: [
+                'Worked full-time on the night shift to gain hands-on experience in the gaming industry, managing Discord communities, support tickets, in-game transactions, and social media content.',
+                'Planned in-game events, resolved player conflicts, and coordinated server issues directly with developers.'
+              ]
+            },
+            th: {
+              role: 'Video Game Administrator & Community Manager',
+              bullets: [
+                'ปฏิบัติงานประจำในรอบกะกลางคืน (Night Shift) เพื่อสั่งสมประสบการณ์ตรงในอุตสาหกรรมเกม ดูแลคอมมูนิตี้บน Discord, บริหารจัดการ Ticket, ดูแลรายการธุรกรรมและคอนเทนต์โซเชียลมีเดีย',
+                'วางแผนและจัดกิจกรรมภายในเกม แก้ไขปัญหาผู้เล่น และประสานงานด้านระบบเซิร์ฟเวอร์กับทีม Developer โดยตรง'
+              ]
+            }
+          }
+        ],
+        growth: [
+          {
+            period: '2023 - Present', org: 'Department of Skill Development (Ministry of Labour)', badgeType: 'award',
+            en: {
+              role: 'National Skill Standard Testing Examiner (3 Fields)',
+              bullets: [
+                'Officially appointed examiner in 3 fields: Generative AI (Level 2), Thai Massage (Level 1 & 2), and Western Spa Massage (Level 1).',
+                'Participate as a skill standard testing committee member when assigned.'
+              ]
+            },
+            th: {
+              role: 'ผู้ทดสอบมาตรฐานฝีมือแรงงาน (3 สาขา)',
+              bullets: [
+                'ได้รับการแต่งตั้งอย่างเป็นทางการจากกรมพัฒนาฝีมือแรงงาน ใน 3 สาขา ได้แก่ Generative AI ระดับ 2, พนักงานนวดไทย ระดับ 1-2 และนักส่งเสริมสุขภาพแบบองค์รวม สปาตะวันตก ระดับ 1',
+                'ปฏิบัติหน้าที่กรรมการคุมสอบและประเมินมาตรฐานฝีมือแรงงานตามที่หน่วยงานมอบหมาย'
+              ]
+            }
+          },
+          {
+            period: '2022 - Present', org: 'External Trainer (Computer & Digital Tech)', badgeType: 'award',
+            en: {
+              role: 'Official External Trainer, DSD',
+              bullets: [
+                'Officially registered under the Department of Skill Development as an external trainer in Computer & Digital Technology across provincial skill development institutes.'
+              ]
+            },
+            th: {
+              role: 'วิทยากรบุคคลภายนอก กรมพัฒนาฝีมือแรงงาน',
+              bullets: [
+                'ได้รับการขึ้นทะเบียนเป็นวิทยากรบุคคลภายนอกอย่างเป็นทางการตั้งแต่ปี 2022 ในหมวดคอมพิวเตอร์และเทคโนโลยีดิจิทัล ปฏิบัติหน้าที่ถ่ายทอดความรู้ให้สถาบันพัฒนาฝีมือแรงงานในจังหวัดต่างๆ'
+              ]
+            }
+          },
+          {
+            period: 'Ongoing', org: 'Independent Game Development (3 Active Titles)', badgeType: 'growth',
+            en: {
+              role: 'Game Design & AI-Assisted Development',
+              bullets: [
+                'Currently developing 3 games using modern technologies alongside AI: 1. Fill a Word (Thai Edition), 2. Tiny Paw Island, and 3. Forgotten Island.'
+              ]
+            },
+            th: {
+              role: 'พัฒนาเกมอิสระ (3 โปรเจกต์ที่กำลังพัฒนา)',
+              bullets: [
+                'ปัจจุบันมีเกมที่อยู่ภายใต้การพัฒนา 3 เกม ได้แก่ 1. Fill a Word (Thai Edition), 2. Tiny Paw Island และ 3. Forgotten Island โดยประยุกต์ใช้เทคโนโลยีต่างๆ ควบคู่กับเทคโนโลยี AI ในการพัฒนา'
+              ]
+            }
+          }
+        ]
+      },
+      {
+        year: '2021 - 2022',
+        work: [
+          {
+            period: 'Nov 2021 - Jan 2022', org: 'HODCOT Co., Ltd. | Client Project: AIS (RSP)',
+            en: {
+              role: 'Business Analyst (Real-time Sales Performance)',
+              bullets: [
+                'Conducted Impact Analysis and Requirement Documentation for AIS\'s Real-time Sales Performance (RSP) system covering Topup, Prepaid, Postpaid, VAS (Value-Added Services), and FBB (AIS Fibre Broadband).',
+                'Analyzed transaction data reconciliation between EasyApp (dealer sales app), ROM (Retail Order Management), and mPAY (payment system), plus Dashboard, ARS View (MyGoal sales target screen), and commission calculation specs.'
+              ]
+            },
+            th: {
+              role: 'Business Analyst (โครงการ AIS Real-time Sales Performance - RSP)',
+              bullets: [
+                'วิเคราะห์ผลกระทบของระบบ (Impact Analysis) และจัดทำเอกสาร Requirement สำหรับระบบติดตามผลการขายแบบเรียลไทม์ (RSP) ของ AIS ครอบคลุมบริการเติมเงิน (Topup), ระบบเติมเงิน (Prepaid), รายเดือน (Postpaid), บริการเสริม (VAS) และอินเทอร์เน็ตบ้านไฟเบอร์ (FBB)',
+                'วิเคราะห์เงื่อนไขการตรวจสอบและเทียบข้อมูลธุรกรรม (Data Reconciliation) ระหว่างแอปขายของตัวแทนจำหน่าย (EasyApp), ระบบจัดการคำสั่งซื้อหน้าร้าน (ROM) และระบบชำระเงิน (mPAY) รวมถึงสเปกหน้าจอ Dashboard, หน้าจอติดตามเป้าหมายการขาย (ARS View / MyGoal) และการคำนวณค่าคอมมิชชัน'
+              ]
+            }
+          },
+          {
+            period: 'Mar 2021 - Aug 2021', org: 'Rabbit Finance (now Rabbit Care)',
+            en: {
+              role: 'Product Owner',
+              bullets: [
+                'Worked on auto-insurance products with Rabbit Care Broker and contributed to an executive sales monitoring dashboard.',
+                'Gathered requirements from insurance sales staff and call-center teams to improve call-recording and note-taking workflows.'
+              ]
+            },
+            th: {
+              role: 'Product Owner',
+              bullets: [
+                'ดูแลการพัฒนาผลิตภัณฑ์ประกันภัยรถยนต์ร่วมกับ Rabbit Care Broker และมีส่วนร่วมพัฒนา Backend Dashboard สำหรับติดตามยอดขายของผู้บริหาร',
+                'รวบรวม Requirements จากทีมขายประกันและ Call Center เพื่อปรับปรุงเครื่องมือบันทึกการสนทนาและจดบันทึกข้อมูลให้คล่องตัวขึ้น'
+              ]
+            }
+          },
+          {
+            period: 'Jan 2021 - Mar 2021', org: 'Finema | Client Project: ETDA',
+            en: {
+              role: 'Project Coordinator',
+              bullets: [
+                'Coordinated delivery of a Social Media Mobile Application for ETDA: client meetings, TOR, UX/UI, outsourced dev coordination, 2 onsite trainings, and project financial documentation.'
+              ]
+            },
+            th: {
+              role: 'Project Coordinator',
+              bullets: [
+                'ประสานงานโครงการ Social Media Mobile Application สำหรับ ETDA ครอบคลุมการจัดประชุมลูกค้า, เก็บ Requirements, จัดทำ TOR, ออกแบบ UX/UI, ประสานทีม Outsourced Developers, จัดอบรม Onsite 2 รอบ และจัดทำเอกสารการเงินโครงการ'
+              ]
+            }
+          }
+        ],
+        growth: [
+          {
+            period: 'Apr 2020 - 2023', org: 'Twitch, YouTube & Facebook Live', badgeType: 'growth',
+            en: {
+              role: 'Tech & Gaming Streamer (Part-Time)',
+              bullets: [
+                'Ran a multi-platform live streaming channel covering technology and gaming, expanding from Facebook and YouTube to Twitch in 2022.'
+              ]
+            },
+            th: {
+              role: 'Tech & Gaming Streamer',
+              bullets: [
+                'จัดทำช่อง Live Streaming ด้านเทคโนโลยีและเกมควบคู่นอกเวลางาน โดยเริ่มต้นบน Facebook และ YouTube ก่อนขยายมาเป็นช่องหลักบน Twitch ในปี 2022'
+              ]
+            }
+          }
+        ]
+      },
+      {
+        year: '2020',
+        work: [
+          {
+            period: 'Jul 2020 - Mar 2021', org: 'Finema',
+            en: {
+              role: 'Product Owner & Business Analyst',
+              bullets: [
+                'Worked on Blockchain-based Digital Identity products including Verifined (e-KYC) and E-Cert, serving both public-sector (government) and private-sector enterprise clients.'
+              ]
+            },
+            th: {
+              role: 'Product Owner & Business Analyst',
+              bullets: [
+                'ปฏิบัติงานในสตาร์ทอัพสาย Blockchain ดูแลทั้งผลิตภัณฑ์ Digital Identity ของบริษัท (Verifined e-KYC และ E-Cert) และงานพัฒนาซอฟต์แวร์สำหรับลูกค้าทั้งภาครัฐและเอกชน'
+              ]
+            }
+          }
+        ],
+        growth: [
+          {
+            period: 'Apr 2020', org: 'Launched Live Streaming Channel', badgeType: 'growth',
+            en: {
+              role: 'Content Creator · Tech & Gaming',
+              bullets: [
+                'Started live streaming on April 20, 2020 to share technology topics and build an interactive gaming community.'
+              ]
+            },
+            th: {
+              role: 'เริ่มต้นช่องไลฟ์สตรีม Tech & Gaming',
+              bullets: [
+                'เริ่มต้นทำช่อง Live Streaming เมื่อวันที่ 20 เมษายน 2020 เพื่อถ่ายทอดเนื้อหาด้านเทคโนโลยีและสร้างคอมมูนิตี้ผู้เล่นเกม'
+              ]
+            }
+          }
+        ]
+      },
+      {
+        year: '2019 - 2020',
+        work: [
+          {
+            period: 'Sep 2019 - Jun 2020', org: 'Efficient dot GURU (Scion Group)',
+            en: {
+              role: 'Full Stack Developer -> Product Owner',
+              bullets: [
+                'Started as Full Stack Dev building internal systems, then promoted to PO working closely with enterprise clients (including a workshop with Toyota Buzz) on telecom cost management.'
+              ]
+            },
+            th: {
+              role: 'Full Stack Developer -> Product Owner',
+              bullets: [
+                'บริษัทในเครือ Scion เริ่มต้นในตำแหน่ง Full Stack Developer พัฒนาระบบภายในองค์กร ก่อนได้รับการเลื่อนตำแหน่งเป็น Product Owner ประสานงานลูกค้าองค์กรและร่วมจัด Workshop กับ Toyota Buzz ด้านการบริหารจัดการต้นทุนโทรคมนาคม'
+              ]
+            }
+          },
+          {
+            period: 'Jun 2019 - Sep 2019', org: 'Penguin Digital',
+            en: {
+              role: 'Full Stack Developer',
+              bullets: [
+                'Subsidiary of the Penguin group; developed and maintained real estate project websites, hosting, wireframes, databases, and SEO.'
+              ]
+            },
+            th: {
+              role: 'Full Stack Developer',
+              bullets: [
+                'บริษัทในเครือ Penguin รับผิดชอบพัฒนาและดูแลเว็บไซต์โครงการอสังหาริมทรัพย์ ตั้งแต่การวางโครงสร้าง Wireframe, เขียนโค้ด, จัดการฐานข้อมูล, โฮสติ้ง ไปจนถึงการปรับแต่ง SEO'
+              ]
+            }
+          }
+        ],
+        growth: [
+          {
+            period: '2019 - 2024', org: 'Trainer, MC & Wellness Certifications', badgeType: 'award',
+            en: {
+              role: 'Cross-Disciplinary Upskilling',
+              bullets: [
+                'Completed Training Officer, Professional MC (Basic & Advanced), Professional Barista & Bartender, UX/UI, NVIDIA AI for All, and BOI AI for Drones/Robots/IoT.'
+              ]
+            },
+            th: {
+              role: 'การอบรมและพัฒนาทักษะข้ามสายงาน',
+              bullets: [
+                'ผ่านหลักสูตรเจ้าหน้าที่ฝึกอบรม, พิธีกรมืออาชีพ (ขั้นต้นและขั้นสูง), บาริสต้าและบาร์เทนเดอร์มืออาชีพ, UX/UI Design, NVIDIA AI for All และหลักสูตร AI Programming (BOI)'
+              ]
+            }
+          }
+        ]
+      },
+      {
+        year: '2014 - 2018',
+        work: [
+          {
+            period: 'Jun 2018 - Aug 2018', org: 'Datapro Computer Systems Co., Ltd. (DCS)',
+            en: {
+              role: 'Security Engineer Intern',
+              bullets: [
+                'Proactively sought an optional internship gaining hands-on exposure to VMware ESXi, Active Directory, Mail/Web/FTP servers, Firewall, Network Systems, and Trend Micro.'
+              ]
+            },
+            th: {
+              role: 'Security Engineer Intern',
+              bullets: [
+                'สมัครเข้าฝึกงานสาย Network & Security เพิ่มเติมด้วยตนเอง ได้ลงมือปฏิบัติงานจริงกับระบบ VMware ESXi, Active Directory, Mail/Web/FTP Server, Firewall, ระบบเครือข่าย และผลิตภัณฑ์ Trend Micro'
+              ]
+            }
+          }
+        ],
+        growth: [
+          {
+            period: '2015 - 2018', org: 'KMITL (B.Sc. Information Technology)', badgeType: 'award',
+            en: {
+              role: 'Quota Admission (Science Talent Type 2) · Network & Systems',
+              bullets: [
+                'Admitted via Quota / Portfolio Admission (Science Talent Type 2, IT KMITL 2015). Graduation project: Wireless Network Positioning using RSSI and ED.',
+                'Campus leadership: President of Inphonic Music Club, Head of Parade (Kaesad Game), U-League Esport Staff, Volunteer Building Camps.'
+              ]
+            },
+            th: {
+              role: 'ป.ตรี IT สจล. รอบโควต้า (ความสามารถพิเศษวิทยาศาสตร์ ประเภท 2)',
+              bullets: [
+                'เข้าศึกษาผ่านรอบโควต้ายื่นพอร์ตโฟลิโอ ประเภทความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2 สาขา IT ปี 2558 แขนง Network & Systems และจัดทำโครงงานจบเรื่อง Wireless Network Positioning (RSSI & ED)',
+                'บทบาทกิจกรรมมหาวิทยาลัย: ประธานชมรมดนตรี Inphonic, หัวหน้าขบวนพาเหรดกีฬาแสดเกมส์, สตาฟท์ U-League Esport และค่ายอาสาสร้างอาคารเรียน'
+              ]
+            }
+          },
+          {
+            period: 'Present', org: 'Wansida Skill Standard Testing Center', badgeType: 'award',
+            en: {
+              org: 'Wansida Skill Standard Testing Center',
+              role: 'Information Technology Officer & E-Testing System Administrator',
+              bullets: [
+                'Private National Skill Standard Testing Center officially licensed by the Department of Skill Development, Ministry of Labour.',
+                'Manage all IT operations within the center, oversee the electronic testing platform (E-Testing System), and serve as the center\'s system administrator.'
+              ]
+            },
+            th: {
+              org: 'ศูนย์ทดสอบมาตรฐานฝีมือแรงงานวรรษิดา',
+              role: 'เจ้าหน้าที่ฝ่ายสารสนเทศ และผู้ดูแลระบบ (Admin)',
+              bullets: [
+                'ศูนย์ทดสอบมาตรฐานฝีมือแรงงานเอกชนที่ได้รับอนุญาตจัดตั้งอย่างถูกต้องตามกฎหมายจากกรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน',
+                'รับผิดชอบงานด้านเทคโนโลยีสารสนเทศทั้งหมดภายในศูนย์ ควบคุมและดูแลระบบการทดสอบด้วยวิธีการทางอิเล็กทรอนิกส์ (E-Testing System) พร้อมทำหน้าที่ผู้ดูแลระบบ (Admin) ของศูนย์ทดสอบฯ'
+              ]
+            }
+          },
+          {
+            period: 'Nov 2014 - Present', org: 'Massage & Spa Club for Holistic Health Care', badgeType: 'growth',
+            en: {
+              org: 'Massage & Spa Club for Holistic Health Care',
+              role: 'IT Specialist & English Instructor (12+ yrs)',
+              bullets: [
+                'Supported IT, e-learning, job placement, and taught English for massage & spa learners since age 18.'
+              ]
+            },
+            th: {
+              org: 'ชมรมอาชีพนวด และสปา เพื่อส่งเสริมสุขภาพแบบองค์รวม',
+              role: 'IT Support & ครูสอนภาษาอังกฤษ (12+ ปี)',
+              bullets: [
+                'สนับสนุนงานด้าน IT, ระบบ E-Learning, การประสานงานจัดหางาน และสอนภาษาอังกฤษเฉพาะทางสำหรับพนักงานนวดและสปามาตั้งแต่อายุ 18 ปี'
+              ]
+            }
+          }
+        ]
+      }
+    ];
+
+    const EVENTS_ARCHIVE = [
+      { cat: 'industry', icon: '🏛️', color: '#7DD3FC', tag: 'FEB 2021 · ETDA', en: { title: 'ETDA Testbed Seminar #1 (Medical e-Document)', desc: 'Participated in the ETDA Testbed seminar (Ministry of Digital Economy and Society) on using electronic documents for medical reimbursement workflows.' }, th: { title: 'สัมมนา ETDA Testbed ครั้งที่ 1 (เอกสารอิเล็กทรอนิกส์ทางการแพทย์)', desc: 'เข้าร่วมงานสัมมนา ETDA Testbed กระทรวงดิจิทัลฯ เรื่องการใช้เอกสารอิเล็กทรอนิกส์สำหรับกระบวนการเบิกค่ารักษาพยาบาล (25 ก.พ. 2564)' } },
+      { cat: 'industry', icon: '📊', color: '#FDE68A', tag: 'NOV 2021 - JAN 2022 · AIS', en: { title: 'AIS Real-time Sales Performance (RSP)', desc: 'Business Analyst conducting Impact Analysis, Requirement Documentation, and EasyApp vs. ROM/mPAY transaction reconciliation across Topup, Prepaid, Postpaid, VAS, and FBB.' }, th: { title: 'โครงการ AIS Real-time Sales Performance (RSP)', desc: 'งานวิเคราะห์ผลกระทบ (Impact Analysis), จัดทำเอกสาร Requirement และเทียบข้อมูลธุรกรรมระหว่าง EasyApp, ROM และ mPAY ครอบคลุม Topup, Prepaid, Postpaid, VAS และ FBB' } },
+      { cat: 'industry', icon: '📱', color: '#6EE7B7', tag: '2021 · FINEMA / ETDA', en: { title: 'ETDA Onsite Admin & Developer Trainings', desc: 'Coordinated and hosted 2 onsite training sessions at ETDA (Admin Training & Developer Training) with live broadcast and full handover documentation.' }, th: { title: 'จัดอบรม Onsite (Admin & Developer) ที่ ETDA', desc: 'วางแผนและจัดอบรมหน้างานที่ ETDA 2 รอบ พร้อมดูแลระบบ Live Broadcast และการส่งมอบโครงการ Mobile Application' } },
+
+      { cat: 'training', icon: '🎤', color: '#F472B6', tag: 'DSD · MINISTRY OF LABOUR', en: { title: 'Professional Trainer & Provincial DSD Workshops', desc: 'Appointed External Trainer delivering workshops and skill standard trainings across provinces including Trat and Pathum Thani under the Department of Skill Development.' }, th: { title: 'วิทยากรมืออาชีพ & งานอบรมกรมพัฒนาฝีมือแรงงาน', desc: 'ลงพื้นที่สอนและร่วมอบรมมาตรฐานฝีมือแรงงานในหลายจังหวัด เช่น จ.ตราด และ จ.ปทุมธานี ภายใต้กรมพัฒนาฝีมือแรงงาน' } },
+      { cat: 'training', icon: '🌿', color: '#6EE7B7', tag: '2015 - PRESENT', en: { title: 'Spa Staff Training (AEC Tourism) & English for Spa', desc: 'Delivered hospitality & English instruction workshops (including Ratchaburi, Apr 2015) preparing massage and spa staff for international clients.' }, th: { title: 'Spa Staff Training (AEC Tourism) & สอนภาษาอังกฤษสายสปา', desc: 'โครงการอบรมพัฒนาทักษะสตาฟท์สายสปาเพื่อการท่องเที่ยวอาเซียน และสอนภาษาอังกฤษสำหรับพนักงานนวดและสปา (ตั้งแต่ เม.ย. 2015)' } },
+
+      { cat: 'esport', icon: '🎮', color: '#FDE68A', tag: 'ESPORT OPS', en: { title: 'U-League Esport Staff', desc: 'Staffed and coordinated university-level esports tournaments, gaining hands-on experience in live gaming event operations.' }, th: { title: 'สตาฟท์จัดแข่ง U-League Esport', desc: 'ร่วมทำงานเบื้องหลังและประสานงานการแข่งขันอีสปอร์ตระดับมหาวิทยาลัย' } },
+
+      { cat: 'university', icon: '💻', color: '#A598FF', tag: 'KMITL · IT', en: { title: 'IT CAMP 12 & IT3K Inter-University Events', desc: 'Mentored high school students at KMITL IT CAMP 12 and collaborated across the 3 King Mongkut\'s universities in IT3K events.' }, th: { title: 'ค่าย IT CAMP 12 & กิจกรรมเชื่อมสัมพันธ์ IT3K', desc: 'เป็นพี่ค่ายดูแลและถ่ายทอดความรู้ให้น้องๆ มัธยมในค่าย IT CAMP 12 และร่วมจัดกิจกรรมคณะไอที 3 พระจอมเกล้า (IT3K)' } },
+      { cat: 'university', icon: '🎸', color: '#F472B6', tag: 'KMITL · LEADERSHIP', en: { title: 'President of Inphonic Music Club & Kaesad Game', desc: 'Led Inphonic Music Club as President, performed live music, and served as Head of Parade for KMITL Kaesad Game 2016.' }, th: { title: 'ประธานชมรมดนตรี Inphonic & หัวหน้าขบวนกีฬาแสด', desc: 'ดำรงตำแหน่งประธานชมรมดนตรี Inphonic, นักร้องของชมรม และหัวหน้าขบวนพาเหรดงานกีฬาแสดเกมส์ 2016' } },
+
+      { cat: 'mv', icon: '🎬', color: '#F472B6', tag: 'PRODUCTION', en: { title: 'Music Video (MV) Production', desc: 'Experience as a supporting actor and behind-the-scenes crew member on a Music Video production.' }, th: { title: 'งานถ่ายทำ MV (Music Video)', desc: 'ประสบการณ์การเป็นนักแสดงประกอบ และทำงานเบื้องหลังกองถ่ายทำมิวสิกวิดีโอ' } },
+
+      { cat: 'volunteer', icon: '🏫', color: '#6EE7B7', tag: 'VOLUNTEER', en: { title: 'School Building Volunteer Camps & Community Outreach', desc: 'Joined rural school building volunteer camps (Year 2 & Year 4, Ban Khun Huai Mae Tho School) and local community events.' }, th: { title: 'ค่ายอาสาสร้างโรงเรียน & กิจกรรมชุมชน', desc: 'ร่วมออกค่ายอาสาพัฒนาสร้างอาคารเรียนในพื้นที่ห่างไกล (ปี 2 & ปี 4 รร.บ้านขุนห้วยแม่ท้อ) รวมถึงกิจกรรมชุมชนและวันเด็ก' } }
+    ];
+
+    const SERVICES_DATA = [
+      {
+        spec: 'Expertise / Product & Project',
+        en: { badge: '01 · PRODUCT & PROJECT', title: 'Product & Project Management', desc: 'Applying Product Owner practices to understand business needs, define requirements, coordinate developers, and follow projects through delivery.', forVal: 'Product teams, SMEs & digital projects', lenVal: 'Depends on project scope', engVal: 'Full-Time / Project-Based' },
+        th: { badge: '01 · PRODUCT & PROJECT', title: 'Product & Project Management', desc: 'นำประสบการณ์สาย Product Owner และ Project Coordinator มาช่วยเก็บโจทย์ วาง Requirements ประสานงานทีมพัฒนา และติดตามงานจนส่งมอบได้จริงค่ะ', forVal: 'ทีม Product, ธุรกิจ และโปรเจกต์พัฒนาระบบ', lenVal: 'ขึ้นอยู่กับขอบเขตงาน', engVal: 'Full-Time / รายโปรเจกต์' }
+      },
+      {
+        spec: 'Expertise / Generative AI & Training',
+        en: { badge: '02 · GENERATIVE AI & TRAINING', title: 'Generative AI Training & Skills Assessment', desc: 'Hands-on training and skills testing informed by real daily AI use and official appointment as National Skill Standard Testing Examiner (Generative AI Level 2) & DSD External Trainer.', forVal: 'Organizations, institutes & learners', lenVal: 'Depends on course or assignment', engVal: 'Trainer / Skills Examiner' },
+        th: { badge: '02 · GENERATIVE AI & TRAINING', title: 'วิทยากร Generative AI & ผู้ทดสอบมาตรฐานฯ', desc: 'งานสอนและประเมินทักษะด้านคอมพิวเตอร์และ Generative AI จากการใช้งานจริง ควบคู่กับบทบาทผู้ทดสอบมาตรฐานฝีมือแรงงาน ระดับ 2 และวิทยากรบุคคลภายนอกกรมพัฒนาฝีมือแรงงานค่ะ', forVal: 'องค์กร, สถาบันฝึกอบรม และผู้เรียน', lenVal: 'ขึ้นอยู่กับหลักสูตรหรือภารกิจ', engVal: 'วิทยากร / ผู้ทดสอบมาตรฐานฯ' }
+      },
+      {
+        spec: 'Expertise / BA & Game Operations',
+        en: { badge: '03 · BA & GAME OPS', title: 'Business Analysis, Community & Game Projects', desc: 'Clarifying workflows, documenting functional requirements, managing online gaming communities, and collaborating on indie/AI-assisted game development.', forVal: 'Tech teams & gaming projects', lenVal: 'Depends on project scope', engVal: 'Full-Time / Collaboration' },
+        th: { badge: '03 · BA & GAME OPS', title: 'Business Analysis & งานสายเกม / คอมมูนิตี้', desc: 'วิเคราะห์ขั้นตอนการทำงาน จัดทำ Requirements รวมถึงงานดูแลคอมมูนิตี้เกมและการร่วมพัฒนาโปรเจกต์เกมด้วยกระบวนการสมัยใหม่ค่ะ', forVal: 'ทีมพัฒนาซอฟต์แวร์ และโปรเจกต์สายเกม', lenVal: 'ขึ้นอยู่กับขอบเขตงาน', engVal: 'Full-Time / ร่วมพัฒนาโปรเจกต์' }
+      }
+    ];
+
+    const RECOMMENDATIONS = [
+      {
+        initials: 'PO', grad: 'linear-gradient(135deg,#8470FF,#5B46E8)',
+        name: 'Piyapa Opaspun', title: 'Product Owner at Blockfint · Aug 2024',
+        en: 'I had the pleasure of working alongside Kittiya during our time at university, where her creative thinking and problem-solving abilities always stood out. As a Product Owner, Kittiya successfully brought new products to market and worked seamlessly with cross-functional teams. Her technical proficiency, spanning from full-stack development to security engineering, makes her truly versatile.',
+        th: 'มีโอกาสร่วมงานกับกฤตติยาตั้งแต่สมัยเรียนมหาวิทยาลัย ซึ่งความคิดสร้างสรรค์และทักษะการแก้ปัญหาของเธอโดดเด่นเสมอ ในฐานะ Product Owner เธอสามารถนำโปรดักต์ใหม่ออกสู่ตลาดและทำงานร่วมกับทีมข้ามสายงานได้อย่างราบรื่น ความเข้าใจด้านเทคนิคที่ครอบคลุมตั้งแต่ Full-Stack Development ไปจนถึง Security Engineering ทำให้เธอปรับตัวและรับมือกับงานได้หลากหลายมากค่ะ'
+      },
+      {
+        initials: 'SO', grad: 'linear-gradient(135deg,#A598FF,#6366F1)',
+        name: 'Sutita Osathanugrah', title: 'MSc Advanced CS: AI, Univ. of Manchester',
+        en: 'I worked with Kittiya during my internship at Datapro Computer Systems. She is a very outgoing and personable coworker who is attentive to details. The scope of her knowledge in her field and bright personality makes her standout as a key team member. I highly recommend her for any future roles, as she is an ambitious and conscientious person.',
+        th: 'เคยร่วมงานกับกฤตติยาตอนฝึกงานที่ Datapro Computer Systems เธอเป็นเพื่อนร่วมงานที่อัธยาศัยดี เข้ากับคนง่าย และใส่ใจในรายละเอียด ความรู้ในสายงานรวมถึงบุคลิกที่สดใสทำให้เธอโดดเด่นในฐานะสมาชิกสำคัญของทีม ขอแนะนำเธอสำหรับทุกบทบาทในอนาคต เพราะเธอเป็นคนมีความตั้งใจและรับผิดชอบสูงมากค่ะ'
+      },
+      {
+        initials: 'PK', grad: 'linear-gradient(135deg,#7C6BF5,#93B4FF)',
+        name: 'Peerapark Kosolsombatnont', title: 'Master Student / Ex-Accenture · Aug 2021',
+        en: 'She has such a high energy personality, always active all the time and seeking a good opportunity. She barely said things are hard; she is more like focusing on solving problems more than looking at things as obstacles. If you get an opportunity to work with her, I\'m sure that you will get such good energy around you.',
+        th: 'เธอเป็นคนพลังบวกสูงมาก กระตือรือร้นอยู่ตลอดเวลาและมองหาโอกาสดีๆ อยู่เสมอ แทบไม่เคยบ่นว่าอะไรยากเลย แต่จะโฟกัสที่การแก้ปัญหามากกว่ามองว่าเป็นอุปสรรค ถ้าคุณมีโอกาสได้ร่วมงานกับเธอ รับรองว่าจะได้รับพลังงานดีๆ รอบตัวแน่นอนครับ'
+      },
+      {
+        initials: 'NU', grad: 'linear-gradient(135deg,#6366F1,#818CF8)',
+        name: 'Nichamon Uraisriphong', title: 'Senior Product Owner Specialist at ttb bank',
+        en: 'Kathy is the one who is familiar with the agile methodology and works in fast-paced environments. She is always responsible with her assignment tasks and driving the task done. Moreover, she is so lovely and a very active person.',
+        th: 'เคธคุ้นเคยกับการทำงานแบบ Agile และปรับตัวได้ดีในสภาพแวดล้อมที่ทำงานรวดเร็ว เธอรับผิดชอบงานที่ได้รับมอบหมายและผลักดันให้งานเสร็จลุล่วงเสมอ นอกจากนี้ยังเป็นคนน่ารักและกระตือรือร้นมากค่ะ'
+      },
+      {
+        initials: 'JC', grad: 'linear-gradient(135deg,#8470FF,#93B4FF)',
+        name: 'Jirawan Chuapradit', title: 'Senior Software Engineer at Bitkub (Ex-KBTG)',
+        en: 'I currently work as a Software Engineer at KBTG (and Senior Software Engineer at Bitkub). I have known Ms. Kittiya Asaisart for more than five years since participating in a college club together. When I was a freshman, she improved my social skills and supported the team with genuine warmth and dedication.',
+        th: 'รู้จักกับคุณกฤตติยา อาศัยศาสน์ มามากกว่า 5 ปีตั้งแต่ทำกิจกรรมชมรมในมหาวิทยาลัยด้วยกัน ตอนที่ผมยังเป็นน้องใหม่ เธอช่วยพัฒนาทักษะการเข้าสังคมและสนับสนุนทีมด้วยความอบอุ่นและความทุ่มเทอย่างจริงใจครับ'
+      },
+      {
+        initials: 'CC', grad: 'linear-gradient(135deg,#5B46E8,#A598FF)',
+        name: 'Chatchai Chanveji', title: 'Digital Identity, Healthcare & Travel Entrepreneur',
+        en: 'Working with Kittiya has provided me such an experience to understand the way business analysis and project management look like. I can recommend that Kittiya has such a strong knowledge and understanding of these roles. She is an optimistic person and hard working. Keep walking, Kittiya!',
+        th: 'การได้ทำงานร่วมกับกฤตติยาทำให้เห็นภาพชัดเจนว่างาน Business Analysis และ Project Management ที่ดีควรเป็นอย่างไร ขอยืนยันว่าเธอมีความรู้ความเข้าใจในบทบาทเหล่านี้อย่างแข็งแรง เป็นคนมองโลกในแง่ดีและขยันมาก สู้ต่อไปนะกฤตติยา!'
+      }
+    ];
+
+    /* =========================================================================
+       2. RENDER BILINGUAL SECTIONS
+       ========================================================================= */
+    let activeCaseFilter = 'all';
+    let activeEventFilter = 'all';
+    let activeNodeIdx = 0;
+
+    function renderWorkCards() {
+      const t = UI_COPY[currentLang];
+      const grid = document.getElementById('workBentoGrid');
+      const hybridCard = `
+        <div class="bento-card span-4" data-spec="Card / Core Strengths">
+          <div class="card-meta-row">
+            <span class="card-badge" style="color:var(--accent-pink); border-color:rgba(249,168,212,0.3); background:rgba(249,168,212,0.08);">
+              ${currentLang === 'en' ? 'CROSS-FUNCTIONAL BRIDGE' : 'จุดแข็งสายผสม'}
+            </span>
+          </div>
+          <h3 class="card-h3">${currentLang === 'en' ? 'Connecting Business, Tech & People' : 'เชื่อมฝั่ง Business, Tech และคนใช้งานเข้าด้วยกัน'}</h3>
+          <p class="card-p">${currentLang === 'en' ? 'Hands-on roots in Security & Full-Stack development, combined with Product Owner, BA, Training, and Game Dev.' : 'เริ่มจากพื้นฐานสาย Security และเขียนโค้ด Full-Stack แล้วต่อยอดมาสาย Product Owner, BA, งานสอน และ Game Dev ค่ะ'}</p>
+          <div style="display:flex; flex-direction:column; gap:10px; margin-top:auto;">
+            <div style="padding:10px 13px; border-radius:12px; background:rgba(132,112,255,0.1); border-left:3px solid var(--accent-primary);">
+              <div style="font-weight:700; font-size:0.85rem; color:#fff;">01 · Product, BA & Ops</div>
+              <div style="font-size:0.78rem; color:var(--ink-secondary);">Requirements, TOR, Backlog, Vendor & Client Coordination</div>
+            </div>
+            <div style="padding:10px 13px; border-radius:12px; background:rgba(125,211,252,0.09); border-left:3px solid var(--accent-sky);">
+              <div style="font-weight:700; font-size:0.85rem; color:#fff;">02 · Network, Security & Code</div>
+              <div style="font-size:0.78rem; color:var(--ink-secondary);">KMITL IT (Network & Systems), DCS Security, Full-Stack</div>
+            </div>
+            <div style="padding:10px 13px; border-radius:12px; background:rgba(253,230,138,0.08); border-left:3px solid var(--accent-yellow);">
+              <div style="font-weight:700; font-size:0.85rem; color:#fff;">03 · GenAI, Training & Games</div>
+              <div style="font-size:0.78rem; color:var(--ink-secondary);">DSD Examiner L2, External Trainer, 3 Games On Dev</div>
+            </div>
+          </div>
+        </div>`;
+
+      const badgeStyles = {
+        wansida: 'color:#A598FF; border-color:rgba(132,112,255,0.4); background:rgba(132,112,255,0.14);',
+        finema: 'color:#6EE7B7; border-color:rgba(110,231,183,0.36); background:rgba(110,231,183,0.10);',
+        'finema-etda': 'color:#7DD3FC; border-color:rgba(125,211,252,0.38); background:rgba(125,211,252,0.12);',
+        rabbit: 'color:#FDE68A; border-color:rgba(251,191,36,0.38); background:rgba(251,191,36,0.12);',
+        spa: 'color:#F9A8D4; border-color:rgba(244,114,182,0.38); background:rgba(244,114,182,0.12);'
+      };
+
+      const cardsHtml = CASE_STUDIES.map((cs, i) => {
+        const d = cs[currentLang];
+        const hidden = activeCaseFilter !== 'all' && cs.category !== activeCaseFilter ? ' hidden-card' : '';
+        const driveBtn = cs.driveLink
+          ? `<a href="${cs.driveLink}" target="_blank" rel="noopener" class="ext-link-pill" onclick="event.stopPropagation();">${currentLang === 'en' ? cs.driveLabelEn : cs.driveLabelTh}</a>`
+          : '';
+        const card = `
+          <article class="bento-card case-card ${cs.span}${hidden}" data-category="${cs.category}" data-case="${cs.key}" data-spec="Card / ${cs.key}">
+            <div class="card-meta-row">
+              <span class="card-badge" style="${badgeStyles[cs.key] || ''}">${d.badge}</span>
+              <span class="card-period">${d.period}</span>
+            </div>
+            <h3 class="card-h3">${d.title}</h3>
+            <p class="card-p">${d.summary}</p>
+            <div class="par-list">
+              <div class="par-item"><span class="par-tag tag-p">${t.lblProblem}</span><span class="par-copy">${d.problem}</span></div>
+              <div class="par-item"><span class="par-tag tag-a">${t.lblAction}</span><span class="par-copy">${d.action[0]}</span></div>
+              <div class="par-item"><span class="par-tag tag-r">${t.lblResult}</span><span class="par-copy">${d.result}</span></div>
+            </div>
+            <div class="card-footer-row">
+              <div class="tag-group">${d.tags.map(tg => `<span class="tech-tag">${tg}</span>`).join('')}</div>
+              <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+                ${driveBtn}
+                <span class="deep-dive-link">${t.readFullCase}</span>
+              </div>
+            </div>
+          </article>`;
+        return i === 0 ? card + hybridCard : card;
+      }).join('');
+
+      grid.innerHTML = cardsHtml;
+      grid.querySelectorAll('.case-card').forEach(el => {
+        el.addEventListener('click', () => openCaseModal(el.dataset.case));
+      });
+      attachCardSpotlights();
+    }
+
+    function renderGames() {
+      const grid = document.getElementById('gamesBentoGrid');
+      const isEn = currentLang === 'en';
+      grid.innerHTML = GAME_PROJECTS.map((g, idx) => {
+        const d = g[currentLang];
+        return `
+          <article class="bento-card span-4" data-spec="GameCard / Project ${idx + 1}">
+            <div class="game-preview-banner" style="background:${g.gradient};">
+              <span style="font-size:2.2rem;">${g.icon}</span>
+              <span class="game-status-pill">${d.status}</span>
+            </div>
+            <div class="card-meta-row" style="margin-bottom:0.55rem;">
+              <span class="card-badge" style="color:#FDE68A; border-color:rgba(251,191,36,0.36); background:rgba(251,191,36,0.1);">${g.code}</span>
+            </div>
+            <h3 class="card-h3">${d.title}</h3>
+            <p class="card-p">${d.desc}</p>
+            <div class="card-footer-row">
+              <div class="tag-group">${d.tags.map(tg => `<span class="tech-tag">${tg}</span>`).join('')}</div>
+            </div>
+          </article>`;
+      }).join('') + `
+        <div class="bento-card span-12" style="background:linear-gradient(135deg, rgba(132,112,255,0.12), rgba(244,114,182,0.08)); border-color:rgba(165,152,255,0.3);" data-spec="Banner / Game Roots">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+            <div style="max-width:740px;">
+              <div class="eyebrow" style="margin-bottom:4px;">${isEn ? 'GAMING COMMUNITY & ESPORT BACKGROUND' : 'ประสบการณ์จริงในวงการเกมและอีสปอร์ต'}</div>
+              <div style="font-family:var(--font-display); font-size:1.15rem; font-weight:700; color:#fff; margin-bottom:4px;">
+                ${isEn ? 'Video Game Admin (Cfx.re) · Twitch Streamer · U-League Esport Staff' : 'Video Game Admin (Cfx.re) · Twitch Streamer · สตาฟท์ U-League Esport'}
+              </div>
+              <p style="font-size:0.88rem; color:var(--ink-secondary); margin:0;">
+                ${isEn ? 'Beyond developing 3 games of my own, I have hands-on experience running online game servers, moderating Discord communities, handling tickets, live streaming, and staffing university esports events.' : 'นอกจากการพัฒนาเกมเอง 3 โปรเจกต์ เคธยังเคยทำงานประจำเป็นแอดมินเซิร์ฟเวอร์เกม ดูแลคอมมูนิตี้ Discord, ไลฟ์สตรีมเกม และเป็นสตาฟท์จัดแข่ง U-League Esport ด้วยค่ะ'}
+              </p>
+            </div>
+          </div>
+        </div>`;
+      attachCardSpotlights();
+    }
+
+    function renderTimeline() {
+      const t = UI_COPY[currentLang];
+      const wrap = document.getElementById('dualTimelineWrap');
+      wrap.innerHTML = DUAL_TIMELINE_DATA.map(row => {
+        const workCards = row.work.length
+          ? row.work.map(item => {
+              const d = item[currentLang];
+              const linksHtml = item.links ? `<div class="tl-card-links">${item.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener" class="ext-link-pill">${l[currentLang]}</a>`).join('')}</div>` : '';
+              return `
+                <article class="tl-card work-card">
+                  <div class="tl-card-top">
+                    <span class="tl-track-tag tag-work">${t.tlBadgeWork}</span>
+                    <span class="tl-card-period">${item.period}</span>
+                  </div>
+                  <div class="tl-card-org">${d.org || item.org}</div>
+                  <div class="tl-card-role">${d.role}</div>
+                  <ul class="tl-card-bullets">${d.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
+                  ${linksHtml}
+                </article>`;
+            }).join('')
+          : `<div class="tl-empty-spacer">·</div>`;
+
+        const growthCards = row.growth.length
+          ? row.growth.map(item => {
+              const d = item[currentLang];
+              const badgeCls = item.badgeType === 'award' ? 'tag-award' : 'tag-growth';
+              const badgeTxt = item.badgeType === 'award' ? t.tlBadgeAward : t.tlBadgeGrowth;
+              return `
+                <article class="tl-card growth-card">
+                  <div class="tl-card-top">
+                    <span class="tl-track-tag ${badgeCls}">${badgeTxt}</span>
+                    <span class="tl-card-period">${item.period}</span>
+                  </div>
+                  <div class="tl-card-org">${d.org || item.org}</div>
+                  <div class="tl-card-role" style="color:${item.badgeType === 'award' ? 'var(--accent-yellow)' : 'var(--accent-pink)'};">${d.role}</div>
+                  <ul class="tl-card-bullets">${d.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
+                </article>`;
+            }).join('')
+          : `<div class="tl-empty-spacer">·</div>`;
+
+        return `
+          <div class="dual-tl-row">
+            <div class="tl-slot">${workCards}</div>
+            <div class="tl-year-node"><span class="tl-year-pill">${row.year}</span></div>
+            <div class="tl-slot">${growthCards}</div>
+          </div>`;
+      }).join('');
+    }
+
+    const AWARDS_DATA = [
+      {
+        icon: '🏆', color: '#FDE68A', span: 'span-6',
+        en: {
+          badge: 'COMPETITION AWARD · KMITL', period: 'CAPSTONE PROJECT',
+          title: '1st Runner-Up Award - Smart City Management Scenario',
+          desc: 'Awarded 1st Runner-Up in the Capstone Project competition (Smart City Management Scenario) during Bachelor of Science in Information Technology studies at KMITL.'
+        },
+        th: {
+          badge: 'รางวัลการแข่งขัน · สจล.', period: 'CAPSTONE PROJECT',
+          title: 'รางวัลรองชนะเลิศอันดับ 1 - Capstone Project: Smart City Management Scenario',
+          desc: 'ได้รับรางวัลรองชนะเลิศอันดับ 1 จากการแข่งขันโครงงาน Capstone Project ในหัวข้อ Smart City Management Scenario ระหว่างศึกษาในคณะเทคโนโลยีสารสนเทศ สจล.'
+        }
+      },
+      {
+        icon: '🎓', color: '#7DD3FC', span: 'span-6',
+        en: {
+          badge: 'ACADEMIC HONOR · QUOTA ADMISSION', period: '2015 (B.E. 2558)',
+          title: 'Science Talent (Type 2) Quota Admission, IT KMITL',
+          desc: 'Selected via Portfolio / Quota Admission under the Science Talent (Type 2) category for Information Technology at King Mongkut\'s Institute of Technology Ladkrabang.'
+        },
+        th: {
+          badge: 'เกียรติประวัติด้านวิชาการ · รอบโควต้า', period: 'พ.ศ. 2558 (2015)',
+          title: 'โควต้าความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2 สาขา IT สจล.',
+          desc: 'ผ่านการคัดเลือกเข้าศึกษาต่อระดับปริญญาตรีในคณะเทคโนโลยีสารสนเทศ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง ผ่านรอบโควต้ายื่นพอร์ตโฟลิโอ ความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2'
+        }
+      },
+      {
+        icon: '🏅', color: '#A598FF', span: 'span-4',
+        en: {
+          badge: 'OFFICIAL NATIONAL APPOINTMENT', period: '2023 - PRESENT',
+          title: 'National Skill Standard Testing Examiner (3 Fields)',
+          desc: 'Officially appointed by the Department of Skill Development, Ministry of Labour in Generative AI (Level 2), Thai Massage (Level 1-2), and Western Spa Massage (Level 1).'
+        },
+        th: {
+          badge: 'การแต่งตั้งระดับประเทศ', period: '2023 - ปัจจุบัน',
+          title: 'ผู้ทดสอบมาตรฐานฝีมือแรงงานแห่งชาติ (3 สาขา)',
+          desc: 'ได้รับการแต่งตั้งอย่างเป็นทางการจากกรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน ในสาขา Generative AI ระดับ 2, พนักงานนวดไทย ระดับ 1-2 และสปาตะวันตก ระดับ 1'
+        }
+      },
+      {
+        icon: '🎖️', color: '#6EE7B7', span: 'span-4',
+        en: {
+          badge: 'MINISTRY OF LABOUR · DSD', period: '2022 - PRESENT',
+          title: 'Official External Trainer (Computer & Digital Tech)',
+          desc: 'Selected and registered centrally as an Official External Trainer under the Department of Skill Development in Computer and Digital Technology.'
+        },
+        th: {
+          badge: 'กรมพัฒนาฝีมือแรงงาน', period: '2022 - ปัจจุบัน',
+          title: 'วิทยากรบุคคลภายนอกอย่างเป็นทางการ (หมวดดิจิทัล)',
+          desc: 'ได้รับการคัดเลือกและขึ้นทะเบียนเป็นวิทยากรบุคคลภายนอกของกรมพัฒนาฝีมือแรงงาน ในหมวดคอมพิวเตอร์และเทคโนโลยีดิจิทัล'
+        }
+      },
+      {
+        icon: '⭐', color: '#F9A8D4', span: 'span-4',
+        en: {
+          badge: 'PROFESSIONAL QUALIFICATION · TPQI', period: '2023',
+          title: 'TPQI Professional Qualification Level 4 & Level 5',
+          desc: 'Certified by the Thailand Professional Qualification Institute (TPQI) in Nuad Thai Practitioner Level 4 and Level 5, alongside BOI Advanced AI Programming and NVIDIA AI for All.'
+        },
+        th: {
+          badge: 'สถาบันคุณวุฒิวิชาชีพ (สคช.)', period: '2023',
+          title: 'คุณวุฒิวิชาชีพ ระดับ 4 และระดับ 5 (TPQI)',
+          desc: 'ได้รับรองคุณวุฒิวิชาชีพ ระดับ 4 และ ระดับ 5 จากสถาบันคุณวุฒิวิชาชีพ (องค์การมหาชน) ควบคู่กับวุฒิบัตรด้าน AI จาก BOI และ NVIDIA'
+        }
+      }
+    ];
+
+    function renderAwards() {
+      const grid = document.getElementById('awardsBentoGrid');
+      if (!grid) return;
+      grid.innerHTML = AWARDS_DATA.map(a => {
+        const d = a[currentLang];
+        return `
+          <article class="bento-card ${a.span}" data-spec="AwardCard">
+            <div class="card-meta-row">
+              <span class="card-badge" style="color:${a.color}; border-color:${a.color}55; background:${a.color}18;">${a.icon} ${d.badge}</span>
+              <span class="card-period">${d.period}</span>
+            </div>
+            <h3 class="card-h3">${d.title}</h3>
+            <p class="card-p" style="margin-bottom:0;">${d.desc}</p>
+          </article>`;
+      }).join('');
+      attachCardSpotlights();
+    }
+
+    function renderEvents() {
+      const grid = document.getElementById('eventsGalleryGrid');
+      const isEn = currentLang === 'en';
+      const catNames = {
+        industry: isEn ? 'INDUSTRY' : 'อุตสาหกรรม',
+        training: isEn ? 'TRAINING & SPEAKING' : 'งานวิทยากร & อบรม',
+        esport: isEn ? 'ESPORT' : 'อีสปอร์ต',
+        seminar: isEn ? 'SEMINARS' : 'สัมมนา',
+        university: isEn ? 'UNIVERSITY' : 'มหาวิทยาลัย',
+        mv: isEn ? 'ENTERTAINMENT' : 'งานด้านความบันเทิง',
+        volunteer: isEn ? 'VOLUNTEER' : 'อาสา'
+      };
+      const visibleItems = EVENTS_ARCHIVE.filter(ev => activeEventFilter === 'all' || ev.cat === activeEventFilter);
+      if (!visibleItems.length) {
+        grid.innerHTML = `
+          <div class="event-card" style="grid-column: 1 / -1; text-align:center; align-items:center; padding:2.2rem 1.5rem; border-style:dashed; cursor:default;">
+            <div style="font-size:1.4rem; margin-bottom:4px;">📌</div>
+            <div class="event-title">${isEn ? 'Updates coming soon' : 'อยู่ระหว่างอัปเดตข้อมูลเพิ่มเติม'}</div>
+            <div class="event-desc" style="max-width:440px;">${isEn ? 'Seminar highlights will be added to this category soon.' : 'รายการงานสัมมนาจะนำมาอัปเดตเพิ่มเติมในหมวดหมู่นี้เร็วๆ นี้'}</div>
+          </div>`;
+        return;
+      }
+      grid.innerHTML = visibleItems.map(ev => {
+        const d = ev[currentLang];
+        return `
+          <article class="event-card" data-evcat="${ev.cat}" style="cursor:default;">
+            <div class="event-card-top">
+              <div class="event-icon" style="background:${ev.color}1c; border:1px solid ${ev.color}44;">${ev.icon}</div>
+              <span class="event-cat-badge" style="color:${ev.color}; background:${ev.color}16; border:1px solid ${ev.color}38;">${catNames[ev.cat] || ev.cat}</span>
+            </div>
+            <div class="event-title">${d.title}</div>
+            <div class="event-desc">${d.desc}</div>
+            <div class="event-cta" style="color:var(--ink-tertiary);">${ev.tag}</div>
+          </article>`;
+      }).join('');
+    }
+
+    function renderServices() {
+      const srvColors = [
+        'color:#A598FF; border-color:rgba(132,112,255,0.4); background:rgba(132,112,255,0.14);',
+        'color:#FDE68A; border-color:rgba(251,191,36,0.38); background:rgba(251,191,36,0.12);',
+        'color:#7DD3FC; border-color:rgba(125,211,252,0.38); background:rgba(125,211,252,0.12);'
+      ];
+      document.getElementById('servicesGrid').innerHTML = SERVICES_DATA.map((s, idx) => {
+        const d = s[currentLang];
+        return `
+          <div class="service-card" data-spec="${s.spec}">
+            <span class="card-badge" style="align-self:flex-start; ${srvColors[idx] || ''}">${d.badge}</span>
+            <h3 class="card-h3">${d.title}</h3>
+            <p class="card-p" style="margin-bottom:0;">${d.desc}</p>
+          </div>`;
+      }).join('');
+    }
+
+    function renderRecommendations() {
+      const grid = document.getElementById('recommendationsGrid');
+      const disc = document.getElementById('recDisclaimerBox');
+      disc.style.display = currentLang === 'th' ? 'flex' : 'none';
+      grid.innerHTML = RECOMMENDATIONS.map(r => `
+        <div class="bento-card span-4" data-spec="Quote / ${r.name}">
+          <div class="quote-mark">“</div>
+          <p class="quote-body">${r[currentLang]}</p>
+          <div class="quote-author">
+            <div class="avatar-circle" style="background:${r.grad};">${r.initials}</div>
+            <div><div style="font-weight:700;font-size:0.9rem;">${r.name}</div><div style="font-size:0.76rem;color:var(--ink-secondary);">${r.title}</div></div>
+          </div>
+        </div>`).join('');
+      attachCardSpotlights();
+    }
+
+    function renderAbout() {
+      const isEn = currentLang === 'en';
+      document.getElementById('aboutGrid').innerHTML = `
+        <div class="bento-card span-7" data-spec="Card / Education">
+          <h3 class="card-h3">King Mongkut's Institute of Technology Ladkrabang (KMITL)</h3>
+          <p class="card-p">
+            ${isEn
+              ? 'Bachelor of Science in Information Technology (2015 - 2018), focused on <strong>Network and Systems</strong>. Admitted via <strong>Quota / Portfolio Admission</strong> under the <strong>Science Talent (Type 2)</strong> category in Information Technology (2015).'
+              : 'จบปริญญาตรี วิทยาศาสตรบัณฑิต สาขาเทคโนโลยีสารสนเทศ (2015 - 2018) แขนง <strong>Network and Systems</strong> ติดรอบ <strong>โควต้ายื่นพอร์ต ความสามารถพิเศษวิทยาศาสตร์ ประเภท 2 สาขา IT สจล. ปี 2558</strong> ค่ะ'}
+          </p>
+          <p class="card-p">
+            ${isEn
+              ? 'Graduation project: <strong>Wireless Network Positioning using RSSI and ED</strong>. Campus activities included President of Inphonic (Music Club), Head of Parade (Kaesad Game), U-League Esport Staff, Telecom Engineer Club, and School Building Volunteer Camps.'
+              : 'ทำโครงงานจบเรื่อง <strong>Wireless Network Positioning โดยใช้ RSSI และ ED</strong> และร่วมกิจกรรมมหาลัยหลายด้าน เช่น ประธานชมรมดนตรี Inphonic, หัวหน้าขบวนพาเหรดกีฬาแสด, สตาฟท์ U-League Esport และค่ายอาสาสร้างโรงเรียนค่ะ'}
+          </p>
+          <p class="card-p" style="margin-bottom:1.1rem;">
+            ${isEn
+              ? 'My interest in computers started at age 3. That curiosity has carried me across Network & Security, Full-Stack development, Product Management, Generative AI, and now independent Game Development.'
+              : 'เคธรู้ตัวว่าชอบคอมพิวเตอร์ตั้งแต่ 3 ขวบค่ะ ความสนใจนั้นเลยพาตัวเองมาเรียนรู้และทำงานจริงมาเรื่อยๆ ตั้งแต่ Network & Security, Full-Stack, Product Management, Generative AI จนถึงการทำเกมในตอนนี้ค่ะ'}
+          </p>
+          <div class="tag-group">
+            <span class="tech-tag">${isEn ? 'Thai (Native)' : 'ภาษาไทย (เจ้าของภาษา)'}</span>
+            <span class="tech-tag">${isEn ? 'English (Working)' : 'ภาษาอังกฤษ (ทำงานได้)'}</span>
+            <span class="tech-tag">${isEn ? 'Spanish (Elementary)' : 'ภาษาสเปน (พื้นฐาน)'}</span>
+            <span class="tech-tag">Network & Systems</span>
+            <span class="tech-tag">Python / C / SQL</span>
+            <span class="tech-tag">UX/UI & Agile</span>
+          </div>
+        </div>
+        <div class="bento-card span-5" data-spec="Card / Credentials">
+          <div class="card-meta-row">
+            <span class="card-badge" style="color:#FDE68A; border-color:rgba(251,191,36,0.38); background:rgba(251,191,36,0.12);">${isEn ? 'APPOINTMENTS & CERTIFICATIONS' : 'การแต่งตั้ง & วุฒิบัตร'}</span>
+          </div>
+          <h3 class="card-h3">${isEn ? 'Official Credentials & Continuous Learning' : 'วุฒิบัตรและการแต่งตั้งอย่างเป็นทางการ'}</h3>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:9px; font-size:0.85rem; color:var(--ink-secondary); margin-top:0.35rem; margin-bottom:1.1rem;">
+            <li>✦ <strong style="color:#fff;">National Skill Standard Testing Examiner</strong> (DSD): Generative AI Level 2, Thai Massage Level 1-2, Western Spa Massage Level 1</li>
+            <li>✦ <strong style="color:#fff;">${isEn ? 'Official External Trainer' : 'วิทยากรบุคคลภายนอก'}</strong> (${isEn ? 'Computer & Digital Technology, DSD since 2022' : 'หมวดคอมพิวเตอร์และเทคโนโลยีดิจิทัล กรมพัฒนาฝีมือแรงงาน ตั้งแต่ปี 2022'})</li>
+            <li>✦ <strong style="color:#fff;">BOI & NVIDIA AI</strong>: Advanced AI Programming (Drones, Robots, IoT) & NVIDIA AI for All</li>
+            <li>✦ <strong style="color:#fff;">DSD Professional Courses</strong>: UX/UI Design, Training Officer, Professional MC (Basic & Advanced), Barista & Bartender</li>
+          </ul>
+          <a href="https://www.linkedin.com/in/ayittik/details/certifications/" target="_blank" rel="noopener" class="ext-link-pill" style="align-self:flex-start;">
+            ${isEn ? '🏅 See All Licenses & Certifications on LinkedIn ↗' : '🏅 ดูวุฒิบัตรทั้งหมดบน LinkedIn ↗'}
+          </a>
+        </div>`;
+      attachCardSpotlights();
+    }
+
+    function renderNodePillsAndList() {
+      const nodeNavPills = document.getElementById('nodeNavPills');
+      const exploreListGrid = document.getElementById('exploreListGrid');
+      nodeNavPills.innerHTML = '';
+      exploreListGrid.innerHTML = '';
+      MIND_NODES.forEach((n, idx) => {
+        const d = n[currentLang];
+        const btn = document.createElement('button');
+        btn.className = `node-nav-btn ${idx === activeNodeIdx ? 'active' : ''}`;
+        btn.textContent = d.short;
+        btn.onclick = () => selectMindNode(idx, true);
+        nodeNavPills.appendChild(btn);
+
+        const item = document.createElement('div');
+        item.className = 'explore-list-item';
+        item.innerHTML = `
+          <div style="font-family:var(--font-mono); font-size:0.7rem; color:${n.color}; margin-bottom:6px;">${d.category}</div>
+          <div style="font-family:var(--font-display); font-weight:700; color:#fff; margin-bottom:6px;">${d.title}</div>
+          <div style="font-size:0.84rem; color:var(--ink-secondary);">${d.desc}</div>`;
+        item.onclick = () => {
+          document.getElementById('exploreListOverlay').classList.remove('open');
+          selectMindNode(idx, true);
+        };
+        exploreListGrid.appendChild(item);
+      });
+    }
+
+    function renderAIPrompts() {
+      const prompts = currentLang === 'en' ? [
+        { q: 'Give me a quick summary of Kathy\'s real background', lbl: '✨ Summary & Background' },
+        { q: 'Tell me about Finema (Verifined, E-Cert, ETDA) and Rabbit Finance', lbl: '💼 Finema E-Cert / ETDA & Rabbit Finance' },
+        { q: 'Tell me about her 3 game development projects and Cfx.re Game Admin work', lbl: '🎮 3 Games On Dev & Game Admin' },
+        { q: 'What are her official DSD examiner and trainer appointments?', lbl: '🏅 DSD Examiner & Trainer Roles' },
+        { q: 'What do her 6 LinkedIn recommendations say?', lbl: '⭐ 6 LinkedIn Recommendations' }
+      ] : [
+        { q: 'ช่วยสรุปประวัติและประสบการณ์จริงของเคธแบบสั้นๆ หน่อย', lbl: '✨ สรุปประวัติ & ประสบการณ์จริง' },
+        { q: 'เล่าผลงานที่ Finema (Verifined, E-Cert, ETDA) และ Rabbit Finance หน่อย', lbl: '💼 Finema E-Cert / ETDA & Rabbit Finance' },
+        { q: 'เล่าเรื่องโปรเจกต์เกม 3 เกมที่กำลังทำ และงาน Game Admin หน่อย', lbl: '🎮 โปรเจกต์เกม 3 เกม & Game Admin' },
+        { q: 'ตำแหน่งผู้ทดสอบมาตรฐานฝีมือแรงงานและวิทยากรกรมพัฒน์ฯ มีสาขาอะไรบ้าง?', lbl: '🏅 ผู้ทดสอบมาตรฐานฯ & วิทยากร' },
+        { q: 'เพื่อนร่วมงานทั้ง 6 คนบน LinkedIn พูดถึงเคธไว้ยังไงบ้าง?', lbl: '⭐ รีวิวจากเพื่อนร่วมงาน 6 ท่าน' }
+      ];
+      document.getElementById('promptChips').innerHTML = prompts.map(p =>
+        `<button class="prompt-chip" onclick="sendPreset('${p.q.replace(/'/g, "\\'")}')">${p.lbl}</button>`
+      ).join('');
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang-btn]').forEach(b => b.classList.toggle('active', b.dataset.langBtn === lang));
+
+      const t = UI_COPY[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+      document.getElementById('heroLead').innerHTML = t.heroLead;
+      document.getElementById('aiInput').placeholder = t.aiPlaceholder;
+
+      renderNodePillsAndList();
+      selectMindNode(activeNodeIdx, false);
+      renderWorkCards();
+      renderGames();
+      renderTimeline();
+      renderAwards();
+      renderEvents();
+      renderServices();
+      renderRecommendations();
+      renderAbout();
+      renderAIPrompts();
+
+      if (chatHistory.length === 0) {
+        document.getElementById('aiLog').innerHTML = `<div class="msg msg-ai">${t.aiWelcome}</div>`;
+      }
+      updateBgmUI();
+    }
+
+    /* =========================================================================
+       3. KEYBOARD SHORTCUTS & CARD SPOTLIGHTS
+       ========================================================================= */
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closeCaseModal(); closeContactModal(); }
+    });
+    function attachCardSpotlights() {
+      document.querySelectorAll('.bento-card').forEach(card => {
+        card.onmousemove = e => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+        };
+      });
+    }
+
+    /* =========================================================================
+       4. 3D VOLUMETRIC PERIWINKLE-VIOLET SATURN (#8470FF) ENGINE
+       ========================================================================= */
+    const canvas = document.getElementById('mindCanvas');
+    const canvasStage = document.getElementById('canvasStage');
+    const ctx = canvas.getContext('2d');
+    let cw = 0, ch = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let formation = 'saturn';
+
+    let camYaw = 0.28, camPitch = 0.34;
+    let targetYaw = 0.28, targetPitch = 0.34;
+    let isDragging = false, dragX = 0, dragY = 0;
+    let hoveredNodeIdx = -1;
+    let clock = 0;
+    let saturnCoreAlpha = 1;
+
+    const PLANET_R = 104, OBLATE = 0.90, AXIAL_TILT = -0.35;
+    const COS_TILT = Math.cos(AXIAL_TILT), SIN_TILT = Math.sin(AXIAL_TILT);
+    const SUN = { x: -0.62, y: -0.46, z: 0.63 };
+
+    const isSmallDevice = window.innerWidth < 768;
+    const BODY_COUNT = isSmallDevice ? 480 : 1080;
+    const RING_COUNT = isSmallDevice ? 860 : 1900;
+    const BG_STAR_COUNT = isSmallDevice ? 85 : 210;
+
+    const bgStars = [], bodyParticles = [], ringParticles = [];
+    const MOON_ORBITS = [
+      { angle: 0.10, radius: 2.68, yOff: -14, speed: 0.052 },
+      { angle: 1.00, radius: 2.82, yOff: 20,  speed: 0.046 },
+      { angle: 1.90, radius: 2.72, yOff: -10, speed: 0.050 },
+      { angle: 2.80, radius: 2.84, yOff: 16,  speed: 0.044 },
+      { angle: 3.70, radius: 2.68, yOff: -22, speed: 0.055 },
+      { angle: 4.60, radius: 2.78, yOff: 12,  speed: 0.048 },
+      { angle: 5.50, radius: 2.74, yOff: -8,  speed: 0.049 }
+    ];
+
+    function pickBandColor(lat) {
+      const a = Math.abs(lat);
+      if (a < 0.17) return ['#FFFBEB', '#FDE68A', '#EDE9FE'][Math.floor(Math.random() * 3)];
+      if (a < 0.38) return ['#A598FF', '#8470FF', '#F9A8D4'][Math.floor(Math.random() * 3)];
+      if (a < 0.58) return ['#7DD3FC', '#A598FF', '#E0D9FF'][Math.floor(Math.random() * 3)];
+      if (a < 0.78) return ['#6E5CE6', '#8470FF', '#93B4FF'][Math.floor(Math.random() * 3)];
+      return ['#BAE6FD', '#7DD3FC', '#C4B5FD'][Math.floor(Math.random() * 3)];
+    }
+
+    function initSaturnSystem() {
+      for (let i = 0; i < BG_STAR_COUNT; i++) {
+        bgStars.push({
+          nx: Math.random(), ny: Math.random(), r: Math.random() * 1.4 + 0.35,
+          baseAlpha: Math.random() * 0.55 + 0.16, twinkleSpeed: Math.random() * 1.8 + 0.6,
+          phase: Math.random() * Math.PI * 2, color: ['#ffffff', '#e0e7ff', '#ddd6fe', '#c7d2fe'][i % 4]
+        });
+      }
+      for (let i = 0; i < BODY_COUNT; i++) {
+        const lon = Math.random() * Math.PI * 2, lat = Math.asin(2 * Math.random() - 1);
+        const sinLat = Math.sin(lat), cosLat = Math.cos(lat), rJitter = PLANET_R * (0.985 + Math.random() * 0.03);
+        const sx = rJitter * cosLat * Math.cos(lon), sy = rJitter * sinLat * OBLATE, sz = rJitter * cosLat * Math.sin(lon);
+        const haloR = 175 + Math.random() * 135, haloA = Math.random() * Math.PI * 2;
+        const wx = (Math.random() - 0.5) * 520, wz = (Math.random() - 0.5) * 280;
+        bodyParticles.push({
+          lon, lat, rJitter, rotSpeed: 0.15 + (1 - Math.abs(sinLat)) * 0.12,
+          x: sx, y: sy, z: sz,
+          ring: { x: Math.cos(haloA) * haloR, y: (Math.random() - 0.5) * 44, z: Math.sin(haloA) * haloR },
+          wave: { x: wx, y: Math.sin(wx * 0.018) * 50 + Math.cos(wz * 0.022) * 30, z: wz },
+          size: Math.random() * 1.8 + 0.75, alpha: Math.random() * 0.5 + 0.45,
+          color: pickBandColor(sinLat), phase: Math.random() * Math.PI * 2
+        });
+      }
+      for (let i = 0; i < RING_COUNT; i++) {
+        const roll = Math.random();
+        let rad, color, alpha, size, sparkle = false;
+        if (roll < 0.14) {
+          rad = PLANET_R * (1.26 + Math.random() * 0.22);
+          color = Math.random() < 0.5 ? '#6E5CE6' : '#93B4FF';
+          alpha = 0.26 + Math.random() * 0.24; size = 0.7 + Math.random() * 0.9;
+        } else if (roll < 0.64) {
+          rad = PLANET_R * (1.50 + Math.random() * 0.44);
+          const pal = ['#FFFFFF', '#EDE9FE', '#C7BFFF', '#A598FF', '#8470FF', '#FDE68A'];
+          color = pal[Math.floor(Math.random() * pal.length)];
+          alpha = 0.46 + Math.random() * 0.48; size = 0.85 + Math.random() * 1.45; sparkle = Math.random() < 0.18;
+        } else if (roll < 0.665) {
+          rad = PLANET_R * (1.94 + Math.random() * 0.14);
+          color = '#818CF8'; alpha = 0.08 + Math.random() * 0.1; size = 0.6;
+        } else if (roll < 0.95) {
+          let t = Math.random(); if (t > 0.68 && t < 0.74) t += 0.08;
+          rad = PLANET_R * (2.08 + t * 0.39);
+          const palA = ['#E0E7FF', '#C7D2FE', '#A598FF', '#7DD3FC', '#F9A8D4', '#FFFFFF'];
+          color = palA[Math.floor(Math.random() * palA.length)];
+          alpha = 0.34 + Math.random() * 0.42; size = 0.75 + Math.random() * 1.25; sparkle = Math.random() < 0.14;
+        } else {
+          rad = PLANET_R * (2.54 + Math.random() * 0.045);
+          color = '#A598FF'; alpha = 0.52 + Math.random() * 0.35; size = 0.85 + Math.random() * 0.9; sparkle = true;
+        }
+        const angle = Math.random() * Math.PI * 2, yThick = (Math.random() - 0.5) * 3.8;
+        const keplerSpeed = 0.52 / Math.pow(rad / PLANET_R, 1.45), srR = rad * 1.08;
+        const wx = (Math.random() - 0.5) * 560, wz = (Math.random() - 0.5) * 320;
+        ringParticles.push({
+          rad, angle, yThick, keplerSpeed,
+          x: Math.cos(angle) * rad, y: yThick, z: Math.sin(angle) * rad,
+          ring: { x: Math.cos(angle) * srR, y: (Math.random() - 0.5) * 70, z: Math.sin(angle) * srR },
+          wave: { x: wx, y: Math.sin(wx * 0.018) * 54 + Math.cos(wz * 0.022) * 32, z: wz },
+          size, alpha, color, sparkle, phase: Math.random() * Math.PI * 2
+        });
+      }
+    }
+
+    function resize3D() {
+      const rect = canvasStage.getBoundingClientRect();
+      cw = Math.max(280, rect.width || window.innerWidth);
+      ch = Math.max(280, rect.height || window.innerHeight);
+      canvas.width = cw * dpr; canvas.height = ch * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function setFormation(mode, btn) {
+      formation = mode;
+      if (btn) {
+        document.querySelectorAll('.pill-seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      playNodeChime(mode === 'saturn' ? 523.25 : (mode === 'ring' ? 659.25 : 587.33));
+    }
+
+    canvas.addEventListener('pointerdown', e => { isDragging = true; dragX = e.clientX; dragY = e.clientY; });
+    window.addEventListener('pointermove', e => {
+      const rect = canvas.getBoundingClientRect();
+      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      if (isDragging) {
+        targetYaw += (e.clientX - dragX) * 0.0055;
+        targetPitch += (e.clientY - dragY) * 0.0045;
+        targetPitch = Math.max(-0.75, Math.min(0.85, targetPitch));
+        dragX = e.clientX; dragY = e.clientY;
+      } else {
+        hoveredNodeIdx = -1;
+        MIND_NODES.forEach((n, idx) => { if (n._sx !== undefined && Math.hypot(mx - n._sx, my - n._sy) < 30) hoveredNodeIdx = idx; });
+        canvas.style.cursor = hoveredNodeIdx !== -1 ? 'pointer' : 'grab';
+      }
+    });
+    window.addEventListener('pointerup', () => { isDragging = false; });
+    canvas.addEventListener('click', e => {
+      const rect = canvas.getBoundingClientRect();
+      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      MIND_NODES.forEach((n, idx) => { if (n._sx !== undefined && Math.hypot(mx - n._sx, my - n._sy) < 32) selectMindNode(idx, true); });
+    });
+
+    function project3D(lx, ly, lz, cosY, sinY, cosP, sinP, cx, cy, fov, worldScale) {
+      const tx = lx * COS_TILT - ly * SIN_TILT, ty = lx * SIN_TILT + ly * COS_TILT, tz = lz;
+      const x1 = tx * cosY + tz * sinY, z1 = -tx * sinY + tz * cosY;
+      const y1 = ty * cosP - z1 * sinP, z2 = ty * sinP + z1 * cosP;
+      const dist = fov + z2;
+      if (dist <= 30) return null;
+      const scale = (fov / dist) * worldScale;
+      return { sx: cx + x1 * scale, sy: cy + y1 * scale, z: z2, scale, vx: x1, vy: y1 };
+    }
+
+    function drawRoundedPill(x, y, text, color, isActive) {
+      ctx.font = `${isActive ? '700' : '600'} 11px "Space Grotesk", "Prompt", sans-serif`;
+      const tw = ctx.measureText(text).width;
+      const padX = 8, h = 20, w = tw + padX * 2;
+      const rx = x - w / 2, ry = y - h / 2;
+      ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(rx, ry, w, h, 10); else ctx.rect(rx, ry, w, h);
+      ctx.fillStyle = isActive ? 'rgba(20, 18, 46, 0.94)' : 'rgba(8, 9, 22, 0.8)';
+      ctx.fill();
+      ctx.strokeStyle = isActive ? color : 'rgba(165,152,255,0.24)';
+      ctx.lineWidth = isActive ? 1.25 : 0.8;
+      ctx.stroke();
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillStyle = isActive ? '#ffffff' : '#e4e3ff';
+      ctx.fillText(text, x, y + 0.5);
+    }
+
+    function animate3D() {
+      clock += 0.012;
+      if (!isDragging) targetYaw += 0.0014;
+      camPitch += (targetPitch - camPitch) * 0.055;
+      camYaw += (targetYaw - camYaw) * 0.055;
+      const targetCoreAlpha = formation === 'saturn' ? 1 : 0;
+      saturnCoreAlpha += (targetCoreAlpha - saturnCoreAlpha) * 0.06;
+
+      ctx.clearRect(0, 0, cw, ch);
+      const isMobileStage = window.innerWidth <= 920;
+      const cx = isMobileStage ? cw * 0.5 : cw * 0.43;
+      const cy = isMobileStage ? ch * 0.5 : ch * 0.57;
+      const worldScale = isMobileStage
+        ? Math.min(0.68, Math.min(cw, ch * 1.15) / 560)
+        : Math.min(1.1, Math.max(0.64, Math.min(cw * 0.62, ch * 0.78) / 560));
+      const fov = 560;
+      const cosY = Math.cos(camYaw), sinY = Math.sin(camYaw), cosP = Math.cos(camPitch), sinP = Math.sin(camPitch);
+
+      for (let i = 0; i < bgStars.length; i++) {
+        const s = bgStars[i];
+        ctx.globalAlpha = s.baseAlpha * (0.55 + 0.45 * Math.sin(clock * s.twinkleSpeed + s.phase));
+        ctx.fillStyle = s.color;
+        ctx.beginPath(); ctx.arc(s.nx * cw, s.ny * ch, s.r, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+
+      const nebR = 270 * worldScale;
+      const neb = ctx.createRadialGradient(cx, cy, 14 * worldScale, cx, cy, nebR);
+      neb.addColorStop(0, `rgba(132, 112, 255, ${0.22 * saturnCoreAlpha + 0.06})`);
+      neb.addColorStop(0.45, `rgba(91, 70, 232, ${0.12 * saturnCoreAlpha + 0.05})`);
+      neb.addColorStop(0.76, 'rgba(147, 180, 255, 0.04)');
+      neb.addColorStop(1, 'rgba(6, 6, 15, 0)');
+      ctx.fillStyle = neb; ctx.beginPath(); ctx.arc(cx, cy, nebR, 0, Math.PI * 2); ctx.fill();
+
+      const backRings = [], frontRings = [];
+      for (let i = 0; i < ringParticles.length; i++) {
+        const p = ringParticles[i];
+        let tx, ty, tz;
+        if (formation === 'saturn') {
+          const a = p.angle + clock * p.keplerSpeed;
+          tx = Math.cos(a) * p.rad; ty = p.yThick; tz = Math.sin(a) * p.rad;
+        } else if (formation === 'ring') {
+          const a = p.angle + clock * 0.14, r = p.rad * 1.12;
+          tx = Math.cos(a) * r; ty = p.ring.y + Math.sin(clock + p.phase) * 6; tz = Math.sin(a) * r;
+        } else {
+          tx = p.wave.x; ty = p.wave.y + Math.sin(clock * 1.5 + p.wave.x * 0.018) * 16; tz = p.wave.z;
+        }
+        p.x += (tx - p.x) * 0.075; p.y += (ty - p.y) * 0.075; p.z += (tz - p.z) * 0.075;
+        const proj = project3D(p.x, p.y, p.z, cosY, sinY, cosP, sinP, cx, cy, fov, worldScale);
+        if (!proj) continue;
+        let shadowDim = 1;
+        if (saturnCoreAlpha > 0.2 && proj.z > 0) {
+          if (p.x > 18 && p.z < -15 && Math.hypot(p.x * 0.55 + p.z * 0.82, p.y) < PLANET_R * 0.92) shadowDim = 1 - 0.78 * saturnCoreAlpha;
+        }
+        const item = { p, proj, shadowDim };
+        if (proj.z >= 0) backRings.push(item); else frontRings.push(item);
+      }
+
+      function renderRingBatch(batch) {
+        for (let i = 0; i < batch.length; i++) {
+          const { p, proj, shadowDim } = batch[i];
+          const twinkle = p.sparkle ? (0.65 + 0.35 * Math.sin(clock * 4.2 + p.phase)) : 1;
+          const depthFade = Math.max(0.18, Math.min(1, (380 - proj.z) / 520));
+          ctx.globalAlpha = p.alpha * depthFade * shadowDim * twinkle;
+          ctx.fillStyle = p.color;
+          ctx.beginPath(); ctx.arc(proj.sx, proj.sy, Math.max(0.55, p.size * proj.scale), 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+      }
+
+      renderRingBatch(backRings);
+
+      const coreScreenR = PLANET_R * worldScale;
+      if (saturnCoreAlpha > 0.02) {
+        ctx.save(); ctx.globalAlpha = saturnCoreAlpha;
+        ctx.save(); ctx.translate(cx, cy); ctx.rotate(AXIAL_TILT); ctx.scale(1, OBLATE);
+        const bodyGrad = ctx.createRadialGradient(-coreScreenR * 0.34, -coreScreenR * 0.32, coreScreenR * 0.06, 0, 0, coreScreenR * 1.04);
+        bodyGrad.addColorStop(0, '#493c8a'); bodyGrad.addColorStop(0.32, '#282058');
+        bodyGrad.addColorStop(0.65, '#131130'); bodyGrad.addColorStop(0.9, '#09091b'); bodyGrad.addColorStop(1, '#06060f');
+        ctx.fillStyle = bodyGrad; ctx.beginPath(); ctx.arc(0, 0, coreScreenR * 0.99, 0, Math.PI * 2); ctx.fill();
+        ctx.clip();
+        [
+          { y: -0.45, h: 0.16, col: 'rgba(125, 211, 252, 0.14)' },
+          { y: -0.18, h: 0.22, col: 'rgba(132, 112, 255, 0.20)' },
+          { y: 0.08,  h: 0.18, col: 'rgba(253, 230, 138, 0.13)' },
+          { y: 0.34,  h: 0.16, col: 'rgba(249, 168, 212, 0.12)' },
+          { y: 0.62,  h: 0.22, col: 'rgba(147, 180, 255, 0.12)' }
+        ].forEach(b => { ctx.fillStyle = b.col; ctx.fillRect(-coreScreenR, b.y * coreScreenR, coreScreenR * 2, b.h * coreScreenR); });
+        const rimGrad = ctx.createRadialGradient(coreScreenR * 0.16, coreScreenR * 0.16, coreScreenR * 0.72, 0, 0, coreScreenR * 1.02);
+        rimGrad.addColorStop(0, 'rgba(255,255,255,0)'); rimGrad.addColorStop(0.76, 'rgba(165, 152, 255, 0.12)');
+        rimGrad.addColorStop(0.94, 'rgba(214, 208, 255, 0.48)'); rimGrad.addColorStop(1, 'rgba(132, 112, 255, 0.42)');
+        ctx.fillStyle = rimGrad; ctx.beginPath(); ctx.arc(0, 0, coreScreenR, 0, Math.PI * 2); ctx.fill();
+        ctx.restore(); ctx.restore();
+      }
+
+      for (let i = 0; i < bodyParticles.length; i++) {
+        const p = bodyParticles[i];
+        let tx, ty, tz;
+        if (formation === 'saturn') {
+          const a = p.lon + clock * p.rotSpeed, cosLat = Math.cos(p.lat);
+          tx = p.rJitter * cosLat * Math.cos(a); ty = p.rJitter * Math.sin(p.lat) * OBLATE; tz = p.rJitter * cosLat * Math.sin(a);
+        } else if (formation === 'ring') {
+          const a = p.lon + clock * 0.12, r = 160 + (i % 120);
+          tx = Math.cos(a) * r; ty = p.ring.y + Math.sin(clock + p.phase) * 6; tz = Math.sin(a) * r;
+        } else {
+          tx = p.wave.x; ty = p.wave.y + Math.sin(clock * 1.5 + p.wave.x * 0.018) * 16; tz = p.wave.z;
+        }
+        p.x += (tx - p.x) * 0.075; p.y += (ty - p.y) * 0.075; p.z += (tz - p.z) * 0.075;
+        const proj = project3D(p.x, p.y, p.z, cosY, sinY, cosP, sinP, cx, cy, fov, worldScale);
+        if (!proj) continue;
+        if (saturnCoreAlpha > 0.35 && proj.z > 14 * worldScale) continue;
+        let light = 0.85;
+        if (saturnCoreAlpha > 0.2) {
+          const len = Math.hypot(proj.vx, proj.vy, -proj.z) || 1;
+          light = Math.max(0.15, Math.min(1.15, 0.3 + ((proj.vx * SUN.x + proj.vy * SUN.y + (-proj.z) * SUN.z) / len) * 0.85));
+        }
+        ctx.globalAlpha = Math.min(1, p.alpha * light);
+        ctx.fillStyle = p.color;
+        ctx.beginPath(); ctx.arc(proj.sx, proj.sy, Math.max(0.6, p.size * proj.scale), 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+
+      ctx.save();
+      renderRingBatch(frontRings);
+      ctx.globalCompositeOperation = 'lighter';
+      for (let i = 0; i < frontRings.length; i++) {
+        const { p, proj } = frontRings[i];
+        if (!p.sparkle) continue;
+        ctx.globalAlpha = (0.35 + 0.45 * Math.sin(clock * 4.5 + p.phase)) * 0.55;
+        ctx.fillStyle = p.color;
+        ctx.beginPath(); ctx.arc(proj.sx, proj.sy, Math.max(1.2, p.size * 1.9 * proj.scale), 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+
+      const projectedMoons = MIND_NODES.map((n, idx) => {
+        const orb = MOON_ORBITS[idx], a = orb.angle + clock * orb.speed, r = PLANET_R * orb.radius;
+        n._orbAngle = a;
+        const proj = project3D(Math.cos(a) * r, orb.yOff, Math.sin(a) * r, cosY, sinY, cosP, sinP, cx, cy, fov, worldScale);
+        if (!proj) return null;
+        n._sx = proj.sx; n._sy = proj.sy;
+        return { n, idx, proj };
+      }).filter(Boolean).sort((a, b) => b.proj.z - a.proj.z);
+
+      projectedMoons.forEach(({ n, idx, proj }) => {
+        const isActive = idx === activeNodeIdx, isHover = idx === hoveredNodeIdx;
+        const pulse = isActive ? Math.sin(clock * 3.8) * 3.2 : 0;
+        const { sx, sy, scale } = proj;
+        ctx.fillStyle = n.color + (isActive ? '40' : '1c');
+        ctx.beginPath(); ctx.arc(sx, sy, (isActive ? 21 : 13) * scale + pulse, 0, Math.PI * 2); ctx.fill();
+        if (isActive || isHover) {
+          ctx.strokeStyle = n.color; ctx.lineWidth = 1.4;
+          ctx.beginPath(); ctx.arc(sx, sy, 14 * scale + pulse * 0.4, 0, Math.PI * 2); ctx.stroke();
+        }
+        const mg = ctx.createRadialGradient(sx - 2 * scale, sy - 2 * scale, 1, sx, sy, 9 * scale);
+        mg.addColorStop(0, '#ffffff'); mg.addColorStop(0.55, n.color); mg.addColorStop(1, n.color + '11');
+        ctx.fillStyle = mg; ctx.beginPath(); ctx.arc(sx, sy, (isActive ? 9 : 6.8) * scale, 0, Math.PI * 2); ctx.fill();
+        drawRoundedPill(sx, sy + 20 * scale, n[currentLang].short, n.color, isActive || isHover);
+      });
+
+      requestAnimationFrame(animate3D);
+    }
+
+    let autoOrbitTimer = null;
+    function resetAutoOrbit() {
+      clearInterval(autoOrbitTimer);
+      autoOrbitTimer = setInterval(() => {
+        if (!isDragging) selectMindNode((activeNodeIdx + 1) % MIND_NODES.length, false, false);
+      }, 25000);
+    }
+
+    function selectMindNode(idx, playSound = false, userInitiated = true) {
+      activeNodeIdx = idx;
+      const n = MIND_NODES[idx], d = n[currentLang];
+      document.getElementById('drawerCategory').textContent = d.category;
+      document.getElementById('drawerIndex').textContent = `0${idx + 1} / 0${MIND_NODES.length}`;
+      document.getElementById('drawerTitle').textContent = d.title;
+      document.getElementById('drawerDesc').textContent = d.desc;
+      document.getElementById('drawerChips').innerHTML = d.chips.map(c => `<span class="mini-chip">${c}</span>`).join('');
+
+      const curAngle = n._orbAngle !== undefined ? n._orbAngle : MOON_ORBITS[idx].angle;
+      targetYaw = -curAngle + Math.PI * 0.5;
+      targetPitch = 0.34 + (MOON_ORBITS[idx].yOff / 140);
+
+      const actionBtn = document.getElementById('drawerActionBtn');
+      const actionLabel = document.getElementById('drawerActionLabel');
+      actionLabel.textContent = d.cta;
+      actionBtn.onclick = () => {
+        const targetEl = document.getElementById(n.targetSection || 'work');
+        if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth' });
+      };
+      document.querySelectorAll('.node-nav-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+      if (playSound) playNodeChime(440 + idx * 55);
+      if (userInitiated) resetAutoOrbit();
+    }
+
+    document.getElementById('toggleExploreListBtn').addEventListener('click', () => document.getElementById('exploreListOverlay').classList.toggle('open'));
+    document.getElementById('closeExploreListBtn').addEventListener('click', () => document.getElementById('exploreListOverlay').classList.remove('open'));
+
+    /* =========================================================================
+       5. SPACE AMBIENT BGM LOOP ENGINE (Web Audio API · 20% Soft Volume)
+       ========================================================================= */
+    let audioCtx = null, ambientNodes = null, bgmPlaying = false, shimmerTimer = null;
+
+    function ensureAudioCtx() {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function playNodeChime(freq = 523.25) {
+      try {
+        const ac = ensureAudioCtx(); if (!ac) return;
+        const osc = ac.createOscillator(), gain = ac.createGain();
+        osc.type = 'sine'; osc.frequency.setValueAtTime(freq, ac.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(freq * 1.005, ac.currentTime + 0.45);
+        gain.gain.setValueAtTime(0.0005, ac.currentTime);
+        gain.gain.linearRampToValueAtTime(0.010, ac.currentTime + 0.04);
+        gain.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + 0.75);
+        osc.connect(gain); gain.connect(ac.destination); osc.start(); osc.stop(ac.currentTime + 0.78);
+      } catch (_) {}
+    }
+
+    function updateBgmUI() {
+      const playIcon = document.getElementById('bgmPlayIcon');
+      const pauseIcon = document.getElementById('bgmPauseIcon');
+      const navBtn = document.getElementById('navBgmBtn');
+      if (playIcon) playIcon.style.display = bgmPlaying ? 'none' : 'block';
+      if (pauseIcon) pauseIcon.style.display = bgmPlaying ? 'block' : 'none';
+      if (navBtn) navBtn.classList.toggle('active', bgmPlaying);
+    }
+
+    function startSpaceBgm() {
+      try {
+        const ac = ensureAudioCtx(); if (!ac) return;
+        if (!ambientNodes) {
+          const filter = ac.createBiquadFilter();
+          filter.type = 'lowpass';
+          filter.frequency.setValueAtTime(420, ac.currentTime);
+          filter.Q.setValueAtTime(1.2, ac.currentTime);
+
+          const lfo = ac.createOscillator();
+          const lfoGain = ac.createGain();
+          lfo.type = 'sine';
+          lfo.frequency.setValueAtTime(0.08, ac.currentTime);
+          lfoGain.gain.setValueAtTime(170, ac.currentTime);
+          lfo.connect(lfoGain);
+          lfoGain.connect(filter.frequency);
+          lfo.start();
+
+          const master = ac.createGain();
+          master.gain.setValueAtTime(0.0005, ac.currentTime);
+          master.gain.linearRampToValueAtTime(0.0075, ac.currentTime + 2.2);
+          filter.connect(master);
+          master.connect(ac.destination);
+
+          const freqs = [110, 164.81, 246.94, 277.18, 329.63];
+          const oscs = freqs.map((f, i) => {
+            const o = ac.createOscillator();
+            o.type = i < 2 ? 'triangle' : 'sine';
+            o.frequency.setValueAtTime(f, ac.currentTime);
+            o.detune.setValueAtTime((i - 2) * 5, ac.currentTime);
+            o.connect(filter);
+            o.start();
+            return o;
+          });
+          ambientNodes = { oscs, lfo, master, filter };
+        }
+        bgmPlaying = true;
+        updateBgmUI();
+        clearInterval(shimmerTimer);
+        const shimmerNotes = [523.25, 659.25, 783.99, 987.77, 1174.66];
+        shimmerTimer = setInterval(() => {
+          if (!bgmPlaying) return;
+          const note = shimmerNotes[Math.floor(Math.random() * shimmerNotes.length)];
+          playNodeChime(note);
+        }, 7200);
+      } catch (_) {}
+    }
+
+    function stopSpaceBgm() {
+      bgmPlaying = false;
+      clearInterval(shimmerTimer);
+      updateBgmUI();
+      if (!ambientNodes || !audioCtx) return;
+      try {
+        const now = audioCtx.currentTime;
+        ambientNodes.master.gain.cancelScheduledValues(now);
+        ambientNodes.master.gain.linearRampToValueAtTime(0.0001, now + 0.5);
+        const old = ambientNodes; ambientNodes = null;
+        setTimeout(() => {
+          old.oscs.forEach(o => { try { o.stop(); } catch (_) {} });
+          try { old.lfo.stop(); } catch (_) {}
+        }, 550);
+      } catch (_) { ambientNodes = null; }
+    }
+
+    function toggleSpaceBgm() {
+      if (bgmPlaying) stopSpaceBgm(); else startSpaceBgm();
+    }
+
+    document.getElementById('bgmPlayBtn').addEventListener('click', toggleSpaceBgm);
+    document.getElementById('navBgmBtn').addEventListener('click', toggleSpaceBgm);
+
+    const entryGate = document.getElementById('entryGate');
+    document.getElementById('btnStepInside').addEventListener('click', () => { entryGate.classList.add('hidden'); startSpaceBgm(); });
+    document.getElementById('replayGateBtn').addEventListener('click', () => { entryGate.classList.remove('hidden'); });
+
+    /* =========================================================================
+       6. FILTERS & CASE MODAL
+       ========================================================================= */
+    function filterCases(cat, btn) {
+      activeCaseFilter = cat;
+      btn.parentElement.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.case-card').forEach(card => card.classList.toggle('hidden-card', cat !== 'all' && card.dataset.category !== cat));
+    }
+    function filterEvents(cat, btn) {
+      activeEventFilter = cat;
+      btn.parentElement.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderEvents();
+    }
+
+    function openCaseModal(key) {
+      const cs = CASE_STUDIES.find(c => c.key === key);
+      if (!cs) return;
+      const d = cs[currentLang], t = UI_COPY[currentLang];
+      const driveBtn = cs.driveLink ? `<a href="${cs.driveLink}" target="_blank" rel="noopener" class="ext-link-pill">${currentLang === 'en' ? cs.driveLabelEn : cs.driveLabelTh}</a>` : '';
+      document.getElementById('caseModalContent').innerHTML = `
+        <div class="eyebrow" style="margin-bottom:8px;">${d.badge} · ${d.period}</div>
+        <h3 style="font-family:var(--font-display); font-size:1.5rem; font-weight:700; color:#fff; line-height:1.25; margin-bottom:0.9rem;">${d.title}</h3>
+        <p style="color:var(--ink-secondary); margin-bottom:1.35rem;">${d.summary}</p>
+        <div style="display:flex; flex-direction:column; gap:0.9rem; margin-bottom:1.35rem;">
+          <div style="padding:0.95rem; border-radius:12px; background:rgba(249,168,212,0.08); border:1px solid rgba(249,168,212,0.22);">
+            <div style="font-family:var(--font-mono); font-size:0.7rem; color:#fbcfe8; margin-bottom:4px;">${t.modalChallenge}</div>
+            <div style="font-size:0.89rem; color:#ecebff;">${d.problem}</div>
+          </div>
+          <div style="padding:0.95rem; border-radius:12px; background:rgba(132,112,255,0.1); border:1px solid rgba(165,152,255,0.28);">
+            <div style="font-family:var(--font-mono); font-size:0.7rem; color:#c7bfff; margin-bottom:6px;">${t.modalBuilt}</div>
+            <ul style="padding-left:1.1rem; font-size:0.88rem; color:#ecebff; display:flex; flex-direction:column; gap:6px;">${d.action.map(a => `<li>${a}</li>`).join('')}</ul>
+          </div>
+          <div style="padding:0.95rem; border-radius:12px; background:rgba(110,231,183,0.08); border:1px solid rgba(110,231,183,0.22);">
+            <div style="font-family:var(--font-mono); font-size:0.7rem; color:#a7f3d0; margin-bottom:4px;">${t.modalOutcome}</div>
+            <div style="font-size:0.89rem; color:#ecebff;">${d.result}</div>
+          </div>
+        </div>
+        <div class="tag-group" style="margin-bottom:1.35rem;">${d.tags.map(tg => `<span class="tech-tag">${tg}</span>`).join('')}</div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+          ${driveBtn}
+          <button onclick="closeCaseModal(); openContactModal(true);" class="btn-primary-glow" style="padding:10px 18px; font-size:0.84rem;">${t.modalDiscuss}</button>
+          <button onclick="closeCaseModal(); document.getElementById('ask-ai').scrollIntoView({behavior:'smooth'});" class="btn-ghost" style="padding:10px 16px; font-size:0.84rem;">${t.modalAskAI}</button>
+        </div>`;
+      document.getElementById('caseModal').classList.add('open');
+    }
+    function closeCaseModal() { document.getElementById('caseModal').classList.remove('open'); }
+    document.getElementById('caseModal').addEventListener('click', e => { if (e.target.id === 'caseModal') closeCaseModal(); });
+
+    /* =========================================================================
+       7. BILINGUAL ASK KATHY'S AI
+       ========================================================================= */
+    const aiLog = document.getElementById('aiLog'), aiInput = document.getElementById('aiInput'), chatHistory = [];
+    const KNOWLEDGE_BASE = [
+      {
+        keys: ['summary', 'background', 'who', 'overview', 'สรุป', 'ประวัติ', 'คือใคร', 'แนะนำตัว'],
+        en: '<strong>Kittiya Asaisart (Kathy)</strong> has hands-on experience across <strong>Product & Project Management, Technology & Business Operations, Training, and Game Development</strong>:<br><br>• <strong>Current:</strong> Technology & Business Operations at Wansida Clinic (initiated a digital booking queue system using Product Owner practices), National Skill Standard Testing Examiner (3 fields), DSD External Trainer, and developing 3 independent game projects.<br>• <strong>Previous Roles:</strong> Video Game Administrator & Community Manager (Cfx.re), Product Owner at Rabbit Finance (now Rabbit Care), PO/BA & Project Coordinator at Finema (Verifined e-KYC, E-Cert, ETDA), Full Stack -> PO at Efficient dot GURU, Full Stack at Penguin Digital, BA at HODCOT (AIS project), and Security Engineer Intern at DCS (Datapro).',
+        th: '<strong>เคธ (กฤตติยา อาศัยศาสน์)</strong> มีประสบการณ์ทำงานจริงทั้งฝั่ง <strong>Product & Project Management, Technology & Business Operations, งานสอน และ Game Development</strong> ค่ะ<br><br>• <strong>ปัจจุบัน:</strong> ดูแล Technology & Business Operations ที่ Wansida Clinic (เริ่มจากใช้กระบวนการแบบ Product Owner ทำระบบจองคิวดิจิทัล), ผู้ทดสอบมาตรฐานฝีมือแรงงาน 3 สาขา, วิทยากรภายนอกกรมพัฒนาฝีมือแรงงาน และกำลังพัฒนาเกมอิสระ 3 โปรเจกต์<br>• <strong>ก่อนหน้านี้:</strong> เคยเป็น Video Game Admin (Cfx.re), PO ที่ Rabbit Finance (ปัจจุบันคือ Rabbit Care), PO/BA & Project Coordinator ที่ Finema (Verifined, E-Cert, ETDA), Full Stack -> PO ที่ Efficient dot GURU, Full Stack ที่ Penguin Digital, BA ที่ HODCOT (โปรเจกต์ AIS) และฝึกงาน Security Engineer ที่ DCS ค่ะ'
+      },
+      {
+        keys: ['finema', 'etda', 'e-cert', 'ecert', 'verifined', 'rabbit', 'wansida', 'ais', 'rsp', 'hodcot', 'po', 'product', 'ผลงาน'],
+        en: 'Key project highlights:<br><br>1. <strong>HODCOT | AIS Real-time Sales Performance (RSP, Nov 2021 - Jan 2022):</strong> Business Analyst conducting Impact Analysis, Requirement Documentation, and transaction reconciliation logic across EasyApp, ROM, and mPAY for Topup, Prepaid, Postpaid, VAS, and FBB channels (covering commission estimates and ARS View / MyGoal dashboards).<br>2. <strong>Finema:</strong> PO & BA on Blockchain Digital Identity products including <strong>Verifined (e-KYC)</strong> and <strong>E-Cert</strong>, plus Project Coordinator for an <strong>ETDA</strong> Social Media Mobile Application and participant in ETDA Testbed (medical reimbursement e-documents).<br>3. <strong>Rabbit Finance (now Rabbit Care):</strong> PO for auto-insurance products, executive sales dashboard, and call-center tools.<br>4. <strong>Wansida Clinic:</strong> Applied PO practices to build a digital booking queue system, then expanded into business operations.',
+        th: 'ผลงานและโปรเจกต์สำคัญของเคธค่ะ:<br><br>1. <strong>HODCOT | โครงการ AIS Real-time Sales Performance (RSP, พ.ย. 2021 - ม.ค. 2022):</strong> เป็น Business Analyst ทำ Impact Analysis, เอกสาร Requirement และวิเคราะห์เงื่อนไขการเทียบข้อมูลธุรกรรมระหว่าง EasyApp, ROM และ mPAY ครอบคลุม Topup, Prepaid, Postpaid, VAS และ FBB รวมถึงสเปก Dashboard, ARS View (MyGoal) และการคำนวณค่าคอมมิชชัน<br>2. <strong>Finema:</strong> เป็น PO & BA ในงาน Blockchain ทำระบบยืนยันตัวตน <strong>Verifined (e-KYC)</strong> และ <strong>E-Cert</strong> รวมถึงเป็น Project Coordinator ให้โครงการ Mobile Application ของ <strong>ETDA</strong> และร่วมสัมมนา ETDA Testbed ด้านเอกสารอิเล็กทรอนิกส์ทางการแพทย์<br>3. <strong>Rabbit Finance (ปัจจุบันคือ Rabbit Care):</strong> เป็น PO ดูแลระบบประกันรถยนต์, Dashboard ยอดขาย และเครื่องมือ Call Center<br>4. <strong>Wansida Clinic:</strong> ใช้กระบวนการแบบ PO ริเริ่มทำระบบจองคิวดิจิทัล ก่อนขยายมาดูแลฝั่ง Business Operations ค่ะ'
+      },
+      {
+        keys: ['game', 'unity', 'fill', 'tiny', 'forgotten', 'mcp', 'cfx', 'admin', 'stream', 'twitch', 'เกม', 'แอดมิน'],
+        en: 'Kathy\'s Game Development & Gaming Industry background:<br><br>• <strong>3 Games Currently in Development:</strong> 1. <strong>Fill a Word (Thai Edition)</strong>, 2. <strong>Tiny Paw Island</strong>, and 3. <strong>Forgotten Island</strong>, built using modern technologies alongside AI-assisted workflows (including MCP and exploring Unity Spark).<br>• <strong>Video Game Administrator & Community Manager (Cfx.re, Aug 2022 - Jul 2023):</strong> Full-time night-shift role managing Discord communities, tickets, in-game transactions, events, player issues, and server coordination with developers.<br>• <strong>Streaming & Esport:</strong> Tech & Gaming Streamer (Twitch/YouTube/Facebook) and U-League Esport Staff.',
+        th: 'ด้านการพัฒนาเกมและประสบการณ์ในอุตสาหกรรมเกม:<br><br>• <strong>เกมที่อยู่ภายใต้การพัฒนา 3 เกม:</strong> 1. <strong>Fill a Word (Thai Edition)</strong>, 2. <strong>Tiny Paw Island</strong> และ 3. <strong>Forgotten Island</strong> โดยประยุกต์ใช้เทคโนโลยีต่างๆ ควบคู่กับเทคโนโลยี AI ในการพัฒนา (รวมถึง MCP และการทดลอง Unity Spark)<br>• <strong>Video Game Administrator & Community Manager (Cfx.re, ส.ค. 2022 - ก.ค. 2023):</strong> ปฏิบัติงานประจำกะกลางคืนเพื่อสร้างประสบการณ์ตรงในอุตสาหกรรมเกม ดูแลคอมมูนิตี้ Discord, Ticket, กิจกรรม และประสานงานเซิร์ฟเวอร์กับทีม Developer<br>• <strong>สตรีมเกม & อีสปอร์ต:</strong> จัดทำช่อง Live Streaming ด้านเทคโนโลยีและเกม และเป็นสตาฟท์ U-League Esport'
+      },
+      {
+        keys: ['dsd', 'examiner', 'trainer', 'testing', 'e-test', 'cert', 'kmitl', 'quota', 'dcs', 'security', 'award', 'ผู้ทดสอบ', 'วิทยากร', 'กรมพัฒน์', 'ศูนย์ทดสอบ', 'รางวัล'],
+        en: 'Official appointments, testing center & honors:<br><br>• <strong>Wansida Skill Standard Testing Center:</strong> Information Technology Officer & E-Testing System Administrator at a private testing center officially licensed by the Department of Skill Development, Ministry of Labour.<br>• <strong>National Skill Standard Testing Examiner (3 Fields):</strong> Generative AI (Level 2), Thai Massage (Level 1-2), and Western Spa Massage (Level 1).<br>• <strong>External Trainer (DSD, since 2022):</strong> Computer & Digital Technology.<br>• <strong>Education & Honors:</strong> B.Sc. IT (KMITL, Science Talent Type 2 Quota 2015), 1st Runner-Up Award in Smart City Management Capstone Project, and Security Engineer Intern at Datapro Computer Systems (DCS).',
+        th: 'การแต่งตั้ง ศูนย์ทดสอบฯ และเกียรติประวัติ:<br><br>• <strong>ศูนย์ทดสอบมาตรฐานฝีมือแรงงานวรรษิดา:</strong> เจ้าหน้าที่ฝ่ายสารสนเทศและผู้ดูแลระบบ (Admin) ดูแลงานเทคโนโลยีสารสนเทศและระบบการทดสอบ E-Testing System ภายในศูนย์ทดสอบเอกชนที่ได้รับอนุญาตจากกรมพัฒนาฝีมือแรงงาน<br>• <strong>ผู้ทดสอบมาตรฐานฝีมือแรงงาน (3 สาขา):</strong> Generative AI ระดับ 2, พนักงานนวดไทย ระดับ 1-2 และสปาตะวันตก ระดับ 1<br>• <strong>วิทยากรบุคคลภายนอกกรมพัฒนาฝีมือแรงงาน (ตั้งแต่ปี 2022):</strong> หมวดคอมพิวเตอร์และเทคโนโลยีดิจิทัล<br>• <strong>การศึกษาและรางวัล:</strong> ป.ตรี IT สจล. รอบโควต้า (ความสามารถพิเศษวิทยาศาสตร์ ประเภท 2 ปี 2558), รางวัลรองชนะเลิศอันดับ 1 โครงงาน Capstone Smart City Management Scenario และฝึกงาน Security Engineer ที่ DCS'
+      },
+      {
+        keys: ['recommend', 'colleague', 'review', 'linkedin', '6', 'รีวิว', 'เพื่อนร่วมงาน', 'คำแนะนำ'],
+        en: 'All 6 LinkedIn recommendations highlight her versatility across tech and product (Piyapa, Blockfint), Agile discipline (Nichamon, ttb bank), positive problem-solving energy (Peerapark, Ex-Accenture), attention to detail at DCS (Sutita, Univ. of Manchester), warm team support (Jirawan, Bitkub / Ex-KBTG), and BA/PM understanding (Chatchai). You can read the originals on LinkedIn!',
+        th: 'คำแนะนำจากเพื่อนร่วมงานทั้ง 6 ท่านบน LinkedIn พูดถึงความหลากหลายทางเทคนิคและ Product (คุณ Piyapa, Blockfint), การทำงานแบบ Agile ที่รับผิดชอบสูง (คุณ Nichamon, ttb bank), พลังบวกและโฟกัสการแก้ปัญหา (คุณ Peerapark, Ex-Accenture), ความละเอียดตอนฝึกงานที่ DCS (คุณ Sutita, Univ. of Manchester), ความอบอุ่นในการช่วยทีม (คุณ Jirawan, Bitkub / อดีต KBTG) และความเข้าใจงาน BA/PM (คุณ Chatchai) ค่ะ'
+      }
+    ];
+
+    function appendMsg(html, role) {
+      const div = document.createElement('div');
+      div.className = `msg ${role === 'user' ? 'msg-user' : 'msg-ai'}`;
+      div.innerHTML = html;
+      aiLog.appendChild(div); aiLog.scrollTop = aiLog.scrollHeight;
+      return div;
+    }
+    function sendPreset(q) { aiInput.value = q; handleUserQuery(); }
+    function handleUserQuery() {
+      const q = aiInput.value.trim(); if (!q) return;
+      appendMsg(q.replace(/</g, '&lt;'), 'user');
+      chatHistory.push(`Visitor: ${q}`); aiInput.value = '';
+      const thinking = appendMsg(`<span style="opacity:0.7;">${currentLang === 'en' ? 'Looking up Kathy\'s profile...' : 'กำลังค้นข้อมูลของเคธให้แป๊บนะคะ...'}</span>`, 'ai');
+      setTimeout(() => {
+        const lower = q.toLowerCase();
+        const found = KNOWLEDGE_BASE.find(item => item.keys.some(k => lower.includes(k)));
+        const fallback = currentLang === 'en'
+          ? 'Thanks for asking! Kathy\'s background spans Product Ownership (Rabbit Finance, Finema), Tech & Business Operations (Wansida Clinic), Game Admin (Cfx.re), 3 active Game Dev projects, and DSD Generative AI Level 2 Examiner. Click <strong>"Talk to the real Kathy"</strong> above to reach her directly.'
+          : 'ขอบคุณที่ถามนะคะ! เคธมีประสบการณ์ทั้งสาย Product Owner (Rabbit Finance, Finema), Tech & Business Operations (Wansida Clinic), Game Admin (Cfx.re), กำลังพัฒนาเกม 3 โปรเจกต์ และเป็นผู้ทดสอบมาตรฐานฝีมือแรงงาน GenAI ระดับ 2 ค่ะ กดปุ่ม <strong>"คุยกับเคธตัวจริง"</strong> ด้านบนเพื่อส่งคำถามตรงถึงเคธได้เลยนะคะ';
+        const ans = found ? found[currentLang] : fallback;
+        thinking.innerHTML = ans;
+        chatHistory.push(`Kathy AI: ${ans.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 170)}...`);
+        aiLog.scrollTop = aiLog.scrollHeight;
+      }, 320);
+    }
+
+    /* =========================================================================
+       8. CONTACT HANDOFF MODAL & SCROLL-SPY
+       ========================================================================= */
+    const contactModal = document.getElementById('contactModal');
+    function openContactModal(includeHandoff = false) {
+      const wrap = document.getElementById('handoffSummaryWrap');
+      if (includeHandoff && chatHistory.length > 0) {
+        const summary = `Hi Kathy,\n\nI explored your interactive Saturn portfolio and chatted with your AI assistant. Here is what we discussed:\n\n${chatHistory.join('\n')}\n\nLet's connect!`;
+        document.getElementById('handoffSummaryText').textContent = summary;
+        document.getElementById('mailtoWithContext').href = `mailto:kt.bkkwork@gmail.com?subject=${encodeURIComponent('Hello Kathy - From your Interactive Portfolio')}&body=${encodeURIComponent(summary)}`;
+        wrap.style.display = 'block';
+      } else {
+        wrap.style.display = 'none';
+      }
+      contactModal.classList.add('open');
+    }
+    function closeContactModal() { contactModal.classList.remove('open'); }
+    document.getElementById('openContactTop').addEventListener('click', () => openContactModal(chatHistory.length > 0));
+    document.getElementById('handoffBtn').addEventListener('click', () => openContactModal(true));
+    contactModal.addEventListener('click', e => { if (e.target === contactModal) closeContactModal(); });
+    document.getElementById('copyHandoffBtn').addEventListener('click', function () {
+      const txt = document.getElementById('handoffSummaryText').textContent;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+      this.textContent = currentLang === 'en' ? '✓ Copied' : '✓ คัดลอกแล้ว';
+      setTimeout(() => { this.textContent = UI_COPY[currentLang].modalCopyBtn; }, 1800);
+    });
+
+    const sections = ['mind-universe', 'work', 'services', 'journey', 'awards', 'games', 'events', 'about', 'endorsements', 'ask-ai'];
+    function updateScrollSpy() {
+      let current = 'mind-universe';
+      const triggerY = 170;
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= triggerY) current = id;
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
+        current = 'ask-ai';
+      }
+      document.querySelectorAll('.world-tab').forEach(tab => tab.classList.toggle('active', tab.dataset.section === current));
+    }
+    window.addEventListener('scroll', updateScrollSpy, { passive: true });
+
+    /* =========================================================================
+       9. BOOTSTRAP
+       ========================================================================= */
+    initSaturnSystem();
+    setLanguage('en');
+    resize3D();
+    updateScrollSpy();
+    resetAutoOrbit();
+    window.addEventListener('resize', resize3D);
+    animate3D();
+  </script>
+</body>
+</html>
