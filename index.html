@@ -1378,17 +1378,18 @@
         code: 'GAME 03 · IN DEVELOPMENT',
         gradient: 'linear-gradient(135deg, rgba(253,230,138,0.24), rgba(110,231,183,0.16), rgba(12,13,27,0.92))',
         icon: '🏝️',
+        url: 'https://kt-tech4.github.io/Forgotten-Island/about.html',
         en: {
           title: 'Forgotten Island',
           status: 'In Active Development',
-          desc: 'An exploration-themed island game project currently in development, combining interactive systems, gameplay prototyping, and AI-assisted development (including MCP and exploring Unity Spark).',
-          tags: ['Exploration', 'Prototyping', 'MCP & AI Tools', 'Unity Spark']
+          desc: 'An exploration-themed island game project currently in development, combining interactive systems, gameplay prototyping, and AI-assisted development using AI tools.',
+          tags: ['Exploration', 'Prototyping', 'AI Tools']
         },
         th: {
           title: 'Forgotten Island',
           status: 'อยู่ระหว่างการพัฒนา',
-          desc: 'โปรเจกต์เกมแนวผจญภัยและสำรวจเกาะที่อยู่ระหว่างการพัฒนา โดยผสมผสานการวางระบบเกม การทำ Prototype และการประยุกต์ใช้เครื่องมือ AI (รวมถึง MCP และการทดลอง Unity Spark)',
-          tags: ['Exploration', 'Prototyping', 'MCP & AI Tools', 'Unity Spark']
+          desc: 'โปรเจกต์เกมแนวผจญภัยและสำรวจเกาะที่อยู่ระหว่างการพัฒนา โดยผสมผสานการวางระบบเกม การทำ Prototype และการประยุกต์ใช้เครื่องมือ AI Tools ในกระบวนการพัฒนา',
+          tags: ['Exploration', 'Prototyping', 'AI Tools']
         }
       }
     ];
@@ -1879,6 +1880,9 @@
       const isEn = currentLang === 'en';
       grid.innerHTML = GAME_PROJECTS.map((g, idx) => {
         const d = g[currentLang];
+        const linkBtn = g.url
+          ? `<a href="${g.url}" target="_blank" rel="noopener" class="ext-link-pill">${isEn ? 'Visit Project Page ↗' : 'ดูรายละเอียดเกม ↗'}</a>`
+          : '';
         return `
           <article class="bento-card span-4" data-spec="GameCard / Project ${idx + 1}">
             <div class="game-preview-banner" style="background:${g.gradient};">
@@ -1892,6 +1896,7 @@
             <p class="card-p">${d.desc}</p>
             <div class="card-footer-row">
               <div class="tag-group">${d.tags.map(tg => `<span class="tech-tag">${tg}</span>`).join('')}</div>
+              ${linkBtn}
             </div>
           </article>`;
       }).join('') + `
@@ -2804,8 +2809,8 @@
       },
       {
         keys: ['game', 'unity', 'fill', 'tiny', 'forgotten', 'mcp', 'cfx', 'admin', 'stream', 'twitch', 'เกม', 'แอดมิน'],
-        en: 'Kathy\'s Game Development & Gaming Industry background:<br><br>• <strong>3 Games Currently in Development:</strong> 1. <strong>Fill a Word (Thai Edition)</strong>, 2. <strong>Tiny Paw Island</strong>, and 3. <strong>Forgotten Island</strong>, built using modern technologies alongside AI-assisted workflows (including MCP and exploring Unity Spark).<br>• <strong>Video Game Administrator & Community Manager (Cfx.re, Aug 2022 - Jul 2023):</strong> Full-time night-shift role managing Discord communities, tickets, in-game transactions, events, player issues, and server coordination with developers.<br>• <strong>Streaming & Esport:</strong> Tech & Gaming Streamer (Twitch/YouTube/Facebook) and U-League Esport Staff.',
-        th: 'ด้านการพัฒนาเกมและประสบการณ์ในอุตสาหกรรมเกม:<br><br>• <strong>เกมที่อยู่ภายใต้การพัฒนา 3 เกม:</strong> 1. <strong>Fill a Word (Thai Edition)</strong>, 2. <strong>Tiny Paw Island</strong> และ 3. <strong>Forgotten Island</strong> โดยประยุกต์ใช้เทคโนโลยีต่างๆ ควบคู่กับเทคโนโลยี AI ในการพัฒนา (รวมถึง MCP และการทดลอง Unity Spark)<br>• <strong>Video Game Administrator & Community Manager (Cfx.re, ส.ค. 2022 - ก.ค. 2023):</strong> ปฏิบัติงานประจำกะกลางคืนเพื่อสร้างประสบการณ์ตรงในอุตสาหกรรมเกม ดูแลคอมมูนิตี้ Discord, Ticket, กิจกรรม และประสานงานเซิร์ฟเวอร์กับทีม Developer<br>• <strong>สตรีมเกม & อีสปอร์ต:</strong> จัดทำช่อง Live Streaming ด้านเทคโนโลยีและเกม และเป็นสตาฟท์ U-League Esport'
+        en: 'Kathy\'s Game Development & Gaming Industry background:<br><br>• <strong>3 Games Currently in Development:</strong> 1. <strong>Fill a Word (Thai Edition)</strong>, 2. <strong>Tiny Paw Island</strong>, and 3. <strong>Forgotten Island</strong>, built using modern technologies alongside AI tools.<br>• <strong>Video Game Administrator & Community Manager (Cfx.re, Aug 2022 - Jul 2023):</strong> Full-time night-shift role managing Discord communities, tickets, in-game transactions, events, player issues, and server coordination with developers.<br>• <strong>Streaming & Esport:</strong> Tech & Gaming Streamer (Twitch/YouTube/Facebook) and U-League Esport Staff.',
+        th: 'ด้านการพัฒนาเกมและประสบการณ์ในอุตสาหกรรมเกม:<br><br>• <strong>เกมที่อยู่ภายใต้การพัฒนา 3 เกม:</strong> 1. <strong>Fill a Word (Thai Edition)</strong>, 2. <strong>Tiny Paw Island</strong> และ 3. <strong>Forgotten Island</strong> โดยประยุกต์ใช้เทคโนโลยีต่างๆ ควบคู่กับเครื่องมือ AI Tools ในการพัฒนา<br>• <strong>Video Game Administrator & Community Manager (Cfx.re, ส.ค. 2022 - ก.ค. 2023):</strong> ปฏิบัติงานประจำกะกลางคืนเพื่อสร้างประสบการณ์ตรงในอุตสาหกรรมเกม ดูแลคอมมูนิตี้ Discord, Ticket, กิจกรรม และประสานงานเซิร์ฟเวอร์กับทีม Developer<br>• <strong>สตรีมเกม & อีสปอร์ต:</strong> จัดทำช่อง Live Streaming ด้านเทคโนโลยีและเกม และเป็นสตาฟท์ U-League Esport'
       },
       {
         keys: ['dsd', 'examiner', 'trainer', 'testing', 'e-test', 'cert', 'kmitl', 'quota', 'dcs', 'security', 'award', 'ผู้ทดสอบ', 'วิทยากร', 'กรมพัฒน์', 'ศูนย์ทดสอบ', 'รางวัล'],
