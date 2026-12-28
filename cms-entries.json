@@ -1790,40 +1790,6 @@
         "focal_y": 50
       },
       "legacy_art": "none"
-    },
-    {
-      "id": "072265a2-118d-439a-8bf4-dc242ffdaff4",
-      "section_id": "00e13ed7-af55-4276-82f1-d6eab5bec014",
-      "visible": false,
-      "title_th": "ทดสอบ CMS (ซ่อน)",
-      "title_en": "CMS verification (hidden)",
-      "track": "work",
-      "presentation": "details",
-      "cover": {
-        "ratio": "original",
-        "width": 100,
-        "fit": "contain",
-        "align": "center",
-        "focal_x": 50,
-        "focal_y": 50
-      },
-      "legacy_art": "none",
-      "blocks": [
-        {
-          "visible": true,
-          "images": [
-            {
-              "image": "/portfolio/img/kathy-profile.webp",
-              "width": 75,
-              "fit": "contain",
-              "align": "center",
-              "focal_x": 50,
-              "focal_y": 50
-            }
-          ],
-          "_block": "gallery"
-        }
-      ]
     }
   ]
 }
