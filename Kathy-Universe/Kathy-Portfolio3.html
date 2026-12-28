@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kittiya Asaisart (Kathy) | Planetary Surface Warp Preview (V.2 Concept)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #070614;
+      --surface: rgba(14, 13, 30, 0.78);
+      --border: rgba(165, 152, 255, 0.22);
+      --border-strong: rgba(165, 152, 255, 0.48);
+      --ink: #f5f4ff;
+      --muted: #b4b1d4;
+      --accent: #9b87ff;
+      --accent-vivid: #8470ff;
+      --font-display: 'Space Grotesk', 'Prompt', -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', 'Prompt', -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--bg); color: var(--ink);
+      font-family: var(--font-body); line-height: 1.6;
+      overflow-x: hidden; min-height: 100%;
+    }
+    html[lang="th"] body { font-family: 'Prompt', var(--font-body); }
+
+    /* FIXED FULL-SCREEN CANVAS (SPACE -> ATMOSPHERE -> PLANET SURFACE) */
+    #worldCanvas {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      z-index: 1; display: block;
+    }
+
+    /* TOP NAVIGATION (MATCHING REWORK V.1 STYLE) */
+    .topbar {
+      position: fixed; top: 0; left: 0; right: 0; height: 68px; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 0 clamp(1rem, 3vw, 2.2rem);
+      background: rgba(7, 6, 20, 0.62); backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(165, 152, 255, 0.12);
+    }
+    .logo {
+      font-family: var(--font-display); font-weight: 700; font-size: 1.35rem;
+      letter-spacing: -0.04em; color: #fff; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+      background: none; border: none;
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-btn {
+      background: transparent; border: none; color: var(--muted);
+      font-family: inherit; font-size: 0.84rem; font-weight: 500;
+      padding: 7px 12px; border-radius: 999px; cursor: pointer;
+      transition: color 0.2s, background 0.2s; white-space: nowrap;
+    }
+    .nav-btn:hover { color: #fff; }
+    .nav-btn.active {
+      color: #fff; background: rgba(155, 135, 255, 0.22);
+      box-shadow: inset 0 0 0 1px rgba(165, 152, 255, 0.45);
+    }
+    .nav-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .lang-pill {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted);
+    }
+    .lang-pill button {
+      background: none; border: none; color: var(--muted); cursor: pointer;
+      font: inherit; padding: 3px 5px; border-radius: 6px;
+    }
+    .lang-pill button.active { color: #fff; font-weight: 700; }
+    .btn-orbit-return {
+      background: rgba(132, 112, 255, 0.18); border: 1px solid var(--border-strong);
+      color: #fff; font-family: inherit; font-size: 0.78rem; font-weight: 600;
+      padding: 7px 14px; border-radius: 999px; cursor: pointer;
+      display: none; align-items: center; gap: 6px; transition: background 0.2s;
+    }
+    .btn-orbit-return.visible { display: inline-flex; }
+    .btn-orbit-return:hover { background: var(--accent-vivid); }
+
+    /* HERO OVERLAY (ORBIT MODE) */
+    .orbit-ui {
+      position: relative; z-index: 10; min-height: 100vh;
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 96px clamp(1.2rem, 4vw, 3.2rem) 28px;
+      pointer-events: none; transition: opacity 0.45s var(--ease), transform 0.45s var(--ease);
+    }
+    .orbit-ui.hidden {
+      opacity: 0; pointer-events: none; transform: scale(0.96);
+      position: fixed; inset: 0; visibility: hidden;
+    }
+    .hero-left {
+      max-width: 440px; pointer-events: auto;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .eyebrow {
+      font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--accent); display: inline-flex; align-items: center; gap: 7px;
+    }
+    .hero-name {
+      font-family: var(--font-display); font-size: clamp(2.4rem, 5vw, 4.1rem);
+      font-weight: 700; line-height: 1.02; letter-spacing: -0.035em;
+    }
+    .hero-name span {
+      display: block;
+      background: linear-gradient(135deg, #c6b8ff, #9b87ff);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-role { font-size: 0.98rem; color: var(--muted); }
+    .btn-primary {
+      align-self: flex-start;
+      background: linear-gradient(135deg, #b8a6ff, #8470ff);
+      color: #0b0820; border: none; border-radius: 999px;
+      padding: 12px 24px; font-family: inherit; font-size: 0.9rem; font-weight: 700;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 8px;
+      box-shadow: 0 10px 30px rgba(132, 112, 255, 0.42);
+      transition: transform 0.25s var(--ease), box-shadow 0.25s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(132, 112, 255, 0.6); }
+
+    .moon-card {
+      margin-top: 8px; padding: 1.2rem 1.35rem; border-radius: 18px;
+      background: rgba(14, 13, 30, 0.72); backdrop-filter: blur(18px);
+      border: 1px solid var(--border); max-width: 400px;
+    }
+    .moon-card-head {
+      display: flex; justify-content: space-between; align-items: center;
+      font-family: var(--font-mono); font-size: 0.68rem; color: var(--accent); margin-bottom: 6px;
+    }
+    .moon-card h2 { font-family: var(--font-display); font-size: 1.25rem; margin-bottom: 6px; }
+    .moon-card p { font-size: 0.85rem; color: var(--muted); margin-bottom: 14px; }
+    .moon-card-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .btn-land {
+      background: rgba(155, 135, 255, 0.2); border: 1px solid var(--border-strong);
+      color: #fff; font-family: inherit; font-size: 0.8rem; font-weight: 600;
+      padding: 8px 15px; border-radius: 999px; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: background 0.2s, transform 0.2s;
+    }
+    .btn-land:hover { background: var(--accent-vivid); transform: translateY(-1px); }
+    .moon-step-btns { display: inline-flex; gap: 6px; }
+    .step-btn {
+      width: 30px; height: 30px; border-radius: 50%;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; cursor: pointer; font-size: 0.9rem;
+    }
+    .step-btn:hover { background: rgba(155,135,255,0.28); }
+
+    .orbit-bottom-hint {
+      pointer-events: auto; align-self: center;
+      font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted);
+      background: rgba(10, 10, 24, 0.65); backdrop-filter: blur(10px);
+      border: 1px solid var(--border); padding: 6px 14px; border-radius: 999px;
+    }
+
+    /* PLANET SURFACE VIEW (FREE SCROLL INSIDE THE LANDED WORLD!) */
+    .surface-ui {
+      position: relative; z-index: 12; min-height: 100vh;
+      padding: 96px clamp(1rem, 4vw, 3rem) 90px;
+      display: none; flex-direction: column; align-items: flex-start;
+      max-width: 1180px; margin: 0 auto;
+      animation: surfaceFadeIn 0.55s var(--ease) both;
+    }
+    .surface-ui.active { display: flex; }
+    @keyframes surfaceFadeIn {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .surface-header {
+      background: rgba(10, 10, 26, 0.68); backdrop-filter: blur(18px);
+      border: 1px solid var(--border); border-radius: 22px;
+      padding: clamp(1.25rem, 3vw, 2rem); max-width: 640px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45); margin-bottom: 1.5rem;
+    }
+    .surface-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-family: var(--font-mono); font-size: 0.7rem; padding: 4px 11px;
+      border-radius: 999px; margin-bottom: 10px;
+    }
+    .surface-title {
+      font-family: var(--font-display); font-size: clamp(1.6rem, 3.6vw, 2.5rem);
+      font-weight: 700; line-height: 1.15; margin-bottom: 8px;
+    }
+    .surface-sub { font-size: 0.94rem; color: var(--muted); }
+
+    .surface-cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.1rem; width: 100%; max-width: 820px; margin-bottom: 2rem;
+    }
+    .s-card {
+      background: rgba(10, 10, 26, 0.72); backdrop-filter: blur(16px);
+      border: 1px solid var(--border); border-radius: 18px;
+      padding: 1.35rem; transition: transform 0.25s var(--ease), border-color 0.25s;
+    }
+    .s-card:hover { transform: translateY(-3px); border-color: var(--border-strong); }
+    .s-card-meta { font-family: var(--font-mono); font-size: 0.68rem; color: var(--accent); margin-bottom: 6px; }
+    .s-card h3 { font-family: var(--font-display); font-size: 1.08rem; margin-bottom: 6px; color: #fff; }
+    .s-card p { font-size: 0.86rem; color: var(--muted); }
+
+    .surface-footer-bar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+      margin-top: 0.5rem;
+    }
+    .btn-warp-next {
+      background: rgba(14, 14, 34, 0.84); backdrop-filter: blur(16px);
+      border: 1px solid var(--border-strong); color: #fff;
+      padding: 11px 22px; border-radius: 999px; font-family: inherit;
+      font-size: 0.88rem; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 9px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+      transition: transform 0.25s var(--ease), background 0.25s;
+    }
+    .btn-warp-next:hover { transform: translateY(-2px); background: rgba(132, 112, 255, 0.34); }
+    .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+    /* WARP TRANSITION HUD (WITH SKIP BUTTON) */
+    .warp-hud {
+      position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%) translateY(18px);
+      z-index: 200; display: inline-flex; align-items: center; gap: 14px;
+      padding: 10px 14px 10px 20px; border-radius: 999px;
+      background: rgba(9, 8, 24, 0.9); backdrop-filter: blur(20px);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 18px 48px rgba(0,0,0,0.75);
+      opacity: 0; visibility: hidden; pointer-events: none;
+      transition: opacity 0.25s, transform 0.25s var(--ease), visibility 0.25s;
+    }
+    .warp-hud.active { opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+    .warp-hud-text { font-family: var(--font-mono); font-size: 0.76rem; color: #fff; white-space: nowrap; }
+    .warp-skip {
+      background: rgba(132, 112, 255, 0.26); border: 1px solid var(--border-strong);
+      color: #fff; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+      padding: 6px 14px; border-radius: 999px; cursor: pointer;
+    }
+    .warp-skip:hover { background: var(--accent-vivid); }
+
+    @media (max-width: 760px) {
+      .nav-links { display: none; }
+      .hero-left { max-width: 100%; }
+      .moon-card { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="worldCanvas"></canvas>
+
+  <!-- TOP NAVIGATION -->
+  <header class="topbar">
+    <button class="logo" onclick="returnToOrbit()" title="Back to Saturn Orbit">KA</button>
+    <nav class="nav-links" id="navLinks"></nav>
+    <div class="nav-right">
+      <button id="btnOrbitReturn" class="btn-orbit-return" onclick="returnToOrbit()">
+        <span>🪐</span><span id="orbitReturnLabel">Back to Orbit</span>
+      </button>
+      <div class="lang-pill">
+        <button id="btnEn" class="active" onclick="setLang('en')">EN</button>/
+        <button id="btnTh" onclick="setLang('th')">TH</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ORBIT MODE UI (SATURN + 7 MOONS) -->
+  <main id="orbitUI" class="orbit-ui">
+    <div class="hero-left">
+      <div class="eyebrow" id="heroGreeting">✦ HELLO, I'M KATHY</div>
+      <h1 class="hero-name">Kittiya<span>Asaisart</span></h1>
+      <p class="hero-role" id="heroRole">Product & Project Manager · Generative AI Examiner</p>
+      <button class="btn-primary" onclick="landOnPlanet(0)">
+        <span id="heroCta">🚀 Warp & Land on Work Planet</span>
+      </button>
+
+      <div class="moon-card">
+        <div class="moon-card-head">
+          <span id="moonEyebrow">EXPLORE MY UNIVERSE</span>
+          <span id="moonCount">01 / 07</span>
+        </div>
+        <h2 id="moonTitle">Product & BA</h2>
+        <p id="moonDesc"></p>
+        <div class="moon-card-actions">
+          <button class="btn-land" id="btnLandSelected" onclick="landOnPlanet(selectedMoon)">
+            <span id="landSelectedLabel">Land on this planet ↓</span>
+          </button>
+          <div class="moon-step-btns">
+            <button class="step-btn" onclick="stepMoon(-1)" aria-label="Previous">‹</button>
+            <button class="step-btn" onclick="stepMoon(1)" aria-label="Next">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="orbit-bottom-hint" id="orbitHint">
+      Click any orbiting moon to zoom through its atmosphere & land on its surface
+    </div>
+  </main>
+
+  <!-- PLANET SURFACE UI (FREE SCROLL INSIDE THE LANDED PLANET) -->
+  <section id="surfaceUI" class="surface-ui">
+    <div class="surface-header">
+      <div class="surface-badge" id="surfaceBadge">PLANET 01 · WORK CITADEL</div>
+      <h1 class="surface-title" id="surfaceTitle">Product & BA</h1>
+      <p class="surface-sub" id="surfaceSub"></p>
+    </div>
+    <div class="surface-cards" id="surfaceCards"></div>
+    <div class="surface-footer-bar">
+      <button class="btn-warp-next" id="btnWarpNext"></button>
+      <button class="btn-warp-next" style="background:rgba(255,255,255,0.06);" onclick="returnToOrbit()">
+        <span>🪐</span><span id="surfaceBackOrbit">Return to Saturn Orbit</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- WARP FLIGHT HUD + SKIP -->
+  <div id="warpHud" class="warp-hud">
+    <span class="dot" id="warpDot"></span>
+    <span class="warp-hud-text" id="warpHudText">ENTERING ATMOSPHERE...</span>
+    <button class="warp-skip" id="warpSkipBtn" onclick="skipWarp()">Skip</button>
+  </div>
+
+  <script>
+    /* =========================================================================
+       7 PLANETARY WORLDS (MATCHING REWORK V.1 MOONS + UNIQUE SURFACE ARCHITECTURES)
+       ========================================================================= */
+    const WORLDS = [
+      {
+        id: 'work',
+        color: '#7DD3FC', skyTop: '#081b36', skyMid: '#184b82', skyGlow: '#7DD3FC', ground: '#10294a', groundHi: '#1e4b7a',
+        theme: 'citadel',
+        en: {
+          short: 'Work', planetName: 'Sky-Citadel of Product',
+          desc: 'Glass blueprint towers, glowing data bridges, and star-builders shipping real products.',
+          sub: 'Selected Product Owner, Business Analyst & Project Coordination work across Finema, ETDA, Rabbit Finance, and Wansida Clinic.',
+          cards: [
+            { meta: 'FEB 2022 - PRESENT', title: 'Wansida Clinic | Digital Booking Queue', text: 'Applied Product Owner practices to replace paper queues with a digital booking system, expanding into business operations.' },
+            { meta: 'JUL 2020 - MAR 2021', title: 'Finema | Verifined e-KYC, E-Cert & ETDA', text: 'PO & BA on Blockchain Digital Identity & E-Cert products, plus Project Coordinator for ETDA Social Media Mobile App.' },
+            { meta: 'MAR 2021 - AUG 2021', title: 'Rabbit Finance (Rabbit Care)', text: 'Product Owner for auto-insurance products, executive nationwide sales dashboard, and call-center tools.' }
+          ]
+        },
+        th: {
+          short: 'ผลงาน', planetName: 'นครกระจกแห่ง Product & BA',
+          desc: 'หอคอยพิมพ์เขียวเรืองแสง สะพานข้อมูล และชาวดาวนักพัฒนาที่ร่วมกันส่งมอบโปรดักต์จริง',
+          sub: 'ผลงานเด่นในบทบาท Product Owner, Business Analyst และ Project Coordinator ที่ Finema, ETDA, Rabbit Finance และ Wansida Clinic',
+          cards: [
+            { meta: 'ก.พ. 2022 - ปัจจุบัน', title: 'Wansida Clinic | ระบบจองคิวดิจิทัล', text: 'นำกระบวนการ Product Owner มาพัฒนาระบบจองคิวดิจิทัลแทนกระดาษ ก่อนขยายมาดูแล Business Operations' },
+            { meta: 'ก.ค. 2020 - มี.ค. 2021', title: 'Finema | Verifined e-KYC, E-Cert & ETDA', text: 'ดูแลโปรดักต์ Blockchain Digital Identity & E-Cert ทั้งภาครัฐและเอกชน รวมถึงประสานงานโครงการ Mobile App ให้ ETDA' },
+            { meta: 'มี.ค. 2021 - ส.ค. 2021', title: 'Rabbit Finance (Rabbit Care)', text: 'Product Owner ระบบประกันรถยนต์ แดชบอร์ดยอดขายทั่วประเทศ และเครื่องมือช่วยทีม Call Center' }
+          ]
+        }
+      },
+      {
+        id: 'games',
+        color: '#F472B6', skyTop: '#240b2e', skyMid: '#632066', skyGlow: '#F9A8D4', ground: '#2a123d', groundHi: '#4c1d6b',
+        theme: 'arcade',
+        en: {
+          short: 'Games', planetName: 'Pixel-Arcade Floating Island',
+          desc: 'Whimsical game towers, cozy cottages, floating blocks, and playful island creatures hopping around.',
+          sub: '3 independent games currently in development using modern tools alongside AI, plus prior full-time experience as a Video Game Administrator.',
+          cards: [
+            { meta: 'GAME 01 · IN DEV', title: 'Fill a Word (Thai Edition)', text: 'Thai-language word puzzle game focusing on engaging vocabulary mechanics and clean mobile-friendly UI.' },
+            { meta: 'GAME 02 · IN DEV', title: 'Tiny Paw Island', text: 'Cozy island game exploring charming world-building, player progression loops, and AI-assisted workflows.' },
+            { meta: 'GAME 03 · IN DEV', title: 'Forgotten Island', text: 'Exploration-themed island game combining interactive systems, prototyping, and AI Tools.' }
+          ]
+        },
+        th: {
+          short: 'เกม', planetName: 'เกาะลอยฟ้าแห่งโลกเกม',
+          desc: 'ปราสาทพิกเซล บ้านเกาะสุดอบอุ่น บล็อกลอยฟ้า และชาวเกาะตัวจิ๋วที่กระโดดเล่นกันอย่างสนุกสนาน',
+          sub: 'โปรเจกต์เกมอิสระ 3 เกมที่อยู่ระหว่างการพัฒนาควบคู่กับ AI Tools พร้อมประสบการณ์ทำงานประจำในอุตสาหกรรมเกม',
+          cards: [
+            { meta: 'เกมที่ 1 · กำลังพัฒนา', title: 'Fill a Word (Thai Edition)', text: 'เกมปริศนาเติมคำภาษาไทย เน้นระบบคำศัพท์ที่เล่นสนุกและหน้าตาที่ใช้งานง่าย' },
+            { meta: 'เกมที่ 2 · กำลังพัฒนา', title: 'Tiny Paw Island', text: 'เกมแนวเกาะแสนอบอุ่น ออกแบบบรรยากาศและระบบการเล่นควบคู่กับ AI Workflow' },
+            { meta: 'เกมที่ 3 · กำลังพัฒนา', title: 'Forgotten Island', text: 'เกมแนวผจญภัยสำรวจเกาะ ผสมผสานการวางระบบเกม การทำ Prototype และ AI Tools' }
+          ]
+        }
+      },
+      {
+        id: 'tech',
+        color: '#8470FF', skyTop: '#0b0c2b', skyMid: '#24226b', skyGlow: '#A598FF', ground: '#14133d', groundHi: '#2a286e',
+        theme: 'cyber',
+        en: {
+          short: 'Experience', planetName: 'Cyber-Server Spire City',
+          desc: 'Glowing fiber-optic spires, security shield domes, and tech-guardians patrolling neon skyways.',
+          sub: 'Full-time career roots across AIS RSP (HODCOT), Cfx.re Night Shift Game Admin, Efficient dot GURU, Penguin Digital, and DCS Security.',
+          cards: [
+            { meta: 'NOV 2021 - JAN 2022', title: 'HODCOT | AIS Real-time Sales Performance (RSP)', text: 'Business Analyst for Impact Analysis, Requirements, and EasyApp/ROM/mPAY data reconciliation across Topup, Prepaid, Postpaid, VAS & FBB.' },
+            { meta: 'AUG 2022 - JUL 2023', title: 'Cfx.re | Video Game Admin & Community Manager', text: 'Full-time night-shift role managing Discord communities, tickets, events, and server coordination with developers.' },
+            { meta: '2018 - 2020', title: 'DCS Security · Penguin Digital · Efficient dot GURU', text: 'Security Engineer Intern (VMware, Firewall, AD) and Full-Stack Developer promoted to Product Owner.' }
+          ]
+        },
+        th: {
+          short: 'ประสบการณ์', planetName: 'มหานครเซิร์ฟเวอร์และเครือข่าย',
+          desc: 'หอคอยไฟเบอร์ออปติก โดมเกราะป้องกันระบบ และชาวดาวผู้พิทักษ์เครือข่ายที่เดินตรวจตราบนสะพานแสง',
+          sub: 'เส้นทางงานประจำตั้งแต่โครงการ AIS RSP (HODCOT), Cfx.re Game Admin, Efficient dot GURU, Penguin Digital และฝึกงาน Security ที่ DCS',
+          cards: [
+            { meta: 'พ.ย. 2021 - ม.ค. 2022', title: 'HODCOT | โครงการ AIS RSP', text: 'Business Analyst ทำ Impact Analysis, Requirement และเทียบข้อมูลธุรกรรมระหว่าง EasyApp, ROM และ mPAY' },
+            { meta: 'ส.ค. 2022 - ก.ค. 2023', title: 'Cfx.re | Video Game Admin & Community Manager', text: 'ปฏิบัติงานประจำรอบกะกลางคืนเพื่อสร้างประสบการณ์ในอุตสาหกรรมเกม ดูแล Discord, Ticket และประสานงาน Developer' },
+            { meta: '2018 - 2020', title: 'DCS Security · Penguin Digital · Efficient dot GURU', text: 'ฝึกงาน Security Engineer ที่ DCS และเริ่มจาก Full-Stack Developer จนได้รับการเลื่อนตำแหน่งเป็น Product Owner' }
+          ]
+        }
+      },
+      {
+        id: 'trainer',
+        color: '#6EE7B7', skyTop: '#062622', skyMid: '#125c4e', skyGlow: '#6EE7B7', ground: '#0b3830', groundHi: '#176154',
+        theme: 'academy',
+        en: {
+          short: 'Trainer & DSD', planetName: 'Crystal Academy & Testing Hub',
+          desc: 'Floating lecture domes, holographic knowledge pillars, and scholar-citizens gathering to learn.',
+          sub: 'Official National Skill Standard Testing Examiner (3 fields), E-Testing Admin at Wansida Testing Center, and DSD External Trainer.',
+          cards: [
+            { meta: '2023 - PRESENT', title: 'National Skill Standard Testing Examiner (3 Fields)', text: 'Appointed by the Department of Skill Development in Generative AI Level 2, Thai Massage Level 1-2, and Western Spa Level 1.' },
+            { meta: 'PRESENT', title: 'Wansida Skill Standard Testing Center', text: 'IT Officer & E-Testing System Administrator at a licensed private National Skill Standard Testing Center.' },
+            { meta: '2022 - PRESENT', title: 'Official DSD External Trainer', text: 'Delivering Computer & Digital Technology workshops across provincial skill development institutes.' }
+          ]
+        },
+        th: {
+          short: 'วิทยากร & กรมพัฒน์ฯ', planetName: 'สถาบันคริสตัลและศูนย์ทดสอบฯ',
+          desc: 'โดมห้องเรียนลอยฟ้า เสาความรู้โฮโลแกรม และชาวดาวนักเรียนรู้ที่มารวมตัวแลกเปลี่ยนทักษะ',
+          sub: 'ผู้ทดสอบมาตรฐานฝีมือแรงงาน 3 สาขา, เจ้าหน้าที่สารสนเทศและผู้ดูแลระบบ E-Testing ศูนย์ทดสอบฯ วรรษิดา และวิทยากรกรมพัฒนาฝีมือแรงงาน',
+          cards: [
+            { meta: '2023 - ปัจจุบัน', title: 'ผู้ทดสอบมาตรฐานฝีมือแรงงาน (3 สาขา)', text: 'ได้รับการแต่งตั้งอย่างเป็นทางการในสาขา Generative AI ระดับ 2, พนักงานนวดไทย ระดับ 1-2 และสปาตะวันตก ระดับ 1' },
+            { meta: 'ปัจจุบัน', title: 'ศูนย์ทดสอบมาตรฐานฝีมือแรงงานวรรษิดา', text: 'เจ้าหน้าที่ฝ่ายสารสนเทศและผู้ดูแลระบบ (Admin) ควบคุมระบบการทดสอบ E-Testing System' },
+            { meta: '2022 - ปัจจุบัน', title: 'วิทยากรบุคคลภายนอก กรมพัฒนาฝีมือแรงงาน', text: 'ถ่ายทอดความรู้หมวดคอมพิวเตอร์และเทคโนโลยีดิจิทัลให้สถาบันพัฒนาฝีมือแรงงานในจังหวัดต่างๆ' }
+          ]
+        }
+      },
+      {
+        id: 'awards',
+        color: '#FDE68A', skyTop: '#261a06', skyMid: '#6b4914', skyGlow: '#FDE68A', ground: '#38250a', groundHi: '#634315',
+        theme: 'acropolis',
+        en: {
+          short: 'Awards', planetName: 'Golden Trophy Acropolis',
+          desc: 'Radiant golden arches, floating star-lanterns, and celebrating citizens under a warm gilded sky.',
+          sub: 'Competition finalists, academic honors, and national professional qualifications.',
+          cards: [
+            { meta: '2026 · TOP 30 FINALIST', title: 'AI Game Accelerator (AI & Robotics Hackathon 2026)', text: 'Selected among the Top 30 Finalists and invited to showcase game projects at the event.' },
+            { meta: 'KMITL CAPSTONE', title: '1st Runner-Up - Smart City Management Scenario', text: 'Awarded 1st Runner-Up in the Capstone Project competition during B.Sc. IT studies at KMITL.' },
+            { meta: '2015 · QUOTA', title: 'Science Talent (Type 2) Quota Admission, IT KMITL', text: 'Admitted via Portfolio / Quota Admission under the Science Talent (Type 2) category.' }
+          ]
+        },
+        th: {
+          short: 'รางวัล', planetName: 'วิหารทองคำแห่งเกียรติยศ',
+          desc: 'ซุ้มประตูสีทองอร่าม โคมดาวลอยฟ้า และชาวดาวที่ร่วมเฉลิมฉลองความสำเร็จใต้ท้องฟ้าสีทอง',
+          sub: 'รางวัลจากการแข่งขัน เกียรติประวัติด้านการศึกษา และการแต่งตั้งระดับประเทศ',
+          cards: [
+            { meta: '2026 · รอบ 30 ทีมสุดท้าย', title: 'AI Game Accelerator (AI & Robotics Hackathon 2026)', text: 'ผ่านเข้ารอบ 30 ทีมสุดท้ายและได้รับเชิญให้ร่วมจัดแสดงผลงานเกมภายในงาน' },
+            { meta: 'สจล. CAPSTONE', title: 'รองชนะเลิศอันดับ 1 - Smart City Management Scenario', text: 'ได้รับรางวัลรองชนะเลิศอันดับ 1 จากการแข่งขันโครงงาน Capstone Project คณะ IT สจล.' },
+            { meta: 'พ.ศ. 2558 · โควต้า', title: 'โควต้าความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2', text: 'ผ่านการคัดเลือกเข้าศึกษาต่อคณะเทคโนโลยีสารสนเทศ สจล. รอบโควต้ายื่นพอร์ตโฟลิโอ' }
+          ]
+        }
+      },
+      {
+        id: 'events',
+        color: '#FFA07A', skyTop: '#29111d', skyMid: '#6e2c44', skyGlow: '#FFB899', ground: '#381524', groundHi: '#63263e',
+        theme: 'festival',
+        en: {
+          short: 'Events', planetName: 'Festival Amphitheater World',
+          desc: 'Glowing concert stage domes, floating festival flags, and cheerful crowds gathering together.',
+          sub: 'Industry seminars, U-League Esport staffing, Inphonic Music Club, MV production, and volunteer building camps.',
+          cards: [
+            { meta: 'FEB 2021 · ETDA', title: 'ETDA Testbed Seminar #1', text: 'Electronic documents for medical reimbursement workflows under the Ministry of Digital Economy and Society.' },
+            { meta: 'CAMPUS & ESPORT', title: 'U-League Esport · Inphonic Music Club · IT CAMP 12', text: 'President of Inphonic Music Club, Head of Parade (Kaesad Game), and university esports tournament staff.' },
+            { meta: 'ENTERTAINMENT & VOLUNTEER', title: 'MV Production & Rural School Building Camps', text: 'Supporting actor & crew on an MV shoot, plus Year 2 & Year 4 rural school building volunteer camps.' }
+          ]
+        },
+        th: {
+          short: 'กิจกรรม', planetName: 'ลานเทศกาลและอัฒจันทร์แห่งดวงดาว',
+          desc: 'โดมเวทีคอนเสิร์ต ธงเทศกาลหลากสี และชาวดาวที่มาร่วมสนุกในกิจกรรมและงานอาสา',
+          sub: 'งานสัมมนาภาครัฐ สตาฟท์ U-League Esport ประธานชมรมดนตรี Inphonic เบื้องหลัง MV และค่ายอาสาสร้างโรงเรียน',
+          cards: [
+            { meta: 'ก.พ. 2021 · ETDA', title: 'สัมมนา ETDA Testbed ครั้งที่ 1', text: 'ร่วมงานสัมมนาการใช้เอกสารอิเล็กทรอนิกส์สำหรับกระบวนการเบิกค่ารักษาพยาบาล' },
+            { meta: 'มหาวิทยาลัย & อีสปอร์ต', title: 'U-League Esport · ชมรมดนตรี Inphonic · IT CAMP 12', text: 'ประธานชมรมดนตรี Inphonic, หัวหน้าขบวนพาเหรดกีฬาแสด และสตาฟท์จัดแข่งอีสปอร์ตระดับมหาวิทยาลัย' },
+            { meta: 'บันเทิง & อาสา', title: 'งานถ่ายทำ MV & ค่ายอาสาสร้างโรงเรียน', text: 'นักแสดงประกอบและเบื้องหลังกองถ่าย MV รวมถึงค่ายอาสาสร้างอาคารเรียนในพื้นที่ห่างไกล' }
+          ]
+        }
+      },
+      {
+        id: 'about',
+        color: '#C4B5FD', skyTop: '#140c2e', skyMid: '#372373', skyGlow: '#C4B5FD', ground: '#1d1342', groundHi: '#34246e',
+        theme: 'sanctuary',
+        en: {
+          short: 'About & Proof', planetName: 'Starlight Sanctuary',
+          desc: 'Cozy glowing dome homes, luminous trees, and friendly citizens waving under an aurora sky.',
+          sub: 'Curiosity about computers since age 3, KMITL IT roots, and 6 verified LinkedIn recommendations from teammates.',
+          cards: [
+            { meta: 'EDUCATION · KMITL', title: 'B.Sc. Information Technology (2015 - 2018)', text: 'Focused on Network & Systems; graduation project on Wireless Network Positioning using RSSI and ED.' },
+            { meta: '6 RECOMMENDATIONS', title: 'Trusted by Teammates & Collaborators', text: 'Endorsed by colleagues from Blockfint, ttb bank, Bitkub (Ex-KBTG), Ex-Accenture, and Univ. of Manchester.' },
+            { meta: 'CONTACT', title: 'Direct Conversation', text: 'Email: kt.bkkwork@gmail.com · LinkedIn: linkedin.com/in/ayittik' }
+          ]
+        },
+        th: {
+          short: 'รู้จักเคธ', planetName: 'หมู่บ้านแสงเหนือแห่งดวงดาว',
+          desc: 'บ้านโดมเรืองแสงแสนอบอุ่น ต้นไม้แสงดาว และชาวดาวที่โบกมือต้อนรับใต้ท้องฟ้าออโรรา',
+          sub: 'จุดเริ่มต้นความสนใจด้านคอมพิวเตอร์ตั้งแต่วัยเด็ก การศึกษาที่ สจล. และคำแนะนำจากเพื่อนร่วมงาน 6 ท่านบน LinkedIn',
+          cards: [
+            { meta: 'การศึกษา · สจล.', title: 'ป.ตรี เทคโนโลยีสารสนเทศ (2015 - 2018)', text: 'แขนง Network & Systems โครงงานจบเรื่อง Wireless Network Positioning ด้วย RSSI และ ED' },
+            { meta: 'คำแนะนำ 6 ท่าน', title: 'เสียงจากเพื่อนร่วมงานบน LinkedIn', text: 'ได้รับคำรับรองจากเพื่อนร่วมงานสาย Product, Engineering และผู้ประกอบการจาก Blockfint, ttb, Bitkub และ Ex-Accenture' },
+            { meta: 'ติดต่อโดยตรง', title: 'ช่องทางการติดต่อ', text: 'Email: kt.bkkwork@gmail.com · LinkedIn: linkedin.com/in/ayittik' }
+          ]
+        }
+      }
+    ];
+
+    /* =========================================================================
+       STATE MACHINE: 'orbit' -> 'warping-in' -> 'surface' -> 'warping-out'
+       ========================================================================= */
+    let lang = 'en';
+    let selectedMoon = 0;
+    let activeWorldIdx = 0;
+    let mode = 'orbit'; // 'orbit' | 'warping-in' | 'surface' | 'warping-out'
+    let warpStart = 0;
+    let warpProgress = 0;
+    const WARP_MS = 1350;
+    let targetWorldIdx = 0;
+    let clock = 0;
+
+    // Animated planet inhabitants (ชาวดาว) generated for each surface
+    const citizens = Array.from({ length: 14 }, (_, i) => ({
+      x: 0.08 + (i / 14) * 0.84 + (Math.random() - 0.5) * 0.04,
+      speed: (Math.random() * 0.018 + 0.008) * (i % 2 === 0 ? 1 : -1),
+      bobPhase: Math.random() * Math.PI * 2,
+      scale: 0.85 + Math.random() * 0.35,
+      hat: i % 3
+    }));
+
+    const stars = Array.from({ length: 170 }, () => ({
+      x: Math.random(), y: Math.random(),
+      r: Math.random() * 1.5 + 0.4,
+      a: Math.random() * 0.65 + 0.25,
+      p: Math.random() * Math.PI * 2,
+      vx: (Math.random() - 0.5) * 2,
+      vy: (Math.random() - 0.5) * 2,
+      z: Math.random() * 1.2 + 0.2
+    }));
+
+    const cv = document.getElementById('worldCanvas');
+    const ctx = cv.getContext('2d');
+    let W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const moonCoords = WORLDS.map(() => ({ x: 0, y: 0, r: 22 }));
+
+    function resize() {
+      W = window.innerWidth; H = window.innerHeight;
+      cv.width = W * dpr; cv.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    /* =========================================================================
+       UI RENDERING (BILINGUAL)
+       ========================================================================= */
+    function renderNav() {
+      const nav = document.getElementById('navLinks');
+      const homeLabel = lang === 'en' ? 'Orbit' : 'วงโคจร';
+      nav.innerHTML = `<button class="nav-btn ${mode === 'orbit' ? 'active' : ''}" onclick="returnToOrbit()">${homeLabel}</button>` +
+        WORLDS.map((w, i) => `<button class="nav-btn ${mode === 'surface' && activeWorldIdx === i ? 'active' : ''}" onclick="landOnPlanet(${i})">${w[lang].short}</button>`).join('');
+    }
+
+    function renderOrbitCard() {
+      const w = WORLDS[selectedMoon], d = w[lang];
+      document.getElementById('heroGreeting').textContent = lang === 'en' ? '✦ HELLO, I\'M KATHY' : '✦ สวัสดีค่ะ เคธเอง';
+      document.getElementById('heroRole').textContent = lang === 'en'
+        ? 'Product & Project Manager · Generative AI Examiner'
+        : 'Product & Project Manager · ผู้ทดสอบมาตรฐาน Generative AI';
+      document.getElementById('heroCta').textContent = lang === 'en'
+        ? `🚀 Warp & Land on ${WORLDS[0].en.short} Planet`
+        : `🚀 วาร์ปลงสู่พื้นผิวดาว${WORLDS[0].th.short}`;
+      document.getElementById('moonEyebrow').textContent = lang === 'en' ? 'EXPLORE MY UNIVERSE' : 'สำรวจดาวแต่ละดวง';
+      document.getElementById('moonCount').textContent = `${String(selectedMoon + 1).padStart(2, '0')} / 07`;
+      document.getElementById('moonTitle').textContent = d.planetName;
+      document.getElementById('moonDesc').textContent = d.desc;
+      document.getElementById('landSelectedLabel').textContent = lang === 'en' ? 'Zoom in & land on surface ↓' : 'ซูมลงจอดบนพื้นผิวดาว ↓';
+      document.getElementById('orbitHint').textContent = lang === 'en'
+        ? 'Click any orbiting moon to zoom through its atmosphere & land on its surface'
+        : 'คลิกที่ดวงจันทร์ดวงใดก็ได้ เพื่อซูมทะลุชั้นบรรยากาศลงจอดบนพื้นผิวดาว';
+      document.getElementById('orbitReturnLabel').textContent = lang === 'en' ? 'Back to Orbit' : 'กลับสู่วงโคจร';
+      document.getElementById('warpSkipBtn').textContent = lang === 'en' ? 'Skip' : 'ข้าม';
+    }
+
+    function renderSurfaceUI() {
+      const w = WORLDS[activeWorldIdx], d = w[lang];
+      const nextIdx = (activeWorldIdx + 1) % WORLDS.length;
+      const nextW = WORLDS[nextIdx];
+      const badge = document.getElementById('surfaceBadge');
+      badge.textContent = `PLANET 0${activeWorldIdx + 1} · ${d.planetName.toUpperCase()}`;
+      badge.style.background = w.color + '22';
+      badge.style.border = `1px solid ${w.color}66`;
+      badge.style.color = w.color;
+      document.getElementById('surfaceTitle').textContent = d.planetName;
+      document.getElementById('surfaceSub').textContent = d.sub;
+      document.getElementById('surfaceCards').innerHTML = d.cards.map(c => `
+        <article class="s-card">
+          <div class="s-card-meta">${c.meta}</div>
+          <h3>${c.title}</h3>
+          <p>${c.text}</p>
+        </article>`).join('');
+      document.getElementById('btnWarpNext').innerHTML = `<span class="dot" style="background:${nextW.color};box-shadow:0 0 10px ${nextW.color};"></span><span>${lang === 'en' ? `Warp to ${nextW.en.planetName} →` : `วาร์ปไปดาวถัดไป: ${nextW.th.short} →`}</span>`;
+      document.getElementById('btnWarpNext').onclick = () => landOnPlanet(nextIdx);
+      document.getElementById('surfaceBackOrbit').textContent = lang === 'en' ? 'Return to Saturn Orbit' : 'บินกลับสู่วงโคจรดาวเสาร์';
+    }
+
+    function setLang(l) {
+      lang = l;
+      document.documentElement.lang = l;
+      document.getElementById('btnEn').classList.toggle('active', l === 'en');
+      document.getElementById('btnTh').classList.toggle('active', l === 'th');
+      renderNav(); renderOrbitCard();
+      if (mode === 'surface') renderSurfaceUI();
+    }
+
+    function stepMoon(delta) {
+      selectedMoon = (selectedMoon + delta + WORLDS.length) % WORLDS.length;
+      renderOrbitCard();
+    }
+
+    /* =========================================================================
+       PLANETARY ZOOM-IN WARP ACTIONS
+       ========================================================================= */
+    function landOnPlanet(idx) {
+      targetWorldIdx = idx;
+      selectedMoon = idx;
+      mode = 'warping-in';
+      warpStart = performance.now();
+      warpProgress = 0;
+      document.getElementById('orbitUI').classList.add('hidden');
+      document.getElementById('surfaceUI').classList.remove('active');
+      const w = WORLDS[idx];
+      document.getElementById('warpDot').style.background = w.color;
+      document.getElementById('warpDot').style.boxShadow = `0 0 12px ${w.color}`;
+      document.getElementById('warpHudText').textContent = lang === 'en'
+        ? `DESCENDING TO · ${w.en.planetName.toUpperCase()}`
+        : `กำลังซูมลงพื้นผิว · ${w.th.planetName}`;
+      document.getElementById('warpHud').classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function returnToOrbit() {
+      if (mode === 'orbit') return;
+      mode = 'warping-out';
+      warpStart = performance.now();
+      warpProgress = 0;
+      document.getElementById('surfaceUI').classList.remove('active');
+      document.getElementById('warpDot').style.background = '#9b87ff';
+      document.getElementById('warpHudText').textContent = lang === 'en'
+        ? 'ASCENDING TO · SATURN ORBIT'
+        : 'กำลังบินขึ้นสู่วงโคจรดาวเสาร์';
+      document.getElementById('warpHud').classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function finishLanding() {
+      activeWorldIdx = targetWorldIdx;
+      mode = 'surface';
+      document.getElementById('warpHud').classList.remove('active');
+      document.getElementById('btnOrbitReturn').classList.add('visible');
+      renderSurfaceUI();
+      document.getElementById('surfaceUI').classList.add('active');
+      renderNav();
+    }
+
+    function finishOrbitReturn() {
+      mode = 'orbit';
+      document.getElementById('warpHud').classList.remove('active');
+      document.getElementById('btnOrbitReturn').classList.remove('visible');
+      document.getElementById('orbitUI').classList.remove('hidden');
+      renderOrbitCard();
+      renderNav();
+    }
+
+    function skipWarp() {
+      if (mode === 'warping-in') finishLanding();
+      else if (mode === 'warping-out') finishOrbitReturn();
+    }
+
+    // Click directly on any orbiting moon in canvas!
+    cv.addEventListener('click', e => {
+      if (mode !== 'orbit') return;
+      const rect = cv.getBoundingClientRect();
+      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      for (let i = 0; i < moonCoords.length; i++) {
+        if (Math.hypot(mx - moonCoords[i].x, my - moonCoords[i].y) < moonCoords[i].r + 18) {
+          landOnPlanet(i);
+          return;
+        }
+      }
+    });
+    cv.addEventListener('mousemove', e => {
+      if (mode !== 'orbit') { cv.style.cursor = 'default'; return; }
+      const rect = cv.getBoundingClientRect();
+      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      let hit = false;
+      for (let i = 0; i < moonCoords.length; i++) {
+        if (Math.hypot(mx - moonCoords[i].x, my - moonCoords[i].y) < moonCoords[i].r + 18) { hit = true; break; }
+      }
+      cv.style.cursor = hit ? 'pointer' : 'default';
+    });
+
+    /* =========================================================================
+       DRAWING: 1) SPACE ORBIT (SATURN + 7 MOONS)
+       ========================================================================= */
+    function drawOrbitScene(zoomScale = 1, focusIdx = -1, alpha = 1) {
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      const cx = W > 820 ? W * 0.67 : W * 0.5;
+      const cy = W > 820 ? H * 0.52 : H * 0.66;
+      const R = Math.min(W, H) * (W > 820 ? 0.145 : 0.13);
+
+      // Zoom camera toward the chosen moon during Warp-In!
+      if (focusIdx >= 0 && zoomScale > 1) {
+        const mc = moonCoords[focusIdx];
+        ctx.translate(W * 0.5, H * 0.5);
+        ctx.scale(zoomScale, zoomScale);
+        ctx.translate(-mc.x, -mc.y);
+      }
+
+      // Nebula glow
+      const neb = ctx.createRadialGradient(cx, cy, R * 0.2, cx, cy, R * 3.1);
+      neb.addColorStop(0, 'rgba(132, 112, 255, 0.30)');
+      neb.addColorStop(0.55, 'rgba(125, 211, 252, 0.08)');
+      neb.addColorStop(1, 'transparent');
+      ctx.fillStyle = neb;
+      ctx.beginPath(); ctx.arc(cx, cy, R * 3.1, 0, Math.PI * 2); ctx.fill();
+
+      // Back Saturn Ring
+      ctx.save();
+      ctx.translate(cx, cy); ctx.rotate(-0.42); ctx.scale(1, 0.30);
+      ctx.strokeStyle = 'rgba(186, 174, 255, 0.55)'; ctx.lineWidth = R * 0.28;
+      ctx.beginPath(); ctx.arc(0, 0, R * 1.78, Math.PI, Math.PI * 2); ctx.stroke();
+      ctx.restore();
+
+      // Saturn Planet Body (Aurora Violet-Blue)
+      const sg = ctx.createRadialGradient(cx - R * 0.35, cy - R * 0.35, R * 0.08, cx, cy, R);
+      sg.addColorStop(0, '#c8d6ff');
+      sg.addColorStop(0.38, '#8470ff');
+      sg.addColorStop(0.76, '#39227a');
+      sg.addColorStop(1, '#120a30');
+      ctx.fillStyle = sg;
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fill();
+
+      // Front Saturn Ring
+      ctx.save();
+      ctx.translate(cx, cy); ctx.rotate(-0.42); ctx.scale(1, 0.30);
+      ctx.strokeStyle = 'rgba(220, 210, 255, 0.78)'; ctx.lineWidth = R * 0.24;
+      ctx.beginPath(); ctx.arc(0, 0, R * 1.78, 0, Math.PI); ctx.stroke();
+      ctx.restore();
+
+      // 7 Orbiting Moons
+      const orbitR = R * 2.35;
+      for (let i = 0; i < WORLDS.length; i++) {
+        const w = WORLDS[i];
+        const a = clock * 0.14 + (i * Math.PI * 2) / WORLDS.length;
+        const ux = Math.cos(a) * orbitR;
+        const uy = Math.sin(a) * orbitR * 0.42;
+        const mx = cx + ux * Math.cos(-0.36) - uy * Math.sin(-0.36);
+        const my = cy + ux * Math.sin(-0.36) + uy * Math.cos(-0.36);
+        const mr = (i === selectedMoon ? 22 : 17) * (W > 820 ? 1 : 0.85);
+        moonCoords[i] = { x: mx, y: my, r: mr };
+
+        // Glow
+        ctx.fillStyle = w.color + '33';
+        ctx.beginPath(); ctx.arc(mx, my, mr * 1.7, 0, Math.PI * 2); ctx.fill();
+        // Sphere
+        const mg = ctx.createRadialGradient(mx - mr * 0.3, my - mr * 0.3, 2, mx, my, mr);
+        mg.addColorStop(0, '#ffffff'); mg.addColorStop(0.5, w.color); mg.addColorStop(1, '#120d29');
+        ctx.fillStyle = mg;
+        ctx.beginPath(); ctx.arc(mx, my, mr, 0, Math.PI * 2); ctx.fill();
+
+        // Label Pill
+        const lbl = w[lang].short;
+        ctx.font = '600 11px "Space Grotesk", "Prompt", sans-serif';
+        const tw = ctx.measureText(lbl).width + 16;
+        ctx.fillStyle = i === selectedMoon ? 'rgba(132, 112, 255, 0.92)' : 'rgba(10, 10, 26, 0.82)';
+        ctx.beginPath();
+        if (ctx.roundRect) ctx.roundRect(mx - tw / 2, my + mr + 8, tw, 22, 11);
+        else ctx.rect(mx - tw / 2, my + mr + 8, tw, 22);
+        ctx.fill();
+        ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText(lbl, mx, my + mr + 19);
+      }
+      ctx.restore();
+    }
+
+    /* =========================================================================
+       DRAWING: 2) ILLUSTRATED PLANET SURFACE + BUILDINGS + ANIMATED CITIZENS!
+       ========================================================================= */
+    function drawCitizen(x, y, scale, color, bob, hatType) {
+      ctx.save();
+      ctx.translate(x, y - Math.abs(Math.sin(bob)) * 5 * scale);
+      ctx.scale(scale, scale);
+
+      // Soft shadow on ground
+      ctx.fillStyle = 'rgba(0,0,0,0.28)';
+      ctx.beginPath(); ctx.ellipse(0, 14, 7, 2.5, 0, 0, Math.PI * 2); ctx.fill();
+
+      // Little glowing body/cloak
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(-6, 12); ctx.quadraticCurveTo(-5, -2, 0, -4); ctx.quadraticCurveTo(5, -2, 6, 12);
+      ctx.closePath(); ctx.fill();
+
+      // Head (cute star-citizen)
+      ctx.fillStyle = '#fff7ed';
+      ctx.beginPath(); ctx.arc(0, -8, 5.2, 0, Math.PI * 2); ctx.fill();
+
+      // Cute eyes
+      ctx.fillStyle = '#181430';
+      ctx.fillRect(-2.2, -9, 1.4, 1.8); ctx.fillRect(1, -9, 1.4, 1.8);
+
+      // Tiny antenna or star-hat for planet inhabitants!
+      if (hatType === 0) {
+        ctx.strokeStyle = color; ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(0, -13); ctx.lineTo(0, -18); ctx.stroke();
+        ctx.fillStyle = '#FDE68A';
+        ctx.beginPath(); ctx.arc(0, -19, 2, 0, Math.PI * 2); ctx.fill();
+      } else if (hatType === 1) {
+        ctx.fillStyle = '#ffffffcc';
+        ctx.beginPath(); ctx.arc(0, -12, 4, Math.PI, Math.PI * 2); ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    function drawPlanetSurface(worldIdx, alpha = 1, scaleIn = 1) {
+      const w = WORLDS[worldIdx];
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      if (scaleIn !== 1) {
+        ctx.translate(W * 0.5, H * 0.55);
+        ctx.scale(scaleIn, scaleIn);
+        ctx.translate(-W * 0.5, -H * 0.55);
+      }
+
+      // 1. Atmospheric Sky Gradient
+      const sky = ctx.createLinearGradient(0, 0, 0, H);
+      sky.addColorStop(0, w.skyTop);
+      sky.addColorStop(0.55, w.skyMid);
+      sky.addColorStop(1, w.ground);
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, W, H);
+
+      // Distant Saturn visible in the planet's sky!
+      const satX = W * 0.82, satY = H * 0.20, satR = Math.min(W, H) * 0.065;
+      ctx.save();
+      ctx.globalAlpha = alpha * 0.55;
+      const sg = ctx.createRadialGradient(satX - satR * 0.3, satY - satR * 0.3, 2, satX, satY, satR);
+      sg.addColorStop(0, '#e9e6ff'); sg.addColorStop(0.55, '#8470ff'); sg.addColorStop(1, 'transparent');
+      ctx.fillStyle = sg; ctx.beginPath(); ctx.arc(satX, satY, satR, 0, Math.PI * 2); ctx.fill();
+      ctx.translate(satX, satY); ctx.rotate(-0.35); ctx.scale(1, 0.28);
+      ctx.strokeStyle = 'rgba(220,210,255,0.6)'; ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.arc(0, 0, satR * 1.7, 0, Math.PI * 2); ctx.stroke();
+      ctx.restore();
+
+      // Horizon Atmospheric Glow
+      const hGlow = ctx.createRadialGradient(W * 0.65, H * 0.72, 10, W * 0.65, H * 0.72, W * 0.55);
+      hGlow.addColorStop(0, w.skyGlow + '44'); hGlow.addColorStop(1, 'transparent');
+      ctx.fillStyle = hGlow; ctx.fillRect(0, 0, W, H);
+
+      // 2. Distant Mountains / Horizon Ridge
+      const horizonY = H * 0.72;
+      ctx.fillStyle = w.groundHi + 'aa';
+      ctx.beginPath(); ctx.moveTo(0, H); ctx.lineTo(0, horizonY);
+      for (let x = 0; x <= W; x += 40) {
+        const mh = Math.sin(x * 0.008 + worldIdx * 2) * 34 + Math.cos(x * 0.019 + worldIdx) * 18;
+        ctx.lineTo(x, horizonY - 22 - Math.abs(mh));
+      }
+      ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
+
+      // 3. Unique Architecture / Buildings per Planet Theme!
+      const baseY = H * 0.80;
+      const bStart = W * 0.44;
+      if (w.theme === 'citadel' || w.theme === 'cyber') {
+        // Futuristic Glass / Cyber Spire Towers
+        for (let i = 0; i < 6; i++) {
+          const bx = bStart + i * (W * 0.09);
+          const bh = 80 + ((i * 47 + worldIdx * 23) % 110);
+          const bw = 32 + (i % 3) * 14;
+          ctx.fillStyle = 'rgba(15, 22, 48, 0.85)';
+          ctx.fillRect(bx, baseY - bh, bw, bh);
+          ctx.strokeStyle = w.color + '88'; ctx.lineWidth = 1.5;
+          ctx.strokeRect(bx, baseY - bh, bw, bh);
+          // Glowing windows
+          ctx.fillStyle = w.color + 'cc';
+          for (let wy = baseY - bh + 12; wy < baseY - 14; wy += 14) {
+            ctx.fillRect(bx + 6, wy, bw - 12, 4);
+          }
+        }
+      } else if (w.theme === 'arcade') {
+        // Whimsical Pixel-Game Castle & Cozy Island Cottages
+        for (let i = 0; i < 4; i++) {
+          const bx = bStart + i * (W * 0.13);
+          const bw = 54, bh = 52 + (i % 2) * 28;
+          ctx.fillStyle = '#3d195c'; ctx.fillRect(bx, baseY - bh, bw, bh);
+          ctx.fillStyle = '#F472B6';
+          ctx.beginPath(); ctx.moveTo(bx - 8, baseY - bh); ctx.lineTo(bx + bw / 2, baseY - bh - 34); ctx.lineTo(bx + bw + 8, baseY - bh); ctx.closePath(); ctx.fill();
+          ctx.fillStyle = '#FDE68A'; ctx.fillRect(bx + 18, baseY - 26, 16, 18);
+        }
+      } else {
+        // Glowing Crystal Domes / Acropolis / Festival Amphitheater / Cozy Sanctuary Domes
+        for (let i = 0; i < 4; i++) {
+          const dx = bStart + 40 + i * (W * 0.13);
+          const dr = 34 + (i % 2) * 18;
+          const dg = ctx.createRadialGradient(dx - dr * 0.25, baseY - dr * 0.5, 4, dx, baseY, dr);
+          dg.addColorStop(0, w.color + 'cc'); dg.addColorStop(1, 'rgba(14,14,34,0.85)');
+          ctx.fillStyle = dg;
+          ctx.beginPath(); ctx.arc(dx, baseY, dr, Math.PI, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = w.color + '99'; ctx.lineWidth = 1.5; ctx.stroke();
+          // Warm doorway glow
+          ctx.fillStyle = '#FEF3C7';
+          ctx.beginPath(); ctx.arc(dx, baseY, 8, Math.PI, Math.PI * 2); ctx.fill();
+        }
+      }
+
+      // 4. Foreground Curved Planet Surface Ground
+      ctx.fillStyle = w.ground;
+      ctx.beginPath();
+      ctx.moveTo(0, H);
+      ctx.lineTo(0, baseY + 12);
+      ctx.quadraticCurveTo(W * 0.5, baseY - 26, W, baseY + 18);
+      ctx.lineTo(W, H);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = w.color + '55'; ctx.lineWidth = 2; ctx.stroke();
+
+      // 5. Animated Planet Inhabitants (ชาวดาว) walking & hopping on the surface!
+      for (let i = 0; i < citizens.length; i++) {
+        const c = citizens[i];
+        c.x += c.speed * 0.016;
+        if (c.x > 0.95) c.x = 0.05;
+        if (c.x < 0.05) c.x = 0.95;
+        const cxPos = c.x * W;
+        // Follow the curved horizon ground
+        const t = c.x;
+        const cyPos = (1 - t) * (1 - t) * (baseY + 12) + 2 * (1 - t) * t * (baseY - 26) + t * t * (baseY + 18) - 2;
+        drawCitizen(cxPos, cyPos, c.scale, w.color, clock * 5 + c.bobPhase, c.hat);
+      }
+
+      ctx.restore();
+    }
+
+    /* =========================================================================
+       MAIN ANIMATION LOOP
+       ========================================================================= */
+    function loop(now) {
+      clock += 0.016;
+      ctx.clearRect(0, 0, W, H);
+
+      // Deep space background
+      ctx.fillStyle = '#070614';
+      ctx.fillRect(0, 0, W, H);
+
+      // Twinkling stars (or hyperspace streaks during warp!)
+      const isWarping = mode === 'warping-in' || mode === 'warping-out';
+      for (let i = 0; i < stars.length; i++) {
+        const s = stars[i];
+        if (isWarping) {
+          const prevZ = s.z;
+          s.z -= 0.055;
+          if (s.z <= 0.08) { s.z = 1.3; continue; }
+          const x1 = W * 0.5 + (s.vx / prevZ) * W * 0.45;
+          const y1 = H * 0.5 + (s.vy / prevZ) * H * 0.45;
+          const x2 = W * 0.5 + (s.vx / s.z) * W * 0.45;
+          const y2 = H * 0.5 + (s.vy / s.z) * H * 0.45;
+          ctx.strokeStyle = `rgba(210, 200, 255, ${s.a})`;
+          ctx.lineWidth = 1.4;
+          ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+        } else {
+          ctx.globalAlpha = s.a * (0.55 + 0.45 * Math.sin(clock * 2 + s.p));
+          ctx.fillStyle = '#e8e6ff';
+          ctx.beginPath(); ctx.arc(s.x * W, s.y * H, s.r, 0, Math.PI * 2); ctx.fill();
+        }
+      }
+      ctx.globalAlpha = 1;
+
+      if (mode === 'orbit') {
+        drawOrbitScene(1, -1, 1);
+      } else if (mode === 'surface') {
+        drawPlanetSurface(activeWorldIdx, 1, 1);
+      } else if (mode === 'warping-in') {
+        warpProgress = Math.min(1, (now - warpStart) / WARP_MS);
+        const ease = warpProgress < 0.5 ? 4 * warpProgress ** 3 : 1 - Math.pow(-2 * warpProgress + 2, 3) / 2;
+        if (warpProgress < 0.55) {
+          const z = 1 + (ease / 0.55) * 9;
+          drawOrbitScene(z, targetWorldIdx, Math.max(0, 1 - warpProgress * 1.8));
+        }
+        // Atmospheric cloud-flash transition at midpoint
+        const flash = Math.sin(warpProgress * Math.PI);
+        if (warpProgress > 0.42) {
+          const sAlpha = Math.min(1, (warpProgress - 0.42) / 0.58);
+          drawPlanetSurface(targetWorldIdx, sAlpha, 1.25 - 0.25 * sAlpha);
+        }
+        ctx.fillStyle = WORLDS[targetWorldIdx].color + Math.round(flash * 55).toString(16).padStart(2, '0');
+        ctx.fillRect(0, 0, W, H);
+
+        if (warpProgress >= 1) finishLanding();
+      } else if (mode === 'warping-out') {
+        warpProgress = Math.min(1, (now - warpStart) / (WARP_MS * 0.8));
+        if (warpProgress < 0.5) {
+          drawPlanetSurface(activeWorldIdx, 1 - warpProgress * 2, 1 - warpProgress * 0.3);
+        } else {
+          const oAlpha = (warpProgress - 0.5) * 2;
+          drawOrbitScene(2.4 - 1.4 * oAlpha, activeWorldIdx, oAlpha);
+        }
+        if (warpProgress >= 1) finishOrbitReturn();
+      }
+
+      requestAnimationFrame(loop);
+    }
+
+    setLang('en');
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>
