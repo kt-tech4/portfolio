@@ -680,6 +680,21 @@
             "Coordinated delivery of a Social Media Mobile Application for ETDA: client meetings, TOR, UX/UI, outsourced dev coordination, 2 onsite trainings, and project financial documentation."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/finema1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -755,7 +770,7 @@
           "visible": true,
           "images": [
             {
-              "image": "/portfolio/img/finema1.png",
+              "image": "/portfolio/img/company/finema2.png",
               "ratio": "original",
               "width": 100,
               "fit": "cover",
@@ -764,16 +779,15 @@
               "focal_y": 50
             },
             {
-              "image": "/portfolio/img/finema2.png",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
             },
             {
-              "image": "/portfolio/img/finema-people.png",
+              "image": "/portfolio/img/company/finema-people.png",
               "ratio": "original",
               "width": 100,
               "fit": "cover",
