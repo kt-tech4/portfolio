@@ -2096,7 +2096,7 @@
               "image": "/portfolio/img/volunteer/2561telecomcamp1.jpg",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -2105,7 +2105,7 @@
               "image": "/portfolio/img/volunteer/2559telecomcamp2.jpg",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -2114,7 +2114,7 @@
               "image": "/portfolio/img/volunteer/2559telecomcamp1.jpg",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -2123,7 +2123,7 @@
               "image": "/portfolio/img/volunteer/kidsday1.JPG",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -2132,7 +2132,7 @@
               "image": "/portfolio/img/volunteer/kidsday2.png",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -2141,7 +2141,7 @@
               "image": "/portfolio/img/volunteer/kidsday3.png",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -2150,7 +2150,7 @@
               "image": "/portfolio/img/volunteer/2561telecomcamp2.jpg",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -2159,7 +2159,7 @@
               "image": "/portfolio/img/volunteer/2559telecomcamp4.JPG",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
