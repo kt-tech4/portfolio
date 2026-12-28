@@ -1962,7 +1962,7 @@
               "image": "/portfolio/img/event/infonic1.jpg",
               "ratio": "original",
               "width": 100,
-              "fit": "cover",
+              "fit": "contain",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -1977,7 +1977,7 @@
               "focal_y": 50
             },
             {
-              "image": "/portfolio/img/event/infonic3.jpg",
+              "image": "/portfolio/img/event/infonic2.jpg",
               "ratio": "original",
               "width": 100,
               "fit": "cover",
