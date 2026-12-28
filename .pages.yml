@@ -114,6 +114,8 @@ content:
   - name: cover
     label: ภาพปก (ไม่บังคับ)
     type: object
+    collapsible:
+      collapsed: true
     fields:
     - name: image
       label: ไฟล์ภาพ
@@ -200,517 +202,529 @@ content:
   path: cms-entries.json
   type: file
   fields:
-  - name: id
-    label: รหัสรายการ (สร้างรหัสใหม่เฉพาะตอน Duplicate)
-    type: uuid
-    options:
-      editable: false
-      generate: true
-  - name: section_id
-    label: Section ที่ต้องการแสดง
-    type: reference
-    options:
-      collection: sections
-      value: '{id}'
-      label: '{title_th} / {title_en}'
-      search: title_th,title_en
-    required: true
-  - name: visible
-    label: แสดงบนเว็บไซต์
-    type: boolean
-    default: true
-  - name: title_th
-    label: ชื่อรายการ (ไทย)
-    type: string
-  - name: title_en
-    label: ชื่อรายการ (English)
-    type: string
-  - name: summary_th
-    label: คำอธิบาย (ไทย)
-    type: text
-  - name: summary_en
-    label: คำอธิบาย (English)
-    type: text
-  - name: period_th
-    label: ช่วงเวลา (ไทย)
-    type: string
-  - name: period_en
-    label: ช่วงเวลา (English)
-    type: string
-  - name: role_th
-    label: ตำแหน่ง / บทบาท (ไทย)
-    type: string
-  - name: role_en
-    label: ตำแหน่ง / บทบาท (English)
-    type: string
-  - name: organization_th
-    label: องค์กร (ไทย)
-    type: string
-  - name: organization_en
-    label: องค์กร (English)
-    type: string
-  - name: status_th
-    label: สถานะ (ไทย)
-    type: string
-  - name: status_en
-    label: สถานะ (English)
-    type: string
-  - name: tags_th
-    label: แท็ก (ไทย)
-    type: string
-    list: true
-  - name: tags_en
-    label: แท็ก (English)
-    type: string
-    list: true
-  - name: group_th
-    label: หมวดหมู่ (รางวัล) (ไทย)
-    type: string
-  - name: group_en
-    label: หมวดหมู่ (รางวัล) (English)
-    type: string
-  - name: category
-    label: ตัวกรอง (เช่น product, industry)
-    type: string
-  - name: year
-    label: ช่วงปี (ไทม์ไลน์)
-    type: string
-  - name: track
-    label: สายไทม์ไลน์
-    type: select
-    options:
-      values:
-      - value: work
-        label: การทำงาน
-      - value: growth
-        label: การอบรมและตำแหน่ง
-    default: work
-  - name: presentation
-    label: ลักษณะเนื้อหา About
-    type: select
-    options:
-      values:
-      - value: details
-        label: หัวข้อขยายได้
-      - value: paragraph
-        label: ย่อหน้าปกติ
-    default: details
-  - name: initials
-    label: อักษรย่อ (Recommendations)
-    type: string
-  - name: url
-    label: ลิงก์เว็บไซต์
-    type: string
-  - name: link_th
-    label: ข้อความลิงก์ (ไทย)
-    type: string
-  - name: link_en
-    label: ข้อความลิงก์ (English)
-    type: string
-  - name: cover
-    label: ภาพปก (ไม่บังคับ)
+  - name: items
+    label: รายการทั้งหมด (กดชื่อเพื่อแก้ไข)
     type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{index}. {title_th} / {title_en}'
     fields:
-    - name: image
-      label: ไฟล์ภาพ
-      type: image
-    - name: alt_th
-      label: คำอธิบายภาพ (ไทย)
+    - name: id
+      label: รหัสรายการ (สร้างรหัสใหม่เฉพาะตอน Duplicate)
+      type: uuid
+      options:
+        editable: false
+        generate: true
+    - name: section_id
+      label: Section ที่ต้องการแสดง
+      type: reference
+      options:
+        collection: sections
+        value: '{id}'
+        label: '{title_th} / {title_en}'
+        search: title_th,title_en
+      required: true
+    - name: visible
+      label: แสดงบนเว็บไซต์
+      type: boolean
+      default: true
+    - name: title_th
+      label: ชื่อรายการ (ไทย)
       type: string
-    - name: alt_en
-      label: คำอธิบายภาพ (English)
+    - name: title_en
+      label: ชื่อรายการ (English)
       type: string
-    - name: caption_th
-      label: คำบรรยายใต้ภาพ (ไทย)
+    - name: summary_th
+      label: คำอธิบาย (ไทย)
+      type: text
+    - name: summary_en
+      label: คำอธิบาย (English)
+      type: text
+    - name: period_th
+      label: ช่วงเวลา (ไทย)
       type: string
-    - name: caption_en
-      label: คำบรรยายใต้ภาพ (English)
+    - name: period_en
+      label: ช่วงเวลา (English)
       type: string
-    - name: ratio
-      label: อัตราส่วน
+    - name: role_th
+      label: ตำแหน่ง / บทบาท (ไทย)
+      type: string
+    - name: role_en
+      label: ตำแหน่ง / บทบาท (English)
+      type: string
+    - name: organization_th
+      label: องค์กร (ไทย)
+      type: string
+    - name: organization_en
+      label: องค์กร (English)
+      type: string
+    - name: status_th
+      label: สถานะ (ไทย)
+      type: string
+    - name: status_en
+      label: สถานะ (English)
+      type: string
+    - name: tags_th
+      label: แท็ก (ไทย)
+      type: string
+      list: true
+    - name: tags_en
+      label: แท็ก (English)
+      type: string
+      list: true
+    - name: group_th
+      label: หมวดหมู่ (รางวัล) (ไทย)
+      type: string
+    - name: group_en
+      label: หมวดหมู่ (รางวัล) (English)
+      type: string
+    - name: category
+      label: ตัวกรอง (เช่น product, industry)
+      type: string
+    - name: year
+      label: ช่วงปี (ไทม์ไลน์)
+      type: string
+    - name: track
+      label: สายไทม์ไลน์
       type: select
       options:
         values:
-        - value: original
-          label: ตามภาพจริง
-        - value: '1:1'
-          label: '1:1'
-        - value: '4:3'
-          label: '4:3'
-        - value: '16:9'
-          label: '16:9'
-        - value: '9:16'
-          label: '9:16'
-        - value: '3:2'
-          label: '3:2'
-        - value: '2:3'
-          label: '2:3'
-      default: original
-    - name: width
-      label: ความกว้าง (% ของพื้นที่ 20-100)
-      type: number
-      default: 100
-      options:
-        min: 20
-        max: 100
-    - name: fit
-      label: การจัดภาพ
+        - value: work
+          label: การทำงาน
+        - value: growth
+          label: การอบรมและตำแหน่ง
+      default: work
+    - name: presentation
+      label: ลักษณะเนื้อหา About
       type: select
       options:
         values:
-        - value: contain
-          label: เห็นภาพครบ
-        - value: cover
-          label: เต็มกรอบ (ครอปภาพ)
-      default: contain
-    - name: align
-      label: จัดตำแหน่ง
-      type: select
-      options:
-        values:
-        - value: left
-          label: ซ้าย
-        - value: center
-          label: กลาง
-        - value: right
-          label: ขวา
-      default: center
-    - name: focal_x
-      label: จุดโฟกัสแนวนอน (0-100)
-      type: number
-      default: 50
-      options:
-        min: 0
-        max: 100
-    - name: focal_y
-      label: จุดโฟกัสแนวตั้ง (0-100)
-      type: number
-      default: 50
-      options:
-        min: 0
-        max: 100
-  - name: legacy_art
-    label: ภาพวาดเกมเดิม
-    type: select
-    options:
-      values:
-      - value: none
-        label: ไม่ใช้
-      - value: '0'
-        label: Fill a Word
-      - value: '1'
-        label: Tiny Paw Island
-      - value: '2'
-        label: Forgotten Island
-    default: none
-  - name: blocks
-    label: เนื้อหาย่อย (เพิ่ม ลากเรียง ซ่อน)
-    type: block
-    list: true
-    blocks:
-    - name: heading
-      label: หัวข้อย่อย
+        - value: details
+          label: หัวข้อขยายได้
+        - value: paragraph
+          label: ย่อหน้าปกติ
+      default: details
+    - name: initials
+      label: อักษรย่อ (Recommendations)
+      type: string
+    - name: url
+      label: ลิงก์เว็บไซต์
+      type: string
+    - name: link_th
+      label: ข้อความลิงก์ (ไทย)
+      type: string
+    - name: link_en
+      label: ข้อความลิงก์ (English)
+      type: string
+    - name: cover
+      label: ภาพปก (ไม่บังคับ)
+      type: object
+      collapsible:
+        collapsed: true
       fields:
-      - name: visible
-        label: แสดงบนเว็บไซต์
-        type: boolean
-        default: true
-      - name: text_th
-        label: ข้อความหัวข้อ (ไทย)
-        type: string
-      - name: text_en
-        label: ข้อความหัวข้อ (English)
-        type: string
-    - name: text
-      label: ข้อความ
-      fields:
-      - name: visible
-        label: แสดงบนเว็บไซต์
-        type: boolean
-        default: true
-      - name: body_th
-        label: เนื้อหา (ไทย)
-        type: rich-text
-        options:
-          format: html
-          media: false
-      - name: body_en
-        label: เนื้อหา (English)
-        type: rich-text
-        options:
-          format: html
-          media: false
-    - name: bullets
-      label: รายการหัวข้อ
-      fields:
-      - name: visible
-        label: แสดงบนเว็บไซต์
-        type: boolean
-        default: true
-      - name: items_th
-        label: รายการ (ไทย)
-        type: string
-        list: true
-      - name: items_en
-        label: รายการ (English)
-        type: string
-        list: true
-    - name: image
-      label: ภาพเดี่ยว
-      fields:
-      - name: visible
-        label: แสดงบนเว็บไซต์
-        type: boolean
-        default: true
       - name: image
-        label: ภาพ
-        type: object
+        label: ไฟล์ภาพ
+        type: image
+      - name: alt_th
+        label: คำอธิบายภาพ (ไทย)
+        type: string
+      - name: alt_en
+        label: คำอธิบายภาพ (English)
+        type: string
+      - name: caption_th
+        label: คำบรรยายใต้ภาพ (ไทย)
+        type: string
+      - name: caption_en
+        label: คำบรรยายใต้ภาพ (English)
+        type: string
+      - name: ratio
+        label: อัตราส่วน
+        type: select
+        options:
+          values:
+          - value: original
+            label: ตามภาพจริง
+          - value: '1:1'
+            label: '1:1'
+          - value: '4:3'
+            label: '4:3'
+          - value: '16:9'
+            label: '16:9'
+          - value: '9:16'
+            label: '9:16'
+          - value: '3:2'
+            label: '3:2'
+          - value: '2:3'
+            label: '2:3'
+        default: original
+      - name: width
+        label: ความกว้าง (% ของพื้นที่ 20-100)
+        type: number
+        default: 100
+        options:
+          min: 20
+          max: 100
+      - name: fit
+        label: การจัดภาพ
+        type: select
+        options:
+          values:
+          - value: contain
+            label: เห็นภาพครบ
+          - value: cover
+            label: เต็มกรอบ (ครอปภาพ)
+        default: contain
+      - name: align
+        label: จัดตำแหน่ง
+        type: select
+        options:
+          values:
+          - value: left
+            label: ซ้าย
+          - value: center
+            label: กลาง
+          - value: right
+            label: ขวา
+        default: center
+      - name: focal_x
+        label: จุดโฟกัสแนวนอน (0-100)
+        type: number
+        default: 50
+        options:
+          min: 0
+          max: 100
+      - name: focal_y
+        label: จุดโฟกัสแนวตั้ง (0-100)
+        type: number
+        default: 50
+        options:
+          min: 0
+          max: 100
+    - name: legacy_art
+      label: ภาพวาดเกมเดิม
+      type: select
+      options:
+        values:
+        - value: none
+          label: ไม่ใช้
+        - value: '0'
+          label: Fill a Word
+        - value: '1'
+          label: Tiny Paw Island
+        - value: '2'
+          label: Forgotten Island
+      default: none
+    - name: blocks
+      label: เนื้อหาย่อย (เพิ่ม ลากเรียง ซ่อน)
+      type: block
+      list:
+        collapsible:
+          collapsed: true
+      blocks:
+      - name: heading
+        label: หัวข้อย่อย
         fields:
+        - name: visible
+          label: แสดงบนเว็บไซต์
+          type: boolean
+          default: true
+        - name: text_th
+          label: ข้อความหัวข้อ (ไทย)
+          type: string
+        - name: text_en
+          label: ข้อความหัวข้อ (English)
+          type: string
+      - name: text
+        label: ข้อความ
+        fields:
+        - name: visible
+          label: แสดงบนเว็บไซต์
+          type: boolean
+          default: true
+        - name: body_th
+          label: เนื้อหา (ไทย)
+          type: rich-text
+          options:
+            format: html
+            media: false
+        - name: body_en
+          label: เนื้อหา (English)
+          type: rich-text
+          options:
+            format: html
+            media: false
+      - name: bullets
+        label: รายการหัวข้อ
+        fields:
+        - name: visible
+          label: แสดงบนเว็บไซต์
+          type: boolean
+          default: true
+        - name: items_th
+          label: รายการ (ไทย)
+          type: string
+          list: true
+        - name: items_en
+          label: รายการ (English)
+          type: string
+          list: true
+      - name: image
+        label: ภาพเดี่ยว
+        fields:
+        - name: visible
+          label: แสดงบนเว็บไซต์
+          type: boolean
+          default: true
         - name: image
-          label: ไฟล์ภาพ
-          type: image
-        - name: alt_th
-          label: คำอธิบายภาพ (ไทย)
-          type: string
-        - name: alt_en
-          label: คำอธิบายภาพ (English)
-          type: string
-        - name: caption_th
-          label: คำบรรยายใต้ภาพ (ไทย)
-          type: string
-        - name: caption_en
-          label: คำบรรยายใต้ภาพ (English)
-          type: string
-        - name: ratio
-          label: อัตราส่วน
-          type: select
-          options:
-            values:
-            - value: original
-              label: ตามภาพจริง
-            - value: '1:1'
-              label: '1:1'
-            - value: '4:3'
-              label: '4:3'
-            - value: '16:9'
-              label: '16:9'
-            - value: '9:16'
-              label: '9:16'
-            - value: '3:2'
-              label: '3:2'
-            - value: '2:3'
-              label: '2:3'
-          default: original
-        - name: width
-          label: ความกว้าง (% ของพื้นที่ 20-100)
-          type: number
-          default: 100
-          options:
-            min: 20
-            max: 100
-        - name: fit
-          label: การจัดภาพ
-          type: select
-          options:
-            values:
-            - value: contain
-              label: เห็นภาพครบ
-            - value: cover
-              label: เต็มกรอบ (ครอปภาพ)
-          default: contain
-        - name: align
-          label: จัดตำแหน่ง
-          type: select
-          options:
-            values:
-            - value: left
-              label: ซ้าย
-            - value: center
-              label: กลาง
-            - value: right
-              label: ขวา
-          default: center
-        - name: focal_x
-          label: จุดโฟกัสแนวนอน (0-100)
-          type: number
-          default: 50
-          options:
-            min: 0
-            max: 100
-        - name: focal_y
-          label: จุดโฟกัสแนวตั้ง (0-100)
-          type: number
-          default: 50
-          options:
-            min: 0
-            max: 100
-    - name: gallery
-      label: ชุดภาพ
-      fields:
-      - name: visible
-        label: แสดงบนเว็บไซต์
-        type: boolean
-        default: true
-      - name: images
-        label: ภาพ (สูงสุด 8 ภาพ)
-        type: object
-        list:
-          max: 8
+          label: ภาพ
+          type: object
           collapsible:
             collapsed: true
-            summary: '{image}'
+          fields:
+          - name: image
+            label: ไฟล์ภาพ
+            type: image
+          - name: alt_th
+            label: คำอธิบายภาพ (ไทย)
+            type: string
+          - name: alt_en
+            label: คำอธิบายภาพ (English)
+            type: string
+          - name: caption_th
+            label: คำบรรยายใต้ภาพ (ไทย)
+            type: string
+          - name: caption_en
+            label: คำบรรยายใต้ภาพ (English)
+            type: string
+          - name: ratio
+            label: อัตราส่วน
+            type: select
+            options:
+              values:
+              - value: original
+                label: ตามภาพจริง
+              - value: '1:1'
+                label: '1:1'
+              - value: '4:3'
+                label: '4:3'
+              - value: '16:9'
+                label: '16:9'
+              - value: '9:16'
+                label: '9:16'
+              - value: '3:2'
+                label: '3:2'
+              - value: '2:3'
+                label: '2:3'
+            default: original
+          - name: width
+            label: ความกว้าง (% ของพื้นที่ 20-100)
+            type: number
+            default: 100
+            options:
+              min: 20
+              max: 100
+          - name: fit
+            label: การจัดภาพ
+            type: select
+            options:
+              values:
+              - value: contain
+                label: เห็นภาพครบ
+              - value: cover
+                label: เต็มกรอบ (ครอปภาพ)
+            default: contain
+          - name: align
+            label: จัดตำแหน่ง
+            type: select
+            options:
+              values:
+              - value: left
+                label: ซ้าย
+              - value: center
+                label: กลาง
+              - value: right
+                label: ขวา
+            default: center
+          - name: focal_x
+            label: จุดโฟกัสแนวนอน (0-100)
+            type: number
+            default: 50
+            options:
+              min: 0
+              max: 100
+          - name: focal_y
+            label: จุดโฟกัสแนวตั้ง (0-100)
+            type: number
+            default: 50
+            options:
+              min: 0
+              max: 100
+      - name: gallery
+        label: ชุดภาพ
         fields:
-        - name: image
-          label: ไฟล์ภาพ
-          type: image
-        - name: alt_th
-          label: คำอธิบายภาพ (ไทย)
+        - name: visible
+          label: แสดงบนเว็บไซต์
+          type: boolean
+          default: true
+        - name: images
+          label: ภาพ (สูงสุด 8 ภาพ)
+          type: object
+          list:
+            max: 8
+            collapsible:
+              collapsed: true
+              summary: '{image}'
+          fields:
+          - name: image
+            label: ไฟล์ภาพ
+            type: image
+          - name: alt_th
+            label: คำอธิบายภาพ (ไทย)
+            type: string
+          - name: alt_en
+            label: คำอธิบายภาพ (English)
+            type: string
+          - name: caption_th
+            label: คำบรรยายใต้ภาพ (ไทย)
+            type: string
+          - name: caption_en
+            label: คำบรรยายใต้ภาพ (English)
+            type: string
+          - name: ratio
+            label: อัตราส่วน
+            type: select
+            options:
+              values:
+              - value: original
+                label: ตามภาพจริง
+              - value: '1:1'
+                label: '1:1'
+              - value: '4:3'
+                label: '4:3'
+              - value: '16:9'
+                label: '16:9'
+              - value: '9:16'
+                label: '9:16'
+              - value: '3:2'
+                label: '3:2'
+              - value: '2:3'
+                label: '2:3'
+            default: original
+          - name: width
+            label: ความกว้าง (% ของพื้นที่ 20-100)
+            type: number
+            default: 100
+            options:
+              min: 20
+              max: 100
+          - name: fit
+            label: การจัดภาพ
+            type: select
+            options:
+              values:
+              - value: contain
+                label: เห็นภาพครบ
+              - value: cover
+                label: เต็มกรอบ (ครอปภาพ)
+            default: contain
+          - name: align
+            label: จัดตำแหน่ง
+            type: select
+            options:
+              values:
+              - value: left
+                label: ซ้าย
+              - value: center
+                label: กลาง
+              - value: right
+                label: ขวา
+            default: center
+          - name: focal_x
+            label: จุดโฟกัสแนวนอน (0-100)
+            type: number
+            default: 50
+            options:
+              min: 0
+              max: 100
+          - name: focal_y
+            label: จุดโฟกัสแนวตั้ง (0-100)
+            type: number
+            default: 50
+            options:
+              min: 0
+              max: 100
+      - name: link
+        label: ลิงก์หรือปุ่ม
+        fields:
+        - name: visible
+          label: แสดงบนเว็บไซต์
+          type: boolean
+          default: true
+        - name: url
+          label: URL
           type: string
-        - name: alt_en
-          label: คำอธิบายภาพ (English)
+        - name: label_th
+          label: ข้อความปุ่ม (ไทย)
           type: string
-        - name: caption_th
-          label: คำบรรยายใต้ภาพ (ไทย)
+        - name: label_en
+          label: ข้อความปุ่ม (English)
           type: string
-        - name: caption_en
-          label: คำบรรยายใต้ภาพ (English)
+        - name: button
+          label: แสดงเป็นปุ่ม
+          type: boolean
+          default: true
+      - name: video
+        label: วิดีโอ
+        fields:
+        - name: visible
+          label: แสดงบนเว็บไซต์
+          type: boolean
+          default: true
+        - name: url
+          label: URL YouTube / Vimeo / MP4 / WebM
           type: string
-        - name: ratio
-          label: อัตราส่วน
-          type: select
-          options:
-            values:
-            - value: original
-              label: ตามภาพจริง
-            - value: '1:1'
-              label: '1:1'
-            - value: '4:3'
-              label: '4:3'
-            - value: '16:9'
-              label: '16:9'
-            - value: '9:16'
-              label: '9:16'
-            - value: '3:2'
-              label: '3:2'
-            - value: '2:3'
-              label: '2:3'
-          default: original
-        - name: width
-          label: ความกว้าง (% ของพื้นที่ 20-100)
-          type: number
-          default: 100
-          options:
-            min: 20
-            max: 100
-        - name: fit
-          label: การจัดภาพ
-          type: select
-          options:
-            values:
-            - value: contain
-              label: เห็นภาพครบ
-            - value: cover
-              label: เต็มกรอบ (ครอปภาพ)
-          default: contain
-        - name: align
-          label: จัดตำแหน่ง
-          type: select
-          options:
-            values:
-            - value: left
-              label: ซ้าย
-            - value: center
-              label: กลาง
-            - value: right
-              label: ขวา
-          default: center
-        - name: focal_x
-          label: จุดโฟกัสแนวนอน (0-100)
-          type: number
-          default: 50
-          options:
-            min: 0
-            max: 100
-        - name: focal_y
-          label: จุดโฟกัสแนวตั้ง (0-100)
-          type: number
-          default: 50
-          options:
-            min: 0
-            max: 100
-    - name: link
-      label: ลิงก์หรือปุ่ม
-      fields:
-      - name: visible
-        label: แสดงบนเว็บไซต์
-        type: boolean
-        default: true
-      - name: url
-        label: URL
-        type: string
-      - name: label_th
-        label: ข้อความปุ่ม (ไทย)
-        type: string
-      - name: label_en
-        label: ข้อความปุ่ม (English)
-        type: string
-      - name: button
-        label: แสดงเป็นปุ่ม
-        type: boolean
-        default: true
-    - name: video
-      label: วิดีโอ
-      fields:
-      - name: visible
-        label: แสดงบนเว็บไซต์
-        type: boolean
-        default: true
-      - name: url
-        label: URL YouTube / Vimeo / MP4 / WebM
-        type: string
-    - name: case_study
-      label: กรณีศึกษา
-      fields:
-      - name: visible
-        label: แสดงบนเว็บไซต์
-        type: boolean
-        default: true
-      - name: challenge_th
-        label: โจทย์ (ไทย)
-        type: text
-      - name: challenge_en
-        label: โจทย์ (English)
-        type: text
-      - name: role_th
-        label: หน้าที่และสิ่งที่ทำ (ไทย)
-        type: string
-        list: true
-      - name: role_en
-        label: หน้าที่และสิ่งที่ทำ (English)
-        type: string
-        list: true
-      - name: process_th
-        label: ขั้นตอน (ไทย)
-        type: text
-      - name: process_en
-        label: ขั้นตอน (English)
-        type: text
-      - name: result_th
-        label: ผลลัพธ์ (ไทย)
-        type: text
-      - name: result_en
-        label: ผลลัพธ์ (English)
-        type: text
-      - name: skills_th
-        label: ทักษะ (ไทย)
-        type: string
-        list: true
-      - name: skills_en
-        label: ทักษะ (English)
-        type: string
-        list: true
-  list: true
-  format: json
+      - name: case_study
+        label: กรณีศึกษา
+        fields:
+        - name: visible
+          label: แสดงบนเว็บไซต์
+          type: boolean
+          default: true
+        - name: challenge_th
+          label: โจทย์ (ไทย)
+          type: text
+        - name: challenge_en
+          label: โจทย์ (English)
+          type: text
+        - name: role_th
+          label: หน้าที่และสิ่งที่ทำ (ไทย)
+          type: string
+          list: true
+        - name: role_en
+          label: หน้าที่และสิ่งที่ทำ (English)
+          type: string
+          list: true
+        - name: process_th
+          label: ขั้นตอน (ไทย)
+          type: text
+        - name: process_en
+          label: ขั้นตอน (English)
+          type: text
+        - name: result_th
+          label: ผลลัพธ์ (ไทย)
+          type: text
+        - name: result_en
+          label: ผลลัพธ์ (English)
+          type: text
+        - name: skills_th
+          label: ทักษะ (ไทย)
+          type: string
+          list: true
+        - name: skills_en
+          label: ทักษะ (English)
+          type: string
+          list: true
 - name: settings
   label: ตั้งค่าเว็บไซต์
   path: cms-settings.json

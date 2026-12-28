@@ -479,6 +479,7 @@ const CMS={};const MIND_NODES=[];
 try {
 const get=async name=>{const r=await fetch('./cms-'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error(name+' '+r.status);return r.json()};
 [CMS.sections,CMS.entries,CMS.settings]=await Promise.all(['sections','entries','settings'].map(get));
+if(CMS.entries&&Array.isArray(CMS.entries.items))CMS.entries=CMS.entries.items;
 if(!Array.isArray(CMS.sections)||!Array.isArray(CMS.entries)||!CMS.settings||typeof CMS.settings!=='object')throw Error('Invalid content');
 const uuid=/^[a-zA-Z0-9-]{1,80}$/,slots=new Set(),ids=new Set(),anchors=new Set(['mind-universe','navigation','content','foot','header','panel','cmsLight','universe','skyControls','satellites','warpDock','warpFlight','moonPreview']);
 const allowed=new Set(['case','services','timeline','games','awards','events','about','recommendations','contact','general']);
