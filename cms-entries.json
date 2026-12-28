@@ -797,6 +797,39 @@
             "Gathered requirements from insurance sales staff and call-center teams to improve call-recording and note-taking workflows."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/rabbitfinance1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/rabbitfinance-people1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/rabbitfinance-people2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
