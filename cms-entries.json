@@ -547,7 +547,7 @@
         {
           "visible": true,
           "url": "https://idev.dsd.go.th/~std_cer/documents/eb3f56baf6df46a44628bd800a950d6c.pdf",
-          "label_th": "หนังสือรับรอง: เจเนอเรทีฟ เอไอ ระดับ 2",
+          "label_th": "หนังสือรับรอง: เจเนอเรทีฟ เอไอ (ระดับ 2)",
           "label_en": "Credential: Generative AI (Level 2)",
           "button": true,
           "_block": "link"
@@ -555,7 +555,7 @@
         {
           "visible": true,
           "url": "https://idev.dsd.go.th/~std_cer/documents/c127d5c432b83bd2697c1bacd2c4ea0c.pdf",
-          "label_th": "หนังสือรับรอง: พนักงานนวดไทย ระดับ 1",
+          "label_th": "หนังสือรับรอง: พนักงานนวดไทย (ระดับ 1)",
           "label_en": "Credential: Thai Massage Therapist (Level 1)",
           "button": true,
           "_block": "link"
@@ -563,7 +563,7 @@
         {
           "visible": false,
           "url": "https://idev.dsd.go.th/~std_cer/documents/a61f3659beca2ef3f5f87b966c7da845.pdf",
-          "label_th": "หนังสือรับรอง: พนักงานนวดไทย ระดับ 2",
+          "label_th": "หนังสือรับรอง: พนักงานนวดไทย (ระดับ 2)",
           "label_en": "Credential: Thai Massage Therapist (Level 2)",
           "button": true,
           "_block": "link"
@@ -571,8 +571,8 @@
         {
           "visible": true,
           "url": "https://idev.dsd.go.th/~std_cer/documents/6acd9d8cb2ecba2f438807c4bbf207d8.pdf",
-          "label_th": "หนังสือรับรอง: พนักงานนวดไทย ระดับ 2",
-          "label_en": "Credential: Thai Massage Therapist (Level 2)",
+          "label_th": "หนังสือรับรอง: สปาตะวันตก หัตถบำบัด (ระดับ 2)",
+          "label_en": "Credential: Western Spa Massage (Level 2)",
           "button": true,
           "_block": "link"
         }
