@@ -915,6 +915,19 @@
             "Ran a multi-platform live streaming channel covering technology and gaming, expanding from Facebook and YouTube to Twitch in 2022."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "image": {
+            "image": "/portfolio/img/event/gamecasterjoxjox.JPG",
+            "ratio": "original",
+            "width": 100,
+            "fit": "contain",
+            "align": "center",
+            "focal_x": 50,
+            "focal_y": 50
+          },
+          "_block": "image"
         }
       ]
     },
@@ -1017,6 +1030,19 @@
             "Started live streaming on April 20, 2020 to share technology topics and build an interactive gaming community."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "image": {
+            "image": "/portfolio/img/event/livestream.jpg",
+            "ratio": "original",
+            "width": 100,
+            "fit": "cover",
+            "align": "center",
+            "focal_x": 50,
+            "focal_y": 50
+          },
+          "_block": "image"
         }
       ]
     },
@@ -1052,6 +1078,39 @@
             "Started as Full Stack Dev building internal systems, then promoted to PO working closely with enterprise clients (including a workshop with Toyota Buzz) on telecom cost management."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/efficientdotguru1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/efficientdotguru2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/efficientdotguru-people.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -1266,6 +1325,21 @@
             "Supported IT, e-learning, job placement, and taught English for massage & spa learners since age 18."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/spa-trainer1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
