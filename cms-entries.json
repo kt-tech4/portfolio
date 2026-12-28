@@ -1999,7 +1999,87 @@
         "focal_x": 50,
         "focal_y": 50
       },
-      "legacy_art": "none"
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/volunteer/2561telecomcamp1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/2559telecomcamp2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/2559telecomcamp1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/kidsday1.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/kidsday2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/kidsday3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/2561telecomcamp2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/2559telecomcamp4.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     },
     {
       "id": "7345ea2b-84e1-4921-8cbd-5d6dcc820744",
