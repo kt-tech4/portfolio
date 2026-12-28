@@ -561,7 +561,7 @@
           "_block": "link"
         },
         {
-          "visible": false,
+          "visible": true,
           "url": "https://idev.dsd.go.th/~std_cer/documents/a61f3659beca2ef3f5f87b966c7da845.pdf",
           "label_th": "หนังสือรับรอง: พนักงานนวดไทย (ระดับ 2)",
           "label_en": "Credential: Thai Massage Therapist (Level 2)",
