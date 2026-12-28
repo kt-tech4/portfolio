@@ -1848,36 +1848,13 @@
       "id": "bb353abe-15e1-4135-8dcf-b003d0bb80f4",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_th": "ประธานชมรมดนตรี Inphonic & หัวหน้าขบวนกีฬาแสด",
+      "title_th": "ประธานชมรมดนตรี Inphonic & หัวหน้าขบวนกีฬาสีแคแสดเกม",
       "title_en": "President of Inphonic Music Club & Kaesad Game",
       "summary_th": "ดำรงตำแหน่งประธานชมรมดนตรี Inphonic, นักร้องของชมรม และหัวหน้าขบวนพาเหรดงานกีฬาแสดเกมส์ 2016",
       "summary_en": "Led Inphonic Music Club as President, performed live music, and served as Head of Parade for KMITL Kaesad Game 2016.",
       "period_th": "KMITL · LEADERSHIP",
       "period_en": "KMITL · LEADERSHIP",
       "category": "university",
-      "track": "work",
-      "presentation": "details",
-      "cover": {
-        "ratio": "original",
-        "width": 100,
-        "fit": "contain",
-        "align": "center",
-        "focal_x": 50,
-        "focal_y": 50
-      },
-      "legacy_art": "none"
-    },
-    {
-      "id": "95550b68-8450-4955-852c-d2a5daf9be8b",
-      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
-      "visible": true,
-      "title_th": "งานถ่ายทำ MV (Music Video)",
-      "title_en": "Music Video (MV) Production",
-      "summary_th": "ประสบการณ์การเป็นนักแสดงประกอบ และทำงานเบื้องหลังกองถ่ายทำมิวสิกวิดีโอ",
-      "summary_en": "Experience as a supporting actor and behind-the-scenes crew member on a Music Video production.",
-      "period_th": "PRODUCTION",
-      "period_en": "PRODUCTION",
-      "category": "mv",
       "track": "work",
       "presentation": "details",
       "cover": {
@@ -1912,7 +1889,7 @@
               "focal_y": 50
             },
             {
-              "image": "/portfolio/img/event/infonic2.jpg",
+              "image": "/portfolio/img/event/infonic3.jpg",
               "ratio": "original",
               "width": 100,
               "fit": "cover",
@@ -1922,6 +1899,73 @@
             },
             {
               "image": "/portfolio/img/event/infonic4.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/parade1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/parade2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/parade3.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
+    },
+    {
+      "id": "95550b68-8450-4955-852c-d2a5daf9be8b",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "งานถ่ายทำ MV (Music Video)",
+      "title_en": "Music Video (MV) Production",
+      "summary_th": "ประสบการณ์การเป็นนักแสดงประกอบ และทำงานเบื้องหลังกองถ่ายทำมิวสิกวิดีโอ",
+      "summary_en": "Experience as a supporting actor and behind-the-scenes crew member on a Music Video production.",
+      "period_th": "PRODUCTION",
+      "period_en": "PRODUCTION",
+      "category": "mv",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/mv.jpg",
               "ratio": "original",
               "width": 100,
               "fit": "cover",
