@@ -427,6 +427,48 @@
             "Expanded into broader business operations, client coordination, training, and representing Wansida Clinic at technology and wellness seminars."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/wansidaclinic-people.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/wansidaclinic-event-train1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/wansidaclinic-event-train2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/wansidaclinic-booth.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -501,6 +543,38 @@
             "Participate as a skill standard testing committee member when assigned."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "url": "https://idev.dsd.go.th/~std_cer/documents/eb3f56baf6df46a44628bd800a950d6c.pdf",
+          "label_th": "หนังสือรับรอง: เจเนอเรทีฟ เอไอ (ระดับ 2)",
+          "label_en": "Credential: Generative AI (Level 2)",
+          "button": true,
+          "_block": "link"
+        },
+        {
+          "visible": true,
+          "url": "https://idev.dsd.go.th/~std_cer/documents/c127d5c432b83bd2697c1bacd2c4ea0c.pdf",
+          "label_th": "หนังสือรับรอง: พนักงานนวดไทย (ระดับ 1)",
+          "label_en": "Credential: Thai Massage Therapist (Level 1)",
+          "button": true,
+          "_block": "link"
+        },
+        {
+          "visible": true,
+          "url": "https://idev.dsd.go.th/~std_cer/documents/a61f3659beca2ef3f5f87b966c7da845.pdf",
+          "label_th": "หนังสือรับรอง: พนักงานนวดไทย (ระดับ 2)",
+          "label_en": "Credential: Thai Massage Therapist (Level 2)",
+          "button": true,
+          "_block": "link"
+        },
+        {
+          "visible": true,
+          "url": "https://idev.dsd.go.th/~std_cer/documents/6acd9d8cb2ecba2f438807c4bbf207d8.pdf",
+          "label_th": "หนังสือรับรอง: สปาตะวันตก หัตถบำบัด (ระดับ 1)",
+          "label_en": "Credential: Western Spa Massage (Level 1)",
+          "button": true,
+          "_block": "link"
         }
       ]
     },
@@ -536,6 +610,84 @@
             "Officially registered under the Department of Skill Development as an external trainer in Computer & Digital Technology across provincial skill development institutes."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/ai-train1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/ai-train4.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/ai-train2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/ai-train8.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/ai-train6.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/ai-train5.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/ai-train3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/ai-train7.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -645,6 +797,39 @@
             "Gathered requirements from insurance sales staff and call-center teams to improve call-recording and note-taking workflows."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/rabbitfinance1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/rabbitfinance-people1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/rabbitfinance-people2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
