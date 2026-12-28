@@ -571,8 +571,8 @@
         {
           "visible": true,
           "url": "https://idev.dsd.go.th/~std_cer/documents/6acd9d8cb2ecba2f438807c4bbf207d8.pdf",
-          "label_th": "หนังสือรับรอง: สปาตะวันตก หัตถบำบัด (ระดับ 2)",
-          "label_en": "Credential: Western Spa Massage (Level 2)",
+          "label_th": "หนังสือรับรอง: สปาตะวันตก หัตถบำบัด (ระดับ 1)",
+          "label_en": "Credential: Western Spa Massage (Level 1)",
           "button": true,
           "_block": "link"
         }
