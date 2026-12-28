@@ -4,63 +4,67 @@
       "id": "bc513e93-ab12-41e0-84bb-e0efc496728c",
       "section_id": "00e13ed7-af55-4276-82f1-d6eab5bec014",
       "visible": true,
-      "title_en": "Wansida Clinic | Digital Booking Queue & Operations",
       "title_th": "Wansida Clinic | ระบบจองคิวดิจิทัล & Business Operations",
-      "summary_en": "Joined the family clinic to handle technology first, applying Product Owner skills and workflows to move away from paper-based queues, before expanding into both tech and business operations.",
+      "title_en": "Wansida Clinic | Digital Booking Queue & Operations",
       "summary_th": "เริ่มต้นจากการเข้ามาช่วยดูฝั่ง Tech ให้กิจการคลินิกของครอบครัว โดยใช้ทักษะและกระบวนการทำงานแบบ Product Owner พัฒนาระบบจองคิว ก่อนขยายมาดูแลทั้งฝั่ง Tech และ Business Operations ควบคู่กันค่ะ",
-      "period_en": "FEB 2022 - PRESENT",
+      "summary_en": "Joined the family clinic to handle technology first, applying Product Owner skills and workflows to move away from paper-based queues, before expanding into both tech and business operations.",
       "period_th": "ก.พ. 2022 - ปัจจุบัน",
-      "tags_en": [
-        "Product Owner Practices",
-        "Requirements",
-        "Booking Queue System",
-        "Business Operations"
-      ],
+      "period_en": "FEB 2022 - PRESENT",
       "tags_th": [
         "Product Owner Practices",
         "Requirements",
         "ระบบจองคิวดิจิทัล",
         "Business Operations"
       ],
+      "tags_en": [
+        "Product Owner Practices",
+        "Requirements",
+        "Booking Queue System",
+        "Business Operations"
+      ],
+      "category": "product",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "case_study",
           "visible": true,
-          "challenge_en": "The clinic originally relied on a traditional paper-based queue system, creating an opportunity to make appointment booking clearer and more organized.",
           "challenge_th": "ช่วงแรกคลินิกยังใช้วิธีจดคิวบนกระดาษแบบเดิม จึงมองเห็นโอกาสในการปรับระบบนัดหมายให้เป็นระเบียบและใช้งานสะดวกขึ้น",
-          "role_en": [
-            "Applied Product Owner practices to identify operational needs, initiate the idea, and define clear requirements for a digital booking queue system.",
-            "Coordinated directly with the developer responsible for building the system and supported day-to-day usage at the clinic.",
-            "Later expanded into broader business operations, client coordination, training, and representing Wansida Clinic at technology and wellness seminars."
-          ],
+          "challenge_en": "The clinic originally relied on a traditional paper-based queue system, creating an opportunity to make appointment booking clearer and more organized.",
           "role_th": [
             "ใช้กระบวนการแบบ Product Owner ตั้งแต่จับโจทย์หน้างาน ริเริ่มไอเดีย และเขียน Requirements สำหรับระบบจองคิวดิจิทัล",
             "ประสานงานกับ Developer ที่พัฒนาเว็บแอปพลิเคชัน และดูแลการใช้งานจริงภายในคลินิก",
             "ต่อมาขยายความรับผิดชอบมาดูแลฝั่ง Business Operations ทั้งคุยลูกค้า ประสานงาน สอนงาน และเป็นตัวแทนคลินิกไปร่วมงานสัมมนาด้าน Technology และ Wellness"
           ],
+          "role_en": [
+            "Applied Product Owner practices to identify operational needs, initiate the idea, and define clear requirements for a digital booking queue system.",
+            "Coordinated directly with the developer responsible for building the system and supported day-to-day usage at the clinic.",
+            "Later expanded into broader business operations, client coordination, training, and representing Wansida Clinic at technology and wellness seminars."
+          ],
+          "result_th": "มีระบบจองคิวดิจิทัลใช้งานจริงในคลินิก และได้พัฒนาทักษะรอบด้านทั้งฝั่ง Tech และฝั่งการบริหารงานธุรกิจค่ะ",
           "result_en": "Brought a practical digital booking queue into daily use while keeping technology connected with business operations and external outreach.",
-          "result_th": "มีระบบจองคิวดิจิทัลใช้งานจริงในคลินิก และได้พัฒนาทักษะรอบด้านทั้งฝั่ง Tech และฝั่งการบริหารงานธุรกิจค่ะ"
+          "_block": "case_study"
         }
-      ],
-      "category": "product"
+      ]
     },
     {
       "id": "4cac1d66-ee5a-4a73-8b54-b3276ca553d9",
       "section_id": "00e13ed7-af55-4276-82f1-d6eab5bec014",
       "visible": true,
-      "title_en": "Finema | Verifined e-KYC, E-Cert & Blockchain Products",
       "title_th": "Finema | ระบบ Verifined e-KYC, E-Cert & Blockchain",
-      "summary_en": "My most technically intensive startup experience, working as Product Owner and Business Analyst across Finema's own Blockchain-based Digital Identity products (Verifined e-KYC, E-Cert) and client software projects.",
+      "title_en": "Finema | Verifined e-KYC, E-Cert & Blockchain Products",
       "summary_th": "เป็นที่ที่เคธได้สัมผัสงาน Tech และ Blockchain เข้มข้นที่สุดค่ะ ทำทั้งตำแหน่ง Product Owner และ Business Analyst ดูแลทั้งโปรดักต์ของบริษัทเอง (ระบบยืนยันตัวตน Verifined, ระบบ E-Cert) และงานพัฒนาซอฟต์แวร์ให้ลูกค้า",
-      "period_en": "JUL 2020 - MAR 2021",
+      "summary_en": "My most technically intensive startup experience, working as Product Owner and Business Analyst across Finema's own Blockchain-based Digital Identity products (Verifined e-KYC, E-Cert) and client software projects.",
       "period_th": "ก.ค. 2020 - มี.ค. 2021",
-      "tags_en": [
-        "Blockchain",
-        "Verifined e-KYC",
-        "E-Cert",
-        "Decentralized ID",
-        "PO & BA"
-      ],
+      "period_en": "JUL 2020 - MAR 2021",
       "tags_th": [
         "Blockchain",
         "Verifined e-KYC",
@@ -68,43 +72,54 @@
         "Decentralized ID",
         "PO & BA"
       ],
+      "tags_en": [
+        "Blockchain",
+        "Verifined e-KYC",
+        "E-Cert",
+        "Decentralized ID",
+        "PO & BA"
+      ],
+      "category": "fintech",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "case_study",
           "visible": true,
-          "challenge_en": "Building Blockchain-based identity verification and electronic certificate (E-Cert) solutions required balancing strict security and compliance with practical usability for both enterprise and government clients.",
           "challenge_th": "ระบบพิสูจน์ยืนยันตัวตนและใบรับรองอิเล็กทรอนิกส์ (E-Cert) บน Blockchain มีความซับซ้อนทั้งเรื่อง Security และมาตรฐานใช้งานจริงกับลูกค้าองค์กรและภาครัฐ",
-          "role_en": [
-            "Worked as PO and BA on Verifined (e-KYC & Decentralized Identity) and E-Cert solutions, coordinating requirements, backlog priorities, and development sprints.",
-            "Supported both in-house tech products and software-house projects (many through government e-bidding) to understand how product and project delivery differ."
-          ],
+          "challenge_en": "Building Blockchain-based identity verification and electronic certificate (E-Cert) solutions required balancing strict security and compliance with practical usability for both enterprise and government clients.",
           "role_th": [
             "ดูแล Backlog, เก็บ Requirements และประสานงานทีมพัฒนาสำหรับผลิตภัณฑ์ Verifined (e-KYC / DID) และระบบ E-Cert",
             "ทำงานครอบคลุมทั้งฝั่ง Product ของบริษัทเองและฝั่งรับพัฒนาซอฟต์แวร์ (ส่วนใหญ่เป็นงาน E-Bidding ภาครัฐ) ทำให้เห็นความต่างของงานทั้ง 2 แบบชัดเจน"
           ],
+          "role_en": [
+            "Worked as PO and BA on Verifined (e-KYC & Decentralized Identity) and E-Cert solutions, coordinating requirements, backlog priorities, and development sprints.",
+            "Supported both in-house tech products and software-house projects (many through government e-bidding) to understand how product and project delivery differ."
+          ],
+          "result_th": "ได้ประสบการณ์เชิงลึกด้าน Blockchain, Digital Identity, e-KYC และ E-Cert รวมถึงการทำงานร่วมกับทีม Developer ในสตาร์ทอัพสายเทคอย่างใกล้ชิดค่ะ",
           "result_en": "Gained deep hands-on experience in Blockchain, Decentralized Identity, e-KYC, and E-Cert workflows across technical and public-sector contexts.",
-          "result_th": "ได้ประสบการณ์เชิงลึกด้าน Blockchain, Digital Identity, e-KYC และ E-Cert รวมถึงการทำงานร่วมกับทีม Developer ในสตาร์ทอัพสายเทคอย่างใกล้ชิดค่ะ"
+          "_block": "case_study"
         }
-      ],
-      "category": "fintech"
+      ]
     },
     {
       "id": "9cf6ee5f-8d8e-45ea-845a-a638708f6233",
       "section_id": "00e13ed7-af55-4276-82f1-d6eab5bec014",
       "visible": true,
-      "title_en": "Finema | ETDA Social Media Mobile Application & Testbed",
       "title_th": "Finema | โครงการ Mobile Application (ETDA) & ETDA Testbed",
-      "summary_en": "Alongside PO & BA duties at Finema, coordinated delivery of a Social Media Mobile Application for ETDA from requirements to handover, and participated in ETDA Testbed on electronic documents for medical reimbursement.",
+      "title_en": "Finema | ETDA Social Media Mobile Application & Testbed",
       "summary_th": "ช่วงท้ายที่ Finema ได้รับผิดชอบงาน Project Coordinator เพิ่มเติม สำหรับโครงการพัฒนา Social Media Mobile Application ให้ ETDA ตั้งแต่ต้นจนส่งมอบงาน รวมถึงร่วมงานสัมมนา ETDA Testbed ด้านเอกสารอิเล็กทรอนิกส์สำหรับกระบวนการเบิกค่ารักษาพยาบาลค่ะ",
-      "period_en": "JAN 2021 - MAR 2021",
+      "summary_en": "Alongside PO & BA duties at Finema, coordinated delivery of a Social Media Mobile Application for ETDA from requirements to handover, and participated in ETDA Testbed on electronic documents for medical reimbursement.",
       "period_th": "ม.ค. 2021 - มี.ค. 2021",
-      "tags_en": [
-        "Project Coordinator",
-        "ETDA",
-        "ETDA Testbed",
-        "TOR & UX/UI",
-        "Client Handover"
-      ],
+      "period_en": "JAN 2021 - MAR 2021",
       "tags_th": [
         "Project Coordinator",
         "ETDA",
@@ -112,45 +127,56 @@
         "TOR & UX/UI",
         "Client Handover"
       ],
+      "tags_en": [
+        "Project Coordinator",
+        "ETDA",
+        "ETDA Testbed",
+        "TOR & UX/UI",
+        "Client Handover"
+      ],
+      "category": "product",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "case_study",
           "visible": true,
-          "challenge_en": "A public-sector mobile app project required tight alignment between ETDA stakeholders, TOR documentation, outsourced developers, onsite training, and financial sign-offs.",
           "challenge_th": "โครงการภาครัฐต้องประสานงานหลายส่วนให้ตรงตามกรอบ TOR ทั้งฝั่งลูกค้า ทีม Outsourced Developers การจัดอบรมหน้างาน และเอกสารการเงินโครงการ",
-          "role_en": [
-            "Coordinated client meetings, gathered business requirements, prepared Terms of Reference (TOR), and designed application UX/UI and functional specs.",
-            "Worked with outsourced developers through planning, development, launch, and final handover.",
-            "Organized 2 onsite training sessions at ETDA (Admin Training & Developer Training) including venue, equipment, and live broadcast, and prepared project financial documents (billing, invoices, receipts) for executive approval."
-          ],
+          "challenge_en": "A public-sector mobile app project required tight alignment between ETDA stakeholders, TOR documentation, outsourced developers, onsite training, and financial sign-offs.",
           "role_th": [
             "ประสานประชุมกับลูกค้า เก็บ Business Requirements จัดทำ TOR, เอกสารโครงการ และออกแบบ UX/UI รวมถึง Functional Requirements",
             "ประสานงานกับทีม Outsourced Developers ตั้งแต่ช่วงวางแผน พัฒนา เปิดใช้งาน จนถึงวันส่งมอบงานให้ลูกค้า",
             "จัดอบรม Onsite ที่ ETDA 2 รอบ (Admin Training และ Developer Training) ดูแลสถานที่ อุปกรณ์ และ Live Broadcast รวมถึงเตรียมเอกสารการเงิน (วางบิล ใบแจ้งหนี้ ใบเสร็จ) เสนอผู้บริหารอนุมัติ"
           ],
+          "role_en": [
+            "Coordinated client meetings, gathered business requirements, prepared Terms of Reference (TOR), and designed application UX/UI and functional specs.",
+            "Worked with outsourced developers through planning, development, launch, and final handover.",
+            "Organized 2 onsite training sessions at ETDA (Admin Training & Developer Training) including venue, equipment, and live broadcast, and prepared project financial documents (billing, invoices, receipts) for executive approval."
+          ],
+          "result_th": "ประสานงานโครงการจนเปิดใช้งาน จัดอบรม และส่งมอบงานให้ ETDA ได้ครบถ้วนตามแผนค่ะ",
           "result_en": "Successfully coordinated the mobile application through launch, onsite training, and final handover to ETDA.",
-          "result_th": "ประสานงานโครงการจนเปิดใช้งาน จัดอบรม และส่งมอบงานให้ ETDA ได้ครบถ้วนตามแผนค่ะ"
+          "_block": "case_study"
         }
-      ],
-      "category": "product"
+      ]
     },
     {
       "id": "e7aff03f-29fc-41eb-8fb2-625da177ed34",
       "section_id": "00e13ed7-af55-4276-82f1-d6eab5bec014",
       "visible": true,
-      "title_en": "Rabbit Finance (now Rabbit Care) | Auto Insurance & Sales Tools",
       "title_th": "Rabbit Finance (ปัจจุบันคือ Rabbit Care) | ระบบประกันรถยนต์ & Sales Tools",
-      "summary_en": "Product Owner at Rabbit Finance (later renamed Rabbit Care), working on auto-insurance products with Rabbit Care Broker Co., Ltd. alongside analytics, design, and engineering teams.",
+      "title_en": "Rabbit Finance (now Rabbit Care) | Auto Insurance & Sales Tools",
       "summary_th": "ทำงานในตำแหน่ง Product Owner ที่ Rabbit Finance (ภายหลังเปลี่ยนชื่อเป็น Rabbit Care) ดูแลผลิตภัณฑ์ประกันรถยนต์ร่วมกับ Rabbit Care Broker และประสานงานทีมข้ามสายงานค่ะ",
-      "period_en": "MAR 2021 - AUG 2021",
+      "summary_en": "Product Owner at Rabbit Finance (later renamed Rabbit Care), working on auto-insurance products with Rabbit Care Broker Co., Ltd. alongside analytics, design, and engineering teams.",
       "period_th": "มี.ค. 2021 - ส.ค. 2021",
-      "tags_en": [
-        "Product Owner",
-        "Auto Insurance",
-        "Sales Dashboard",
-        "Call Center UX",
-        "Agile"
-      ],
+      "period_en": "MAR 2021 - AUG 2021",
       "tags_th": [
         "Product Owner",
         "ประกันรถยนต์",
@@ -158,45 +184,56 @@
         "Call Center UX",
         "Agile"
       ],
+      "tags_en": [
+        "Product Owner",
+        "Auto Insurance",
+        "Sales Dashboard",
+        "Call Center UX",
+        "Agile"
+      ],
+      "category": "fintech",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "case_study",
           "visible": true,
-          "challenge_en": "Leadership needed better visibility into nationwide sales performance, while sales reps and call-center staff needed smoother tools for call recording and note-taking.",
           "challenge_th": "ผู้บริหารต้องการติดตามยอดขายประกันได้สะดวกขึ้น ส่วนทีมขายและ Call Center ก็มีขั้นตอนการจดโน้ตและจัดการข้อมูลการโทรที่อยากให้คล่องตัวกว่าเดิม",
-          "role_en": [
-            "Collaborated with stakeholders, analytics, design, engineering, and user enablement teams in an Agile environment.",
-            "Contributed to a backend executive dashboard for monitoring sales performance across Thailand.",
-            "Gathered requirements directly from insurance sales staff and call-center users to support streamlined call-recording and note-taking tools."
-          ],
+          "challenge_en": "Leadership needed better visibility into nationwide sales performance, while sales reps and call-center staff needed smoother tools for call recording and note-taking.",
           "role_th": [
             "ประสานงานกับทีม Business, Analytics, Design, Engineering และ User Enablement ในรูปแบบ Agile",
             "มีส่วนร่วมในการพัฒนา Backend Dashboard ให้ผู้บริหารติดตามผลการขายทั่วประเทศ",
             "ลงไปเก็บ Requirements จากพนักงานขายประกันและ Call Center โดยตรง เพื่อปรับปรุงเครื่องมือช่วยบันทึกการโทรและจดโน้ต"
           ],
+          "role_en": [
+            "Collaborated with stakeholders, analytics, design, engineering, and user enablement teams in an Agile environment.",
+            "Contributed to a backend executive dashboard for monitoring sales performance across Thailand.",
+            "Gathered requirements directly from insurance sales staff and call-center users to support streamlined call-recording and note-taking tools."
+          ],
+          "result_th": "ช่วยเชื่อมโจทย์หน้างานของทีมขายให้กลายเป็นฟีเจอร์ที่ใช้งานได้จริง และสนับสนุนการติดตามยอดขายของผู้บริหารค่ะ",
           "result_en": "Helped connect front-line telesales needs with product requirements and supported executive sales monitoring.",
-          "result_th": "ช่วยเชื่อมโจทย์หน้างานของทีมขายให้กลายเป็นฟีเจอร์ที่ใช้งานได้จริง และสนับสนุนการติดตามยอดขายของผู้บริหารค่ะ"
+          "_block": "case_study"
         }
-      ],
-      "category": "fintech"
+      ]
     },
     {
       "id": "d6fa0604-9e13-4166-818f-e44d3e438463",
       "section_id": "00e13ed7-af55-4276-82f1-d6eab5bec014",
       "visible": true,
-      "title_en": "Massage & Spa Club for Holistic Health Care",
       "title_th": "ชมรมอาชีพนวดและสปาเพื่อส่งเสริมสุขภาพแบบองค์รวม",
-      "summary_en": "Long-term IT & Training support for Thai traditional medicine and spa therapy education, combining e-learning support, job placement coordination, and English instruction.",
+      "title_en": "Massage & Spa Club for Holistic Health Care",
       "summary_th": "ช่วยดูแลงานด้าน IT และการฝึกอบรมให้ชมรมฯ มาอย่างต่อเนื่องกว่า 12 ปี ทั้งระบบ E-Learning การประสานงานจัดหางาน และการสอนภาษาอังกฤษเฉพาะทางสายนวดและสปาค่ะ",
-      "period_en": "NOV 2014 - PRESENT",
+      "summary_en": "Long-term IT & Training support for Thai traditional medicine and spa therapy education, combining e-learning support, job placement coordination, and English instruction.",
       "period_th": "พ.ย. 2014 - ปัจจุบัน",
-      "tags_en": [
-        "IT Support",
-        "E-Learning",
-        "English Instruction",
-        "Job Placement",
-        "PR & Design"
-      ],
+      "period_en": "NOV 2014 - PRESENT",
       "tags_th": [
         "IT Support",
         "E-Learning",
@@ -204,1178 +241,1589 @@
         "Job Placement",
         "PR & Design"
       ],
+      "tags_en": [
+        "IT Support",
+        "E-Learning",
+        "English Instruction",
+        "Job Placement",
+        "PR & Design"
+      ],
+      "category": "community",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "case_study",
           "visible": true,
-          "challenge_en": "Learners needed dependable IT support for training and e-learning, practical English for international guests, and guidance into wellness careers.",
           "challenge_th": "ผู้เรียนสายอาชีพนวดและสปาต้องการระบบช่วยเรียนออนไลน์ที่ใช้ง่าย ทักษะภาษาอังกฤษสำหรับสื่อสารกับลูกค้าต่างชาติ และช่องทางต่อยอดสู่การทำงานจริง",
-          "role_en": [
-            "Supported IT and technology infrastructure for in-person training courses and e-learning platforms.",
-            "Assisted with job placement coordination connecting graduates with wellness industry opportunities.",
-            "Taught English tailored for massage & spa professionals (starting at age 18), alongside photography, graphic design, and PR."
-          ],
+          "challenge_en": "Learners needed dependable IT support for training and e-learning, practical English for international guests, and guidance into wellness careers.",
           "role_th": [
             "ดูแลระบบ IT สำหรับการอบรมหน้างานและแพลตฟอร์ม E-Learning ของชมรมฯ",
             "ช่วยประสานงานจัดหางาน (Job Placement) เชื่อมต่อผู้เรียนที่จบหลักสูตรกับสถานประกอบการ",
             "สอนภาษาอังกฤษพื้นฐานสำหรับพนักงานนวดและสปา (เริ่มสอนตั้งแต่อายุ 18) รวมถึงช่วยถ่ายภาพ ทำโปสเตอร์ และประชาสัมพันธ์"
           ],
+          "role_en": [
+            "Supported IT and technology infrastructure for in-person training courses and e-learning platforms.",
+            "Assisted with job placement coordination connecting graduates with wellness industry opportunities.",
+            "Taught English tailored for massage & spa professionals (starting at age 18), alongside photography, graphic design, and PR."
+          ],
+          "result_th": "ช่วยสนับสนุนผู้เรียนให้มีทั้งทักษะอาชีพและภาษาอังกฤษ เพื่อนำไปต่อยอดสร้างรายได้ในสายงานสุขภาพได้อย่างต่อเนื่องค่ะ",
           "result_en": "Helped learners build both practical and communication skills to create sustainable income in the wellness industry.",
-          "result_th": "ช่วยสนับสนุนผู้เรียนให้มีทั้งทักษะอาชีพและภาษาอังกฤษ เพื่อนำไปต่อยอดสร้างรายได้ในสายงานสุขภาพได้อย่างต่อเนื่องค่ะ"
+          "_block": "case_study"
         }
-      ],
-      "category": "community"
+      ]
     },
     {
       "id": "2f4fc0b2-d8bd-4ae1-86df-089cc93ad4d4",
       "section_id": "ef1c4b45-f2ed-4632-83f8-de890730defb",
       "visible": true,
-      "title_en": "Product & Project Management",
       "title_th": "Product & Project Management",
-      "summary_en": "Applying Product Owner practices to understand business needs, define requirements, coordinate developers, and follow projects through delivery.",
+      "title_en": "Product & Project Management",
       "summary_th": "นำประสบการณ์สาย Product Owner และ Project Coordinator มาช่วยเก็บโจทย์ วาง Requirements ประสานงานทีมพัฒนา และติดตามงานจนส่งมอบได้จริงค่ะ",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [
-        "Product teams, SMEs & digital projects",
-        "Full-Time / Project-Based"
-      ],
+      "summary_en": "Applying Product Owner practices to understand business needs, define requirements, coordinate developers, and follow projects through delivery.",
       "tags_th": [
         "ทีม Product, ธุรกิจ และโปรเจกต์พัฒนาระบบ",
         "Full-Time / รายโปรเจกต์"
       ],
-      "blocks": []
+      "tags_en": [
+        "Product teams, SMEs & digital projects",
+        "Full-Time / Project-Based"
+      ],
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "45569215-1e15-4409-8550-8d4319105f0d",
       "section_id": "ef1c4b45-f2ed-4632-83f8-de890730defb",
       "visible": true,
-      "title_en": "Generative AI Training & Skills Assessment",
       "title_th": "วิทยากร Generative AI & ผู้ทดสอบมาตรฐานฯ",
-      "summary_en": "Hands-on training and skills testing informed by real daily AI use and official appointment as National Skill Standard Testing Examiner (Generative AI Level 2) & DSD External Trainer.",
+      "title_en": "Generative AI Training & Skills Assessment",
       "summary_th": "งานสอนและประเมินทักษะด้านคอมพิวเตอร์และ Generative AI จากการใช้งานจริง ควบคู่กับบทบาทผู้ทดสอบมาตรฐานฝีมือแรงงาน ระดับ 2 และวิทยากรบุคคลภายนอกกรมพัฒนาฝีมือแรงงานค่ะ",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [
-        "Organizations, institutes & learners",
-        "Trainer / Skills Examiner"
-      ],
+      "summary_en": "Hands-on training and skills testing informed by real daily AI use and official appointment as National Skill Standard Testing Examiner (Generative AI Level 2) & DSD External Trainer.",
       "tags_th": [
         "องค์กร, สถาบันฝึกอบรม และผู้เรียน",
         "วิทยากร / ผู้ทดสอบมาตรฐานฯ"
       ],
-      "blocks": []
+      "tags_en": [
+        "Organizations, institutes & learners",
+        "Trainer / Skills Examiner"
+      ],
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "1132fc25-4051-4f0a-8c82-5ff5016c13b7",
       "section_id": "ef1c4b45-f2ed-4632-83f8-de890730defb",
       "visible": true,
-      "title_en": "Business Analysis",
       "title_th": "Business Analysis",
-      "summary_en": "Clarifying workflows, documenting functional requirements, and translating business needs into actionable specifications for development teams.",
+      "title_en": "Business Analysis",
       "summary_th": "วิเคราะห์ขั้นตอนการทำงาน เก็บความต้องการของธุรกิจ และจัดทำ Requirements เพื่อให้ทีมพัฒนานำไปดำเนินงานต่อได้",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [
-        "Technology & business teams",
-        "Full-Time / Project-Based"
-      ],
+      "summary_en": "Clarifying workflows, documenting functional requirements, and translating business needs into actionable specifications for development teams.",
       "tags_th": [
         "ทีมเทคโนโลยีและธุรกิจ",
         "Full-Time / รายโปรเจกต์"
       ],
-      "blocks": []
+      "tags_en": [
+        "Technology & business teams",
+        "Full-Time / Project-Based"
+      ],
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "71b90120-0cf9-4af4-8b70-42b4dfc1e0bb",
       "section_id": "ef1c4b45-f2ed-4632-83f8-de890730defb",
       "visible": true,
-      "title_en": "Community & Game Projects",
       "title_th": "งานคอมมูนิตี้และโปรเจกต์เกม",
-      "summary_en": "Managing online gaming communities, coordinating game operations, and collaborating on indie and AI-assisted game development.",
+      "title_en": "Community & Game Projects",
       "summary_th": "ดูแลคอมมูนิตี้เกม ประสานงานการดำเนินงานภายในเกม และร่วมพัฒนาเกมอินดี้โดยใช้เครื่องมือสมัยใหม่และ AI",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [
-        "Gaming communities & indie projects",
-        "Full-Time / Collaboration"
-      ],
+      "summary_en": "Managing online gaming communities, coordinating game operations, and collaborating on indie and AI-assisted game development.",
       "tags_th": [
         "คอมมูนิตี้เกมและโปรเจกต์เกมอินดี้",
         "Full-Time / ร่วมพัฒนาโปรเจกต์"
       ],
-      "blocks": []
+      "tags_en": [
+        "Gaming communities & indie projects",
+        "Full-Time / Collaboration"
+      ],
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "0109b8fc-d8eb-46c6-8704-810af0ed1de1",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Wansida Clinic",
       "title_th": "Wansida Clinic",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Feb 2022 - Present",
+      "title_en": "Wansida Clinic",
       "period_th": "Feb 2022 - ปัจจุบัน",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Feb 2022 - Present",
+      "role_th": "Technology & Business Operations",
+      "role_en": "Technology & Business Operations",
+      "year": "2022 - PRESENT",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ระยะแรกดูแลด้าน Technology โดยนำทักษะและกระบวนการทำงานแบบ Product Owner มาใช้ในการเก็บโจทย์ กำหนด Requirements และประสานงาน Developer เพื่อพัฒนาระบบจองคิวดิจิทัล",
+            "ต่อมาขยายขอบเขตสู่การบริหารจัดการฝั่ง Business Operations ทั้งการประสานงานลูกค้า การฝึกอบรม และเป็นตัวแทนคลินิกเข้าร่วมงานสัมมนาด้าน Technology และ Wellness"
+          ],
           "items_en": [
             "Initially applied Product Owner skills and workflows to define requirements and coordinate development of a digital booking queue system.",
             "Expanded into broader business operations, client coordination, training, and representing Wansida Clinic at technology and wellness seminars."
           ],
-          "items_th": [
-            "ระยะแรกดูแลด้าน Technology โดยนำทักษะและกระบวนการทำงานแบบ Product Owner มาใช้ในการเก็บโจทย์ กำหนด Requirements และประสานงาน Developer เพื่อพัฒนาระบบจองคิวดิจิทัล",
-            "ต่อมาขยายขอบเขตสู่การบริหารจัดการฝั่ง Business Operations ทั้งการประสานงานลูกค้า การฝึกอบรม และเป็นตัวแทนคลินิกเข้าร่วมงานสัมมนาด้าน Technology และ Wellness"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2022 - PRESENT",
-      "track": "work",
-      "role_en": "Technology & Business Operations",
-      "role_th": "Technology & Business Operations"
+      ]
     },
     {
       "id": "8d52eed9-842c-4309-83b1-0779233e7b95",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Cfx.re Community (Public Town & RealPlay)",
       "title_th": "Cfx.re Community (Public Town & RealPlay)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Aug 2022 - Jul 2023 (Full-Time · Night Shift)",
+      "title_en": "Cfx.re Community (Public Town & RealPlay)",
       "period_th": "Aug 2022 - Jul 2023 (Full-Time · Night Shift)",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Aug 2022 - Jul 2023 (Full-Time · Night Shift)",
+      "role_th": "Video Game Administrator & Community Manager",
+      "role_en": "Video Game Administrator & Community Manager",
+      "year": "2022 - PRESENT",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ปฏิบัติงานประจำในรอบกะกลางคืน (Night Shift) เพื่อสั่งสมประสบการณ์ตรงในอุตสาหกรรมเกม ดูแลคอมมูนิตี้บน Discord, บริหารจัดการ Ticket, ดูแลรายการธุรกรรมและคอนเทนต์โซเชียลมีเดีย",
+            "วางแผนและจัดกิจกรรมภายในเกม แก้ไขปัญหาผู้เล่น และประสานงานด้านระบบเซิร์ฟเวอร์กับทีม Developer โดยตรง"
+          ],
           "items_en": [
             "Worked full-time on the night shift to gain hands-on experience in the gaming industry, managing Discord communities, support tickets, in-game transactions, and social media content.",
             "Planned in-game events, resolved player conflicts, and coordinated server issues directly with developers."
           ],
-          "items_th": [
-            "ปฏิบัติงานประจำในรอบกะกลางคืน (Night Shift) เพื่อสั่งสมประสบการณ์ตรงในอุตสาหกรรมเกม ดูแลคอมมูนิตี้บน Discord, บริหารจัดการ Ticket, ดูแลรายการธุรกรรมและคอนเทนต์โซเชียลมีเดีย",
-            "วางแผนและจัดกิจกรรมภายในเกม แก้ไขปัญหาผู้เล่น และประสานงานด้านระบบเซิร์ฟเวอร์กับทีม Developer โดยตรง"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2022 - PRESENT",
-      "track": "work",
-      "role_en": "Video Game Administrator & Community Manager",
-      "role_th": "Video Game Administrator & Community Manager"
+      ]
     },
     {
       "id": "0ad1040a-4864-421f-890f-52b5ba43cfce",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Department of Skill Development (Ministry of Labour)",
       "title_th": "Department of Skill Development (Ministry of Labour)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "2023 - Present",
+      "title_en": "Department of Skill Development (Ministry of Labour)",
       "period_th": "2023 - ปัจจุบัน",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "2023 - Present",
+      "role_th": "ผู้ทดสอบมาตรฐานฝีมือแรงงาน (3 สาขา)",
+      "role_en": "National Skill Standard Testing Examiner (3 Fields)",
+      "year": "2022 - PRESENT",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ได้รับการแต่งตั้งอย่างเป็นทางการจากกรมพัฒนาฝีมือแรงงาน ใน 3 สาขา ได้แก่ Generative AI ระดับ 2, พนักงานนวดไทย ระดับ 1-2 และนักส่งเสริมสุขภาพแบบองค์รวม สปาตะวันตก ระดับ 1",
+            "ปฏิบัติหน้าที่กรรมการคุมสอบและประเมินมาตรฐานฝีมือแรงงานตามที่หน่วยงานมอบหมาย"
+          ],
           "items_en": [
             "Officially appointed examiner in 3 fields: Generative AI (Level 2), Thai Massage (Level 1 & 2), and Western Spa Massage (Level 1).",
             "Participate as a skill standard testing committee member when assigned."
           ],
-          "items_th": [
-            "ได้รับการแต่งตั้งอย่างเป็นทางการจากกรมพัฒนาฝีมือแรงงาน ใน 3 สาขา ได้แก่ Generative AI ระดับ 2, พนักงานนวดไทย ระดับ 1-2 และนักส่งเสริมสุขภาพแบบองค์รวม สปาตะวันตก ระดับ 1",
-            "ปฏิบัติหน้าที่กรรมการคุมสอบและประเมินมาตรฐานฝีมือแรงงานตามที่หน่วยงานมอบหมาย"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2022 - PRESENT",
-      "track": "growth",
-      "role_en": "National Skill Standard Testing Examiner (3 Fields)",
-      "role_th": "ผู้ทดสอบมาตรฐานฝีมือแรงงาน (3 สาขา)"
+      ]
     },
     {
       "id": "61cfe9a1-c9b6-4ba5-8994-9169396ab44e",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "External Trainer (Computer & Digital Tech)",
       "title_th": "External Trainer (Computer & Digital Tech)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "2022 - Present",
+      "title_en": "External Trainer (Computer & Digital Tech)",
       "period_th": "2022 - ปัจจุบัน",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "2022 - Present",
+      "role_th": "วิทยากรบุคคลภายนอก กรมพัฒนาฝีมือแรงงาน",
+      "role_en": "Official External Trainer, DSD",
+      "year": "2022 - PRESENT",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ได้รับการขึ้นทะเบียนเป็นวิทยากรบุคคลภายนอกอย่างเป็นทางการตั้งแต่ปี 2022 ในหมวดคอมพิวเตอร์และเทคโนโลยีดิจิทัล ปฏิบัติหน้าที่ถ่ายทอดความรู้ให้สถาบันพัฒนาฝีมือแรงงานในจังหวัดต่างๆ"
+          ],
           "items_en": [
             "Officially registered under the Department of Skill Development as an external trainer in Computer & Digital Technology across provincial skill development institutes."
           ],
-          "items_th": [
-            "ได้รับการขึ้นทะเบียนเป็นวิทยากรบุคคลภายนอกอย่างเป็นทางการตั้งแต่ปี 2022 ในหมวดคอมพิวเตอร์และเทคโนโลยีดิจิทัล ปฏิบัติหน้าที่ถ่ายทอดความรู้ให้สถาบันพัฒนาฝีมือแรงงานในจังหวัดต่างๆ"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2022 - PRESENT",
-      "track": "growth",
-      "role_en": "Official External Trainer, DSD",
-      "role_th": "วิทยากรบุคคลภายนอก กรมพัฒนาฝีมือแรงงาน"
+      ]
     },
     {
       "id": "b384cabc-464e-4625-84ba-b85ee74697f4",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Independent Game Development (3 Active Titles)",
       "title_th": "Independent Game Development (3 Active Titles)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Ongoing",
+      "title_en": "Independent Game Development (3 Active Titles)",
       "period_th": "Ongoing",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Ongoing",
+      "role_th": "พัฒนาเกมอิสระ (3 โปรเจกต์ที่กำลังพัฒนา)",
+      "role_en": "Game Design & AI-Assisted Development",
+      "year": "2022 - PRESENT",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ปัจจุบันมีเกมที่อยู่ภายใต้การพัฒนา 3 เกม ได้แก่ 1. Fill a Word (Thai Edition), 2. Tiny Paw Island และ 3. Forgotten Island โดยประยุกต์ใช้เทคโนโลยีต่างๆ ควบคู่กับเทคโนโลยี AI ในการพัฒนา"
+          ],
           "items_en": [
             "Currently developing 3 games using modern technologies alongside AI: 1. Fill a Word (Thai Edition), 2. Tiny Paw Island, and 3. Forgotten Island."
           ],
-          "items_th": [
-            "ปัจจุบันมีเกมที่อยู่ภายใต้การพัฒนา 3 เกม ได้แก่ 1. Fill a Word (Thai Edition), 2. Tiny Paw Island และ 3. Forgotten Island โดยประยุกต์ใช้เทคโนโลยีต่างๆ ควบคู่กับเทคโนโลยี AI ในการพัฒนา"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2022 - PRESENT",
-      "track": "growth",
-      "role_en": "Game Design & AI-Assisted Development",
-      "role_th": "พัฒนาเกมอิสระ (3 โปรเจกต์ที่กำลังพัฒนา)"
+      ]
     },
     {
       "id": "79f2e622-053e-4305-8d27-76b26aa8ed7a",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "HODCOT Co., Ltd. | Client Project: AIS (RSP)",
       "title_th": "HODCOT Co., Ltd. | Client Project: AIS (RSP)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Nov 2021 - Jan 2022",
+      "title_en": "HODCOT Co., Ltd. | Client Project: AIS (RSP)",
       "period_th": "Nov 2021 - Jan 2022",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Nov 2021 - Jan 2022",
+      "role_th": "Business Analyst (โครงการ AIS Real-time Sales Performance - RSP)",
+      "role_en": "Business Analyst (Real-time Sales Performance)",
+      "year": "2021 - 2022",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "วิเคราะห์ผลกระทบของระบบ (Impact Analysis) และจัดทำเอกสาร Requirement สำหรับระบบติดตามผลการขายแบบเรียลไทม์ (RSP) ของ AIS ครอบคลุมบริการเติมเงิน (Topup), ระบบเติมเงิน (Prepaid), รายเดือน (Postpaid), บริการเสริม (VAS) และอินเทอร์เน็ตบ้านไฟเบอร์ (FBB)",
+            "วิเคราะห์เงื่อนไขการตรวจสอบและเทียบข้อมูลธุรกรรม (Data Reconciliation) ระหว่างแอปขายของตัวแทนจำหน่าย (EasyApp), ระบบจัดการคำสั่งซื้อหน้าร้าน (ROM) และระบบชำระเงิน (mPAY) รวมถึงสเปกหน้าจอ Dashboard, หน้าจอติดตามเป้าหมายการขาย (ARS View / MyGoal) และการคำนวณค่าคอมมิชชัน"
+          ],
           "items_en": [
             "Conducted Impact Analysis and Requirement Documentation for AIS's Real-time Sales Performance (RSP) system covering Topup, Prepaid, Postpaid, VAS (Value-Added Services), and FBB (AIS Fibre Broadband).",
             "Analyzed transaction data reconciliation between EasyApp (dealer sales app), ROM (Retail Order Management), and mPAY (payment system), plus Dashboard, ARS View (MyGoal sales target screen), and commission calculation specs."
           ],
-          "items_th": [
-            "วิเคราะห์ผลกระทบของระบบ (Impact Analysis) และจัดทำเอกสาร Requirement สำหรับระบบติดตามผลการขายแบบเรียลไทม์ (RSP) ของ AIS ครอบคลุมบริการเติมเงิน (Topup), ระบบเติมเงิน (Prepaid), รายเดือน (Postpaid), บริการเสริม (VAS) และอินเทอร์เน็ตบ้านไฟเบอร์ (FBB)",
-            "วิเคราะห์เงื่อนไขการตรวจสอบและเทียบข้อมูลธุรกรรม (Data Reconciliation) ระหว่างแอปขายของตัวแทนจำหน่าย (EasyApp), ระบบจัดการคำสั่งซื้อหน้าร้าน (ROM) และระบบชำระเงิน (mPAY) รวมถึงสเปกหน้าจอ Dashboard, หน้าจอติดตามเป้าหมายการขาย (ARS View / MyGoal) และการคำนวณค่าคอมมิชชัน"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2021 - 2022",
-      "track": "work",
-      "role_en": "Business Analyst (Real-time Sales Performance)",
-      "role_th": "Business Analyst (โครงการ AIS Real-time Sales Performance - RSP)"
+      ]
     },
     {
       "id": "cf17b7b9-8053-42bf-8fef-41c40ce021b3",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Rabbit Finance (now Rabbit Care)",
       "title_th": "Rabbit Finance (now Rabbit Care)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Mar 2021 - Aug 2021",
+      "title_en": "Rabbit Finance (now Rabbit Care)",
       "period_th": "Mar 2021 - Aug 2021",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Mar 2021 - Aug 2021",
+      "role_th": "Product Owner",
+      "role_en": "Product Owner",
+      "year": "2021 - 2022",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ดูแลการพัฒนาผลิตภัณฑ์ประกันภัยรถยนต์ร่วมกับ Rabbit Care Broker และมีส่วนร่วมพัฒนา Backend Dashboard สำหรับติดตามยอดขายของผู้บริหาร",
+            "รวบรวม Requirements จากทีมขายประกันและ Call Center เพื่อปรับปรุงเครื่องมือบันทึกการสนทนาและจดบันทึกข้อมูลให้คล่องตัวขึ้น"
+          ],
           "items_en": [
             "Worked on auto-insurance products with Rabbit Care Broker and contributed to an executive sales monitoring dashboard.",
             "Gathered requirements from insurance sales staff and call-center teams to improve call-recording and note-taking workflows."
           ],
-          "items_th": [
-            "ดูแลการพัฒนาผลิตภัณฑ์ประกันภัยรถยนต์ร่วมกับ Rabbit Care Broker และมีส่วนร่วมพัฒนา Backend Dashboard สำหรับติดตามยอดขายของผู้บริหาร",
-            "รวบรวม Requirements จากทีมขายประกันและ Call Center เพื่อปรับปรุงเครื่องมือบันทึกการสนทนาและจดบันทึกข้อมูลให้คล่องตัวขึ้น"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2021 - 2022",
-      "track": "work",
-      "role_en": "Product Owner",
-      "role_th": "Product Owner"
+      ]
     },
     {
       "id": "b27d7816-1c95-4c81-8ded-00eb50e20d07",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Finema | Client Project: ETDA",
       "title_th": "Finema | Client Project: ETDA",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Jan 2021 - Mar 2021",
+      "title_en": "Finema | Client Project: ETDA",
       "period_th": "Jan 2021 - Mar 2021",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Jan 2021 - Mar 2021",
+      "role_th": "Project Coordinator",
+      "role_en": "Project Coordinator",
+      "year": "2021 - 2022",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ประสานงานโครงการ Social Media Mobile Application สำหรับ ETDA ครอบคลุมการจัดประชุมลูกค้า, เก็บ Requirements, จัดทำ TOR, ออกแบบ UX/UI, ประสานทีม Outsourced Developers, จัดอบรม Onsite 2 รอบ และจัดทำเอกสารการเงินโครงการ"
+          ],
           "items_en": [
             "Coordinated delivery of a Social Media Mobile Application for ETDA: client meetings, TOR, UX/UI, outsourced dev coordination, 2 onsite trainings, and project financial documentation."
           ],
-          "items_th": [
-            "ประสานงานโครงการ Social Media Mobile Application สำหรับ ETDA ครอบคลุมการจัดประชุมลูกค้า, เก็บ Requirements, จัดทำ TOR, ออกแบบ UX/UI, ประสานทีม Outsourced Developers, จัดอบรม Onsite 2 รอบ และจัดทำเอกสารการเงินโครงการ"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2021 - 2022",
-      "track": "work",
-      "role_en": "Project Coordinator",
-      "role_th": "Project Coordinator"
+      ]
     },
     {
       "id": "833a2708-2b3f-4c93-8815-99083bb9d5ba",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Twitch, YouTube & Facebook Live",
       "title_th": "Twitch, YouTube & Facebook Live",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Apr 2020 - 2023",
+      "title_en": "Twitch, YouTube & Facebook Live",
       "period_th": "Apr 2020 - 2023",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Apr 2020 - 2023",
+      "role_th": "Tech & Gaming Streamer",
+      "role_en": "Tech & Gaming Streamer (Part-Time)",
+      "year": "2021 - 2022",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "จัดทำช่อง Live Streaming ด้านเทคโนโลยีและเกมควบคู่นอกเวลางาน โดยเริ่มต้นบน Facebook และ YouTube ก่อนขยายมาเป็นช่องหลักบน Twitch ในปี 2022"
+          ],
           "items_en": [
             "Ran a multi-platform live streaming channel covering technology and gaming, expanding from Facebook and YouTube to Twitch in 2022."
           ],
-          "items_th": [
-            "จัดทำช่อง Live Streaming ด้านเทคโนโลยีและเกมควบคู่นอกเวลางาน โดยเริ่มต้นบน Facebook และ YouTube ก่อนขยายมาเป็นช่องหลักบน Twitch ในปี 2022"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2021 - 2022",
-      "track": "growth",
-      "role_en": "Tech & Gaming Streamer (Part-Time)",
-      "role_th": "Tech & Gaming Streamer"
+      ]
     },
     {
       "id": "0bc78eff-35cd-48c2-8e19-a8d61838b8f9",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Finema",
       "title_th": "Finema",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Jul 2020 - Mar 2021",
+      "title_en": "Finema",
       "period_th": "Jul 2020 - Mar 2021",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Jul 2020 - Mar 2021",
+      "role_th": "Product Owner & Business Analyst",
+      "role_en": "Product Owner & Business Analyst",
+      "year": "2020",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ปฏิบัติงานในสตาร์ทอัพสาย Blockchain ดูแลทั้งผลิตภัณฑ์ Digital Identity ของบริษัท (Verifined e-KYC และ E-Cert) และงานพัฒนาซอฟต์แวร์สำหรับลูกค้าทั้งภาครัฐและเอกชน"
+          ],
           "items_en": [
             "Worked on Blockchain-based Digital Identity products including Verifined (e-KYC) and E-Cert, serving both public-sector (government) and private-sector enterprise clients."
           ],
-          "items_th": [
-            "ปฏิบัติงานในสตาร์ทอัพสาย Blockchain ดูแลทั้งผลิตภัณฑ์ Digital Identity ของบริษัท (Verifined e-KYC และ E-Cert) และงานพัฒนาซอฟต์แวร์สำหรับลูกค้าทั้งภาครัฐและเอกชน"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2020",
-      "track": "work",
-      "role_en": "Product Owner & Business Analyst",
-      "role_th": "Product Owner & Business Analyst"
+      ]
     },
     {
       "id": "e0b41274-6318-4328-8016-4358cea489ce",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Launched Live Streaming Channel",
       "title_th": "Launched Live Streaming Channel",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Apr 2020",
+      "title_en": "Launched Live Streaming Channel",
       "period_th": "Apr 2020",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Apr 2020",
+      "role_th": "เริ่มต้นช่องไลฟ์สตรีม Tech & Gaming",
+      "role_en": "Content Creator · Tech & Gaming",
+      "year": "2020",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "เริ่มต้นทำช่อง Live Streaming เมื่อวันที่ 20 เมษายน 2020 เพื่อถ่ายทอดเนื้อหาด้านเทคโนโลยีและสร้างคอมมูนิตี้ผู้เล่นเกม"
+          ],
           "items_en": [
             "Started live streaming on April 20, 2020 to share technology topics and build an interactive gaming community."
           ],
-          "items_th": [
-            "เริ่มต้นทำช่อง Live Streaming เมื่อวันที่ 20 เมษายน 2020 เพื่อถ่ายทอดเนื้อหาด้านเทคโนโลยีและสร้างคอมมูนิตี้ผู้เล่นเกม"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2020",
-      "track": "growth",
-      "role_en": "Content Creator · Tech & Gaming",
-      "role_th": "เริ่มต้นช่องไลฟ์สตรีม Tech & Gaming"
+      ]
     },
     {
       "id": "84f10fe4-bddb-4a52-84a6-4e6c621d14d8",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Efficient dot GURU (Scion Group)",
       "title_th": "Efficient dot GURU (Scion Group)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Sep 2019 - Jun 2020",
+      "title_en": "Efficient dot GURU (Scion Group)",
       "period_th": "Sep 2019 - Jun 2020",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Sep 2019 - Jun 2020",
+      "role_th": "Full Stack Developer -> Product Owner",
+      "role_en": "Full Stack Developer -> Product Owner",
+      "year": "2019 - 2020",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "บริษัทในเครือ Scion เริ่มต้นในตำแหน่ง Full Stack Developer พัฒนาระบบภายในองค์กร ก่อนได้รับการเลื่อนตำแหน่งเป็น Product Owner ประสานงานลูกค้าองค์กรและร่วมจัด Workshop กับ Toyota Buzz ด้านการบริหารจัดการต้นทุนโทรคมนาคม"
+          ],
           "items_en": [
             "Started as Full Stack Dev building internal systems, then promoted to PO working closely with enterprise clients (including a workshop with Toyota Buzz) on telecom cost management."
           ],
-          "items_th": [
-            "บริษัทในเครือ Scion เริ่มต้นในตำแหน่ง Full Stack Developer พัฒนาระบบภายในองค์กร ก่อนได้รับการเลื่อนตำแหน่งเป็น Product Owner ประสานงานลูกค้าองค์กรและร่วมจัด Workshop กับ Toyota Buzz ด้านการบริหารจัดการต้นทุนโทรคมนาคม"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2019 - 2020",
-      "track": "work",
-      "role_en": "Full Stack Developer -> Product Owner",
-      "role_th": "Full Stack Developer -> Product Owner"
+      ]
     },
     {
       "id": "4fb096de-0e98-4f5f-8319-b5c0098d53e6",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Penguin Digital",
       "title_th": "Penguin Digital",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Jun 2019 - Sep 2019",
+      "title_en": "Penguin Digital",
       "period_th": "Jun 2019 - Sep 2019",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Jun 2019 - Sep 2019",
+      "role_th": "Full Stack Developer",
+      "role_en": "Full Stack Developer",
+      "year": "2019 - 2020",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "บริษัทในเครือ Penguin รับผิดชอบพัฒนาและดูแลเว็บไซต์โครงการอสังหาริมทรัพย์ ตั้งแต่การวางโครงสร้าง Wireframe, เขียนโค้ด, จัดการฐานข้อมูล, โฮสติ้ง ไปจนถึงการปรับแต่ง SEO"
+          ],
           "items_en": [
             "Subsidiary of the Penguin group; developed and maintained real estate project websites, hosting, wireframes, databases, and SEO."
           ],
-          "items_th": [
-            "บริษัทในเครือ Penguin รับผิดชอบพัฒนาและดูแลเว็บไซต์โครงการอสังหาริมทรัพย์ ตั้งแต่การวางโครงสร้าง Wireframe, เขียนโค้ด, จัดการฐานข้อมูล, โฮสติ้ง ไปจนถึงการปรับแต่ง SEO"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2019 - 2020",
-      "track": "work",
-      "role_en": "Full Stack Developer",
-      "role_th": "Full Stack Developer"
+      ]
     },
     {
       "id": "d318b1f9-a828-433a-8c3c-0bb55a5b159b",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Trainer, MC & Wellness Certifications",
       "title_th": "Trainer, MC & Wellness Certifications",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "2019 - 2024",
+      "title_en": "Trainer, MC & Wellness Certifications",
       "period_th": "2019 - 2024",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "2019 - 2024",
+      "role_th": "การอบรมและพัฒนาทักษะข้ามสายงาน",
+      "role_en": "Cross-Disciplinary Upskilling",
+      "year": "2019 - 2020",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ผ่านหลักสูตรเจ้าหน้าที่ฝึกอบรม, พิธีกรมืออาชีพ (ขั้นต้นและขั้นสูง), บาริสต้าและบาร์เทนเดอร์มืออาชีพ, UX/UI Design, NVIDIA AI for All และหลักสูตร AI Programming (BOI)"
+          ],
           "items_en": [
             "Completed Training Officer, Professional MC (Basic & Advanced), Professional Barista & Bartender, UX/UI, NVIDIA AI for All, and BOI AI for Drones/Robots/IoT."
           ],
-          "items_th": [
-            "ผ่านหลักสูตรเจ้าหน้าที่ฝึกอบรม, พิธีกรมืออาชีพ (ขั้นต้นและขั้นสูง), บาริสต้าและบาร์เทนเดอร์มืออาชีพ, UX/UI Design, NVIDIA AI for All และหลักสูตร AI Programming (BOI)"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2019 - 2020",
-      "track": "growth",
-      "role_en": "Cross-Disciplinary Upskilling",
-      "role_th": "การอบรมและพัฒนาทักษะข้ามสายงาน"
+      ]
     },
     {
       "id": "3a9c9ed2-3e01-4410-8ff8-b78ae969dfde",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Datapro Computer Systems Co., Ltd. (DCS)",
       "title_th": "Datapro Computer Systems Co., Ltd. (DCS)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Jun 2018 - Aug 2018",
+      "title_en": "Datapro Computer Systems Co., Ltd. (DCS)",
       "period_th": "Jun 2018 - Aug 2018",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Jun 2018 - Aug 2018",
+      "role_th": "Security Engineer Intern",
+      "role_en": "Security Engineer Intern",
+      "year": "2014 - 2018",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "สมัครเข้าฝึกงานสาย Network & Security เพิ่มเติมด้วยตนเอง ได้ลงมือปฏิบัติงานจริงกับระบบ VMware ESXi, Active Directory, Mail/Web/FTP Server, Firewall, ระบบเครือข่าย และผลิตภัณฑ์ Trend Micro"
+          ],
           "items_en": [
             "Proactively sought an optional internship gaining hands-on exposure to VMware ESXi, Active Directory, Mail/Web/FTP servers, Firewall, Network Systems, and Trend Micro."
           ],
-          "items_th": [
-            "สมัครเข้าฝึกงานสาย Network & Security เพิ่มเติมด้วยตนเอง ได้ลงมือปฏิบัติงานจริงกับระบบ VMware ESXi, Active Directory, Mail/Web/FTP Server, Firewall, ระบบเครือข่าย และผลิตภัณฑ์ Trend Micro"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2014 - 2018",
-      "track": "work",
-      "role_en": "Security Engineer Intern",
-      "role_th": "Security Engineer Intern"
+      ]
     },
     {
       "id": "da94ec3e-0a80-4461-8408-fb196284b8a8",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "KMITL (B.Sc. Information Technology)",
       "title_th": "KMITL (B.Sc. Information Technology)",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "2015 - 2018",
+      "title_en": "KMITL (B.Sc. Information Technology)",
       "period_th": "2015 - 2018",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "2015 - 2018",
+      "role_th": "ป.ตรี IT สจล. รอบโควต้า (ความสามารถพิเศษวิทยาศาสตร์ ประเภท 2)",
+      "role_en": "Quota Admission (Science Talent Type 2) · Network & Systems",
+      "year": "2014 - 2018",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "เข้าศึกษาผ่านรอบโควต้ายื่นพอร์ตโฟลิโอ ประเภทความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2 สาขา IT ปี 2558 แขนง Network & Systems และจัดทำโครงงานจบเรื่อง Wireless Network Positioning (RSSI & ED)",
+            "บทบาทกิจกรรมมหาวิทยาลัย: ประธานชมรมดนตรี Inphonic, หัวหน้าขบวนพาเหรดกีฬาแสดเกมส์, สตาฟท์ U-League Esport และค่ายอาสาสร้างอาคารเรียน"
+          ],
           "items_en": [
             "Admitted via Quota / Portfolio Admission (Science Talent Type 2, IT KMITL 2015). Graduation project: Wireless Network Positioning using RSSI and ED.",
             "Campus leadership: President of Inphonic Music Club, Head of Parade (Kaesad Game), U-League Esport Staff, Volunteer Building Camps."
           ],
-          "items_th": [
-            "เข้าศึกษาผ่านรอบโควต้ายื่นพอร์ตโฟลิโอ ประเภทความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2 สาขา IT ปี 2558 แขนง Network & Systems และจัดทำโครงงานจบเรื่อง Wireless Network Positioning (RSSI & ED)",
-            "บทบาทกิจกรรมมหาวิทยาลัย: ประธานชมรมดนตรี Inphonic, หัวหน้าขบวนพาเหรดกีฬาแสดเกมส์, สตาฟท์ U-League Esport และค่ายอาสาสร้างอาคารเรียน"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2014 - 2018",
-      "track": "growth",
-      "role_en": "Quota Admission (Science Talent Type 2) · Network & Systems",
-      "role_th": "ป.ตรี IT สจล. รอบโควต้า (ความสามารถพิเศษวิทยาศาสตร์ ประเภท 2)"
+      ]
     },
     {
       "id": "c8f09047-fe08-45cb-8600-577b9280cd2b",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Wansida Skill Standard Testing Center",
       "title_th": "ศูนย์ทดสอบมาตรฐานฝีมือแรงงานวรรษิดา",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Present",
+      "title_en": "Wansida Skill Standard Testing Center",
       "period_th": "ปัจจุบัน",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Present",
+      "role_th": "เจ้าหน้าที่ฝ่ายสารสนเทศ และผู้ดูแลระบบ (Admin)",
+      "role_en": "Information Technology Officer & E-Testing System Administrator",
+      "year": "2014 - 2018",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "ศูนย์ทดสอบมาตรฐานฝีมือแรงงานเอกชนที่ได้รับอนุญาตจัดตั้งอย่างถูกต้องตามกฎหมายจากกรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน",
+            "รับผิดชอบงานด้านเทคโนโลยีสารสนเทศทั้งหมดภายในศูนย์ ควบคุมและดูแลระบบการทดสอบด้วยวิธีการทางอิเล็กทรอนิกส์ (E-Testing System) พร้อมทำหน้าที่ผู้ดูแลระบบ (Admin) ของศูนย์ทดสอบฯ"
+          ],
           "items_en": [
             "Private National Skill Standard Testing Center officially licensed by the Department of Skill Development, Ministry of Labour.",
             "Manage all IT operations within the center, oversee the electronic testing platform (E-Testing System), and serve as the center's system administrator."
           ],
-          "items_th": [
-            "ศูนย์ทดสอบมาตรฐานฝีมือแรงงานเอกชนที่ได้รับอนุญาตจัดตั้งอย่างถูกต้องตามกฎหมายจากกรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน",
-            "รับผิดชอบงานด้านเทคโนโลยีสารสนเทศทั้งหมดภายในศูนย์ ควบคุมและดูแลระบบการทดสอบด้วยวิธีการทางอิเล็กทรอนิกส์ (E-Testing System) พร้อมทำหน้าที่ผู้ดูแลระบบ (Admin) ของศูนย์ทดสอบฯ"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2014 - 2018",
-      "track": "growth",
-      "role_en": "Information Technology Officer & E-Testing System Administrator",
-      "role_th": "เจ้าหน้าที่ฝ่ายสารสนเทศ และผู้ดูแลระบบ (Admin)"
+      ]
     },
     {
       "id": "9677c430-793a-4638-83d2-fb4a9b41f3f3",
       "section_id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
       "visible": true,
-      "title_en": "Massage & Spa Club for Holistic Health Care",
       "title_th": "ชมรมอาชีพนวด และสปา เพื่อส่งเสริมสุขภาพแบบองค์รวม",
-      "summary_en": "",
-      "summary_th": "",
-      "period_en": "Nov 2014 - Present",
+      "title_en": "Massage & Spa Club for Holistic Health Care",
       "period_th": "Nov 2014 - ปัจจุบัน",
-      "tags_en": [],
-      "tags_th": [],
+      "period_en": "Nov 2014 - Present",
+      "role_th": "IT Support & ครูสอนภาษาอังกฤษ (12+ ปี)",
+      "role_en": "IT Specialist & English Instructor (12+ yrs)",
+      "year": "2014 - 2018",
+      "track": "growth",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
       "blocks": [
         {
-          "_block": "bullets",
           "visible": true,
+          "items_th": [
+            "สนับสนุนงานด้าน IT, ระบบ E-Learning, การประสานงานจัดหางาน และสอนภาษาอังกฤษเฉพาะทางสำหรับพนักงานนวดและสปามาตั้งแต่อายุ 18 ปี"
+          ],
           "items_en": [
             "Supported IT, e-learning, job placement, and taught English for massage & spa learners since age 18."
           ],
-          "items_th": [
-            "สนับสนุนงานด้าน IT, ระบบ E-Learning, การประสานงานจัดหางาน และสอนภาษาอังกฤษเฉพาะทางสำหรับพนักงานนวดและสปามาตั้งแต่อายุ 18 ปี"
-          ]
+          "_block": "bullets"
         }
-      ],
-      "year": "2014 - 2018",
-      "track": "growth",
-      "role_en": "IT Specialist & English Instructor (12+ yrs)",
-      "role_th": "IT Support & ครูสอนภาษาอังกฤษ (12+ ปี)"
+      ]
     },
     {
       "id": "033d6937-31e2-4a7f-813b-647d6919bbca",
       "section_id": "cd7ac4c6-1fd8-4d3e-86fe-77e03b810a44",
       "visible": true,
-      "title_en": "Fill a Word (Thai Edition)",
       "title_th": "Fill a Word (Thai Edition)",
-      "summary_en": "A Thai-language word puzzle game currently in development, focusing on engaging vocabulary mechanics, intuitive mobile-friendly UI, and combining modern development tools with AI-assisted workflows.",
+      "title_en": "Fill a Word (Thai Edition)",
       "summary_th": "เกมปริศนาเติมคำภาษาไทยที่กำลังพัฒนา โดยเน้นการออกแบบระบบคำศัพท์ให้เล่นสนุก เข้าใจง่าย ใช้งานสะดวก และนำเทคโนโลยีหลากหลายมาประยุกต์ใช้ควบคู่กับเทคโนโลยี AI ในกระบวนการพัฒนา",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [
-        "Word Puzzle",
-        "Thai Edition",
-        "Game Design",
-        "AI-Assisted Dev"
-      ],
+      "summary_en": "A Thai-language word puzzle game currently in development, focusing on engaging vocabulary mechanics, intuitive mobile-friendly UI, and combining modern development tools with AI-assisted workflows.",
+      "status_th": "อยู่ระหว่างการพัฒนา",
+      "status_en": "In Active Development",
       "tags_th": [
         "Word Puzzle",
         "Thai Edition",
         "Game Design",
         "AI-Assisted Dev"
       ],
-      "blocks": [],
-      "status_en": "In Active Development",
-      "status_th": "อยู่ระหว่างการพัฒนา",
-      "legacy_art": "0",
-      "url": "",
-      "link_en": "",
-      "link_th": ""
+      "tags_en": [
+        "Word Puzzle",
+        "Thai Edition",
+        "Game Design",
+        "AI-Assisted Dev"
+      ],
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "0"
     },
     {
       "id": "0fc3c6d1-cea7-469d-82ec-a962bf38c894",
       "section_id": "cd7ac4c6-1fd8-4d3e-86fe-77e03b810a44",
       "visible": true,
-      "title_en": "Tiny Paw Island",
       "title_th": "Tiny Paw Island",
-      "summary_en": "A cozy island game project currently in development, exploring charming world-building, player progression loops, and applying product design alongside AI-assisted development tools.",
+      "title_en": "Tiny Paw Island",
       "summary_th": "โปรเจกต์เกมแนวเกาะแสนอบอุ่นที่อยู่ระหว่างการพัฒนา เน้นการออกแบบบรรยากาศ ระบบการเล่น และประสบการณ์ผู้เล่น โดยนำเทคโนโลยีสมัยใหม่และ AI เข้ามาช่วยสนับสนุนการสร้างสรรค์",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [
-        "Cozy Island",
-        "World Building",
-        "Gameplay Systems",
-        "AI Workflow"
-      ],
+      "summary_en": "A cozy island game project currently in development, exploring charming world-building, player progression loops, and applying product design alongside AI-assisted development tools.",
+      "status_th": "อยู่ระหว่างการพัฒนา",
+      "status_en": "In Active Development",
       "tags_th": [
         "Cozy Island",
         "World Building",
         "Gameplay Systems",
         "AI Workflow"
       ],
-      "blocks": [],
-      "status_en": "In Active Development",
-      "status_th": "อยู่ระหว่างการพัฒนา",
-      "legacy_art": "1",
-      "url": "",
-      "link_en": "",
-      "link_th": ""
+      "tags_en": [
+        "Cozy Island",
+        "World Building",
+        "Gameplay Systems",
+        "AI Workflow"
+      ],
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "1"
     },
     {
       "id": "1d318ffb-5cd6-4067-83f8-5fba53cd20d5",
       "section_id": "cd7ac4c6-1fd8-4d3e-86fe-77e03b810a44",
       "visible": true,
-      "title_en": "Forgotten Island",
       "title_th": "Forgotten Island",
-      "summary_en": "An exploration-themed island game project currently in development, combining interactive systems, gameplay prototyping, and AI-assisted development using AI tools.",
+      "title_en": "Forgotten Island",
       "summary_th": "โปรเจกต์เกมแนวผจญภัยและสำรวจเกาะที่อยู่ระหว่างการพัฒนา โดยผสมผสานการวางระบบเกม การทำ Prototype และการประยุกต์ใช้เครื่องมือ AI Tools ในกระบวนการพัฒนา",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [
-        "Exploration",
-        "Prototyping",
-        "AI Tools"
-      ],
+      "summary_en": "An exploration-themed island game project currently in development, combining interactive systems, gameplay prototyping, and AI-assisted development using AI tools.",
+      "status_th": "อยู่ระหว่างการพัฒนา",
+      "status_en": "In Active Development",
       "tags_th": [
         "Exploration",
         "Prototyping",
         "AI Tools"
       ],
-      "blocks": [],
-      "status_en": "In Active Development",
-      "status_th": "อยู่ระหว่างการพัฒนา",
-      "legacy_art": "2",
+      "tags_en": [
+        "Exploration",
+        "Prototyping",
+        "AI Tools"
+      ],
+      "track": "work",
+      "presentation": "details",
       "url": "https://kt-tech4.github.io/Forgotten-Island/about.html",
+      "link_th": "เปิดเว็บ Forgotten Island",
       "link_en": "Visit Forgotten Island",
-      "link_th": "เปิดเว็บ Forgotten Island"
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "2"
     },
     {
       "id": "98f82143-ce2f-4b61-8dc5-8312090eff6a",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "Top 30 Finalist - AI Game Accelerator (AI & Robotics Hackathon 2026)",
       "title_th": "รอบ 30 ทีมสุดท้าย - AI Game Accelerator (AI & Robotics Hackathon 2026)",
-      "summary_en": "Selected among the Top 30 Finalists in the AI Game Accelerator competition at AI & Robotics Hackathon 2026, and invited to showcase game projects at the event.",
+      "title_en": "Top 30 Finalist - AI Game Accelerator (AI & Robotics Hackathon 2026)",
       "summary_th": "ผ่านเข้ารอบ 30 ทีมสุดท้ายในการแข่งขัน AI Game Accelerator ภายในงาน AI & Robotics Hackathon 2026 และได้รับเชิญให้ร่วมจัดแสดงผลงานเกมภายในงาน",
-      "period_en": "2026",
+      "summary_en": "Selected among the Top 30 Finalists in the AI Game Accelerator competition at AI & Robotics Hackathon 2026, and invited to showcase game projects at the event.",
       "period_th": "2026",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "2026",
+      "group_th": "เทคโนโลยีและเกม",
       "group_en": "Technology & Gaming",
-      "group_th": "เทคโนโลยีและเกม"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "249d3845-e2a9-4fd7-873e-4c082ba4f001",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "1st Runner-Up Award - Smart City Management Scenario",
       "title_th": "รางวัลรองชนะเลิศอันดับ 1 - Capstone Project: Smart City Management Scenario",
-      "summary_en": "Awarded 1st Runner-Up in the Capstone Project competition (Smart City Management Scenario) during Bachelor of Science in Information Technology studies at KMITL.",
+      "title_en": "1st Runner-Up Award - Smart City Management Scenario",
       "summary_th": "ได้รับรางวัลรองชนะเลิศอันดับ 1 จากการแข่งขันโครงงาน Capstone Project ในหัวข้อ Smart City Management Scenario ระหว่างศึกษาในคณะเทคโนโลยีสารสนเทศ สจล.",
-      "period_en": "CAPSTONE PROJECT",
+      "summary_en": "Awarded 1st Runner-Up in the Capstone Project competition (Smart City Management Scenario) during Bachelor of Science in Information Technology studies at KMITL.",
       "period_th": "CAPSTONE PROJECT",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "CAPSTONE PROJECT",
+      "group_th": "เทคโนโลยีและเกม",
       "group_en": "Technology & Gaming",
-      "group_th": "เทคโนโลยีและเกม"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "e05c2f57-d3b8-4a53-83dd-3e1e5b5b9b1e",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "Science Talent (Type 2) Quota Admission, IT KMITL",
       "title_th": "โควต้าความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2 สาขา IT สจล.",
-      "summary_en": "Selected via Portfolio / Quota Admission under the Science Talent (Type 2) category for Information Technology at King Mongkut's Institute of Technology Ladkrabang.",
+      "title_en": "Science Talent (Type 2) Quota Admission, IT KMITL",
       "summary_th": "ผ่านการคัดเลือกเข้าศึกษาต่อระดับปริญญาตรีในคณะเทคโนโลยีสารสนเทศ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง ผ่านรอบโควต้ายื่นพอร์ตโฟลิโอ ความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2",
-      "period_en": "2015 (B.E. 2558)",
+      "summary_en": "Selected via Portfolio / Quota Admission under the Science Talent (Type 2) category for Information Technology at King Mongkut's Institute of Technology Ladkrabang.",
       "period_th": "พ.ศ. 2558 (2015)",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "2015 (B.E. 2558)",
+      "group_th": "เทคโนโลยีและเกม",
       "group_en": "Technology & Gaming",
-      "group_th": "เทคโนโลยีและเกม"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "ad918f95-cf85-4bcd-8e0a-6216c66a8f44",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "BOI Advanced AI Programming & NVIDIA AI for All",
       "title_th": "BOI Advanced AI Programming และ NVIDIA AI for All",
-      "summary_en": "AI training and certificates from the BOI and NVIDIA programs.",
+      "title_en": "BOI Advanced AI Programming & NVIDIA AI for All",
       "summary_th": "การอบรมและวุฒิบัตรด้าน AI จากโครงการของ BOI และ NVIDIA",
-      "period_en": "Continuing education",
+      "summary_en": "AI training and certificates from the BOI and NVIDIA programs.",
       "period_th": "การเรียนรู้เพิ่มเติม",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "Continuing education",
+      "group_th": "เทคโนโลยีและเกม",
       "group_en": "Technology & Gaming",
-      "group_th": "เทคโนโลยีและเกม"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "8a42d505-6bbd-4379-80fb-1322f649b916",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "TPQI Professional Qualification Level 4 & Level 5",
       "title_th": "คุณวุฒิวิชาชีพ ระดับ 4 และระดับ 5 (TPQI)",
-      "summary_en": "Certified by TPQI in Nuad Thai Practitioner Level 4 and Level 5.",
+      "title_en": "TPQI Professional Qualification Level 4 & Level 5",
       "summary_th": "ได้รับการรับรองคุณวุฒิวิชาชีพสาขาพนักงานนวดไทย ระดับ 4 และระดับ 5 จากสถาบันคุณวุฒิวิชาชีพ",
-      "period_en": "2023",
+      "summary_en": "Certified by TPQI in Nuad Thai Practitioner Level 4 and Level 5.",
       "period_th": "2023",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "2023",
+      "group_th": "สุขภาพและเวลเนส",
       "group_en": "Health & Wellness",
-      "group_th": "สุขภาพและเวลเนส"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "9824942e-2d7f-4f9f-80f7-ea5c27b49d36",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "National Skill Standard Testing Examiner (3 Fields)",
       "title_th": "ผู้ทดสอบมาตรฐานฝีมือแรงงานแห่งชาติ (3 สาขา)",
-      "summary_en": "Officially appointed by the Department of Skill Development, Ministry of Labour in Generative AI (Level 2), Thai Massage (Level 1-2), and Western Spa Massage (Level 1).",
+      "title_en": "National Skill Standard Testing Examiner (3 Fields)",
       "summary_th": "ได้รับการแต่งตั้งอย่างเป็นทางการจากกรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน ในสาขา Generative AI ระดับ 2, พนักงานนวดไทย ระดับ 1-2 และสปาตะวันตก ระดับ 1",
-      "period_en": "2023 - PRESENT",
+      "summary_en": "Officially appointed by the Department of Skill Development, Ministry of Labour in Generative AI (Level 2), Thai Massage (Level 1-2), and Western Spa Massage (Level 1).",
       "period_th": "2023 - ปัจจุบัน",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "2023 - PRESENT",
+      "group_th": "การเป็นวิทยากรและการอบรม",
       "group_en": "Public Speaking & Training",
-      "group_th": "การเป็นวิทยากรและการอบรม"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "54c7518b-7c73-4f7f-8ad2-0e6065de1355",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "Official External Trainer (Computer & Digital Tech)",
       "title_th": "วิทยากรบุคคลภายนอกอย่างเป็นทางการ (หมวดดิจิทัล)",
-      "summary_en": "Selected and registered centrally as an Official External Trainer under the Department of Skill Development in Computer and Digital Technology.",
+      "title_en": "Official External Trainer (Computer & Digital Tech)",
       "summary_th": "ได้รับการคัดเลือกและขึ้นทะเบียนเป็นวิทยากรบุคคลภายนอกของกรมพัฒนาฝีมือแรงงาน ในหมวดคอมพิวเตอร์และเทคโนโลยีดิจิทัล",
-      "period_en": "2022 - PRESENT",
+      "summary_en": "Selected and registered centrally as an Official External Trainer under the Department of Skill Development in Computer and Digital Technology.",
       "period_th": "2022 - ปัจจุบัน",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "2022 - PRESENT",
+      "group_th": "การเป็นวิทยากรและการอบรม",
       "group_en": "Public Speaking & Training",
-      "group_th": "การเป็นวิทยากรและการอบรม"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "d3fd9f0c-b9fd-4ac6-8eda-330de788b054",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "Trainer development & professional emceeing",
       "title_th": "การเป็นเจ้าหน้าที่ฝึกอบรมและพิธีกร",
-      "summary_en": "Continuing training in trainer development and professional emceeing through DSD.",
+      "title_en": "Trainer development & professional emceeing",
       "summary_th": "ฝึกอบรมด้านการเป็นเจ้าหน้าที่ฝึกอบรมและพิธีกรกับกรมพัฒนาฝีมือแรงงาน",
-      "period_en": "DSD training",
+      "summary_en": "Continuing training in trainer development and professional emceeing through DSD.",
       "period_th": "การอบรมของกรมพัฒนาฝีมือแรงงาน",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "DSD training",
+      "group_th": "การเป็นวิทยากรและการอบรม",
       "group_en": "Public Speaking & Training",
-      "group_th": "การเป็นวิทยากรและการอบรม"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "c66e5a15-be4d-4fd5-86b1-89276fb98d9a",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_en": "Barista and bartending skills",
       "title_th": "ทักษะบาริสต้าและบาร์เทนเดอร์",
-      "summary_en": "Continuing education in barista skills and bartending through DSD.",
+      "title_en": "Barista and bartending skills",
       "summary_th": "ฝึกอบรมทักษะบาริสต้าและบาร์เทนเดอร์กับกรมพัฒนาฝีมือแรงงาน",
-      "period_en": "DSD training",
+      "summary_en": "Continuing education in barista skills and bartending through DSD.",
       "period_th": "การอบรมของกรมพัฒนาฝีมือแรงงาน",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
+      "period_en": "DSD training",
+      "group_th": "ทักษะวิชาชีพ",
       "group_en": "Vocational & Professional Skills",
-      "group_th": "ทักษะวิชาชีพ"
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "28147a5a-616a-4b85-82c7-1eb273a1e6c4",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "ETDA Testbed Seminar #1 (Medical e-Document)",
       "title_th": "สัมมนา ETDA Testbed ครั้งที่ 1 (เอกสารอิเล็กทรอนิกส์ทางการแพทย์)",
-      "summary_en": "Participated in the ETDA Testbed seminar (Ministry of Digital Economy and Society) on using electronic documents for medical reimbursement workflows.",
+      "title_en": "ETDA Testbed Seminar #1 (Medical e-Document)",
       "summary_th": "เข้าร่วมงานสัมมนา ETDA Testbed กระทรวงดิจิทัลฯ เรื่องการใช้เอกสารอิเล็กทรอนิกส์สำหรับกระบวนการเบิกค่ารักษาพยาบาล (25 ก.พ. 2564)",
-      "period_en": "FEB 2021 · ETDA",
+      "summary_en": "Participated in the ETDA Testbed seminar (Ministry of Digital Economy and Society) on using electronic documents for medical reimbursement workflows.",
       "period_th": "FEB 2021 · ETDA",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "industry"
+      "period_en": "FEB 2021 · ETDA",
+      "category": "industry",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "0404d4aa-7bf7-4f66-8112-4abaa5198c7d",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "ETDA Onsite Admin & Developer Trainings",
       "title_th": "จัดอบรม Onsite (Admin & Developer) ที่ ETDA",
-      "summary_en": "Coordinated and hosted 2 onsite training sessions at ETDA (Admin Training & Developer Training) with live broadcast and full handover documentation.",
+      "title_en": "ETDA Onsite Admin & Developer Trainings",
       "summary_th": "วางแผนและจัดอบรมหน้างานที่ ETDA 2 รอบ พร้อมดูแลระบบ Live Broadcast และการส่งมอบโครงการ Mobile Application",
-      "period_en": "2021 · FINEMA / ETDA",
+      "summary_en": "Coordinated and hosted 2 onsite training sessions at ETDA (Admin Training & Developer Training) with live broadcast and full handover documentation.",
       "period_th": "2021 · FINEMA / ETDA",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "industry"
+      "period_en": "2021 · FINEMA / ETDA",
+      "category": "industry",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "c0a94b18-b48f-4ba8-8ab7-a1ebc1740baa",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "Professional Trainer & Provincial DSD Workshops",
       "title_th": "วิทยากรมืออาชีพ & งานอบรมกรมพัฒนาฝีมือแรงงาน",
-      "summary_en": "Appointed External Trainer delivering workshops and skill standard trainings across provinces including Trat and Pathum Thani under the Department of Skill Development.",
+      "title_en": "Professional Trainer & Provincial DSD Workshops",
       "summary_th": "ลงพื้นที่สอนและร่วมอบรมมาตรฐานฝีมือแรงงานในหลายจังหวัด เช่น จ.ตราด และ จ.ปทุมธานี ภายใต้กรมพัฒนาฝีมือแรงงาน",
-      "period_en": "DSD · MINISTRY OF LABOUR",
+      "summary_en": "Appointed External Trainer delivering workshops and skill standard trainings across provinces including Trat and Pathum Thani under the Department of Skill Development.",
       "period_th": "DSD · MINISTRY OF LABOUR",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "training"
+      "period_en": "DSD · MINISTRY OF LABOUR",
+      "category": "training",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "b9133e4a-bc83-4a2c-897e-cf8e2299c542",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "Spa Staff Training (AEC Tourism) & English for Spa",
       "title_th": "Spa Staff Training (AEC Tourism) & สอนภาษาอังกฤษสายสปา",
-      "summary_en": "Delivered hospitality & English instruction workshops (including Ratchaburi, Apr 2015) preparing massage and spa staff for international clients.",
+      "title_en": "Spa Staff Training (AEC Tourism) & English for Spa",
       "summary_th": "โครงการอบรมพัฒนาทักษะสตาฟท์สายสปาเพื่อการท่องเที่ยวอาเซียน และสอนภาษาอังกฤษสำหรับพนักงานนวดและสปา (ตั้งแต่ เม.ย. 2015)",
-      "period_en": "2015 - PRESENT",
+      "summary_en": "Delivered hospitality & English instruction workshops (including Ratchaburi, Apr 2015) preparing massage and spa staff for international clients.",
       "period_th": "2015 - PRESENT",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "training"
+      "period_en": "2015 - PRESENT",
+      "category": "training",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "2e8e151c-4c34-4391-8ed1-4314daa367fb",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "U-League Esport Staff",
       "title_th": "สตาฟท์จัดแข่ง U-League Esport",
-      "summary_en": "Staffed and coordinated university-level esports tournaments, gaining hands-on experience in live gaming event operations.",
+      "title_en": "U-League Esport Staff",
       "summary_th": "ร่วมทำงานเบื้องหลังและประสานงานการแข่งขันอีสปอร์ตระดับมหาวิทยาลัย",
-      "period_en": "ESPORT OPS",
+      "summary_en": "Staffed and coordinated university-level esports tournaments, gaining hands-on experience in live gaming event operations.",
       "period_th": "ESPORT OPS",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "esport"
+      "period_en": "ESPORT OPS",
+      "category": "esport",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "020a1ebb-b700-48aa-80c7-46f57c2bccd5",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "IT CAMP 12 & IT3K Inter-University Events",
       "title_th": "ค่าย IT CAMP 12 & กิจกรรมเชื่อมสัมพันธ์ IT3K",
-      "summary_en": "Mentored high school students at KMITL IT CAMP 12 and collaborated across the 3 King Mongkut's universities in IT3K events.",
+      "title_en": "IT CAMP 12 & IT3K Inter-University Events",
       "summary_th": "เป็นพี่ค่ายดูแลและถ่ายทอดความรู้ให้น้องๆ มัธยมในค่าย IT CAMP 12 และร่วมจัดกิจกรรมคณะไอที 3 พระจอมเกล้า (IT3K)",
-      "period_en": "KMITL · IT",
+      "summary_en": "Mentored high school students at KMITL IT CAMP 12 and collaborated across the 3 King Mongkut's universities in IT3K events.",
       "period_th": "KMITL · IT",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "university"
+      "period_en": "KMITL · IT",
+      "category": "university",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "bb353abe-15e1-4135-8dcf-b003d0bb80f4",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "President of Inphonic Music Club & Kaesad Game",
       "title_th": "ประธานชมรมดนตรี Inphonic & หัวหน้าขบวนกีฬาแสด",
-      "summary_en": "Led Inphonic Music Club as President, performed live music, and served as Head of Parade for KMITL Kaesad Game 2016.",
+      "title_en": "President of Inphonic Music Club & Kaesad Game",
       "summary_th": "ดำรงตำแหน่งประธานชมรมดนตรี Inphonic, นักร้องของชมรม และหัวหน้าขบวนพาเหรดงานกีฬาแสดเกมส์ 2016",
-      "period_en": "KMITL · LEADERSHIP",
+      "summary_en": "Led Inphonic Music Club as President, performed live music, and served as Head of Parade for KMITL Kaesad Game 2016.",
       "period_th": "KMITL · LEADERSHIP",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "university"
+      "period_en": "KMITL · LEADERSHIP",
+      "category": "university",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "95550b68-8450-4955-852c-d2a5daf9be8b",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "Music Video (MV) Production",
       "title_th": "งานถ่ายทำ MV (Music Video)",
-      "summary_en": "Experience as a supporting actor and behind-the-scenes crew member on a Music Video production.",
+      "title_en": "Music Video (MV) Production",
       "summary_th": "ประสบการณ์การเป็นนักแสดงประกอบ และทำงานเบื้องหลังกองถ่ายทำมิวสิกวิดีโอ",
-      "period_en": "PRODUCTION",
+      "summary_en": "Experience as a supporting actor and behind-the-scenes crew member on a Music Video production.",
       "period_th": "PRODUCTION",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "mv"
+      "period_en": "PRODUCTION",
+      "category": "mv",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "45bee793-de66-41da-8467-f7251a58380f",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_en": "School Building Volunteer Camps & Community Outreach",
       "title_th": "ค่ายอาสาสร้างโรงเรียน & กิจกรรมชุมชน",
-      "summary_en": "Joined rural school building volunteer camps (Year 2 & Year 4, Ban Khun Huai Mae Tho School) and local community events.",
+      "title_en": "School Building Volunteer Camps & Community Outreach",
       "summary_th": "ร่วมออกค่ายอาสาพัฒนาสร้างอาคารเรียนในพื้นที่ห่างไกล (ปี 2 & ปี 4 รร.บ้านขุนห้วยแม่ท้อ) รวมถึงกิจกรรมชุมชนและวันเด็ก",
-      "period_en": "VOLUNTEER",
+      "summary_en": "Joined rural school building volunteer camps (Year 2 & Year 4, Ban Khun Huai Mae Tho School) and local community events.",
       "period_th": "VOLUNTEER",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "category": "volunteer"
+      "period_en": "VOLUNTEER",
+      "category": "volunteer",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "7345ea2b-84e1-4921-8cbd-5d6dcc820744",
       "section_id": "a4262e1c-9bcb-4172-8eb3-fe1355815446",
       "visible": true,
-      "title_en": "Introduction",
       "title_th": "แนะนำตัว",
-      "summary_en": "I’m Kittiya Asaisart. I was three when I first got curious about computers. That curiosity took me from networks and software development to managing products, teaching generative AI and building indie games.",
+      "title_en": "Introduction",
       "summary_th": "เคธ กฤตติยา อาศัยศาสน์ค่ะ เคธเริ่มสนใจคอมพิวเตอร์ตั้งแต่อายุ 3 ขวบ ความสนใจนี้พาเคธจากงานเครือข่ายและพัฒนาซอฟต์แวร์ มาสู่การดูแลผลิตภัณฑ์ การสอน Generative AI และการพัฒนาเกมอินดี้",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "presentation": "paragraph"
+      "summary_en": "I’m Kittiya Asaisart. I was three when I first got curious about computers. That curiosity took me from networks and software development to managing products, teaching generative AI and building indie games.",
+      "track": "work",
+      "presentation": "paragraph",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "c70f601a-5d53-4cc7-8871-67a5fef4fb44",
       "section_id": "a4262e1c-9bcb-4172-8eb3-fe1355815446",
       "visible": true,
-      "title_en": "Clinic",
       "title_th": "คลินิก",
-      "summary_en": "At my family’s clinic, I put that experience to work on a familiar problem. Appointments lived on paper. I worked with a developer to build a digital queue that the team now uses every day.",
+      "title_en": "Clinic",
       "summary_th": "ที่คลินิกของครอบครัว เคธนำประสบการณ์ด้านผลิตภัณฑ์มาแก้ปัญหาที่เจอทุกวัน จากที่เคยจดคิวบนกระดาษ เคธทำงานร่วมกับนักพัฒนาจนได้ระบบจองคิวดิจิทัลที่ทีมใช้จริงในคลินิก",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "presentation": "paragraph"
+      "summary_en": "At my family’s clinic, I put that experience to work on a familiar problem. Appointments lived on paper. I worked with a developer to build a digital queue that the team now uses every day.",
+      "track": "work",
+      "presentation": "paragraph",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "dffafbbc-06bd-4063-8a2b-0523e19e03e5",
       "section_id": "a4262e1c-9bcb-4172-8eb3-fe1355815446",
       "visible": true,
-      "title_en": "Education at KMITL",
       "title_th": "การศึกษาที่ สจล.",
-      "summary_en": "B.Sc. in Information Technology, King Mongkut’s Institute of Technology Ladkrabang (2015-2018). I joined through the Science Talent quota (Type 2), focused on networks and systems, and completed a project on wireless network positioning using RSSI and ED.",
+      "title_en": "Education at KMITL",
       "summary_th": "จบวิทยาศาสตรบัณฑิต สาขาเทคโนโลยีสารสนเทศ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง (2015-2018) เข้าศึกษาผ่านโควตาความสามารถพิเศษทางวิทยาศาสตร์ ประเภท 2 เน้นด้านเครือข่ายและระบบ โครงงานจบเกี่ยวกับการระบุตำแหน่งบนเครือข่ายไร้สายด้วย RSSI และ ED",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [
-        "Network & Systems",
-        "Python / C / SQL",
-        "UX/UI & Agile"
-      ],
+      "summary_en": "B.Sc. in Information Technology, King Mongkut’s Institute of Technology Ladkrabang (2015-2018). I joined through the Science Talent quota (Type 2), focused on networks and systems, and completed a project on wireless network positioning using RSSI and ED.",
       "tags_th": [
         "Network & Systems",
         "Python / C / SQL",
         "UX/UI & Agile"
       ],
-      "blocks": []
+      "tags_en": [
+        "Network & Systems",
+        "Python / C / SQL",
+        "UX/UI & Agile"
+      ],
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "37004d8b-69f1-4b78-82e2-1a3a61d9a249",
       "section_id": "a4262e1c-9bcb-4172-8eb3-fe1355815446",
       "visible": true,
-      "title_en": "Continuing education",
       "title_th": "การเรียนรู้เพิ่มเติม",
-      "summary_en": "I studied advanced AI programming for drones, robots and IoT, and NVIDIA AI for All through BOI and NVIDIA programs. My DSD courses include UX/UI design, trainer development, professional emceeing, barista skills and bartending.",
+      "title_en": "Continuing education",
       "summary_th": "เคธเรียนการเขียนโปรแกรม AI ขั้นสูงสำหรับโดรน หุ่นยนต์และ IoT รวมถึง NVIDIA AI for All ในหลักสูตรของ BOI และ NVIDIA และอบรมกับกรมพัฒนาฝีมือแรงงานด้าน UX/UI การเป็นเจ้าหน้าที่ฝึกอบรม พิธีกร บาริสต้าและบาร์เทนเดอร์",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": []
+      "summary_en": "I studied advanced AI programming for drones, robots and IoT, and NVIDIA AI for All through BOI and NVIDIA programs. My DSD courses include UX/UI design, trainer development, professional emceeing, barista skills and bartending.",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "885a4049-f531-46fa-856a-fddfc93f7790",
       "section_id": "96339ccc-a622-4ef6-87d8-6a78932aebae",
       "visible": true,
-      "title_en": "Piyapa Opaspun",
       "title_th": "Piyapa Opaspun",
-      "summary_en": "I had the pleasure of working alongside Kittiya during our time at university, where her creative thinking and problem-solving abilities always stood out. As a Product Owner, Kittiya successfully brought new products to market and worked seamlessly with cross-functional teams. Her technical proficiency, spanning from full-stack development to security engineering, makes her truly versatile.",
+      "title_en": "Piyapa Opaspun",
       "summary_th": "ฉันมีโอกาสร่วมงานกับกฤตติยาตั้งแต่สมัยเรียนมหาวิทยาลัย ซึ่งความคิดสร้างสรรค์และทักษะการแก้ปัญหาของเธอโดดเด่นเสมอ ในฐานะ Product Owner เธอสามารถนำโปรดักต์ใหม่ออกสู่ตลาดและทำงานร่วมกับทีมข้ามสายงานได้อย่างราบรื่น ความเข้าใจด้านเทคนิคที่ครอบคลุมตั้งแต่ Full-Stack Development ไปจนถึง Security Engineering ทำให้เธอปรับตัวและรับมือกับงานได้หลากหลายมากค่ะ",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "role_en": "Product Owner at Blockfint · Aug 2024",
+      "summary_en": "I had the pleasure of working alongside Kittiya during our time at university, where her creative thinking and problem-solving abilities always stood out. As a Product Owner, Kittiya successfully brought new products to market and worked seamlessly with cross-functional teams. Her technical proficiency, spanning from full-stack development to security engineering, makes her truly versatile.",
       "role_th": "Product Owner at Blockfint · Aug 2024",
-      "initials": "PO"
+      "role_en": "Product Owner at Blockfint · Aug 2024",
+      "track": "work",
+      "presentation": "details",
+      "initials": "PO",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "3933219e-581f-4e94-847c-469973543dc5",
       "section_id": "96339ccc-a622-4ef6-87d8-6a78932aebae",
       "visible": true,
-      "title_en": "Sutita Osathanugrah",
       "title_th": "Sutita Osathanugrah",
-      "summary_en": "I worked with Kittiya during my internship at Datapro Computer Systems. She is a very outgoing and personable coworker who is attentive to details. The scope of her knowledge in her field and bright personality makes her standout as a key team member. I highly recommend her for any future roles, as she is an ambitious and conscientious person.",
+      "title_en": "Sutita Osathanugrah",
       "summary_th": "ผมเคยร่วมงานกับกฤตติยาตอนฝึกงานที่ Datapro Computer Systems เธอเป็นเพื่อนร่วมงานที่อัธยาศัยดี เข้ากับคนง่าย และใส่ใจในรายละเอียด ความรู้ในสายงานรวมถึงบุคลิกที่สดใสทำให้เธอโดดเด่นในฐานะสมาชิกสำคัญของทีม ผมขอแนะนำเธอสำหรับทุกบทบาทในอนาคต เพราะเธอเป็นคนมีความตั้งใจและรับผิดชอบสูงมากครับ",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "role_en": "MSc Advanced CS: AI, Univ. of Manchester",
+      "summary_en": "I worked with Kittiya during my internship at Datapro Computer Systems. She is a very outgoing and personable coworker who is attentive to details. The scope of her knowledge in her field and bright personality makes her standout as a key team member. I highly recommend her for any future roles, as she is an ambitious and conscientious person.",
       "role_th": "MSc Advanced CS: AI, Univ. of Manchester",
-      "initials": "SO"
+      "role_en": "MSc Advanced CS: AI, Univ. of Manchester",
+      "track": "work",
+      "presentation": "details",
+      "initials": "SO",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "6f375a74-11ce-4ccd-8e6b-47384a4548cc",
       "section_id": "96339ccc-a622-4ef6-87d8-6a78932aebae",
       "visible": true,
-      "title_en": "Peerapark Kosolsombatnont",
       "title_th": "Peerapark Kosolsombatnont",
-      "summary_en": "She has such a high energy personality, always active all the time and seeking a good opportunity. She barely said things are hard; she is more like focusing on solving problems more than looking at things as obstacles. If you get an opportunity to work with her, I'm sure that you will get such good energy around you.",
+      "title_en": "Peerapark Kosolsombatnont",
       "summary_th": "เธอเป็นคนพลังบวกสูงมาก กระตือรือร้นอยู่ตลอดเวลาและมองหาโอกาสดีๆ อยู่เสมอ แทบไม่เคยบ่นว่าอะไรยากเลย แต่จะโฟกัสที่การแก้ปัญหามากกว่ามองว่าเป็นอุปสรรค ถ้าคุณมีโอกาสได้ร่วมงานกับเธอ ผมมั่นใจว่าคุณจะได้รับพลังงานดี ๆ จากเธอแน่นอนครับ",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "role_en": "Master Student / Ex-Accenture · Aug 2021",
+      "summary_en": "She has such a high energy personality, always active all the time and seeking a good opportunity. She barely said things are hard; she is more like focusing on solving problems more than looking at things as obstacles. If you get an opportunity to work with her, I'm sure that you will get such good energy around you.",
       "role_th": "Master Student / Ex-Accenture · Aug 2021",
-      "initials": "PK"
+      "role_en": "Master Student / Ex-Accenture · Aug 2021",
+      "track": "work",
+      "presentation": "details",
+      "initials": "PK",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "bdeb93c7-47b2-4138-8a98-294ae2a95936",
       "section_id": "96339ccc-a622-4ef6-87d8-6a78932aebae",
       "visible": true,
-      "title_en": "Nichamon Uraisriphong",
       "title_th": "Nichamon Uraisriphong",
-      "summary_en": "Kathy is the one who is familiar with the agile methodology and works in fast-paced environments. She is always responsible with her assignment tasks and driving the task done. Moreover, she is so lovely and a very active person.",
+      "title_en": "Nichamon Uraisriphong",
       "summary_th": "เคธคุ้นเคยกับการทำงานแบบ Agile และปรับตัวได้ดีในสภาพแวดล้อมที่ทำงานรวดเร็ว เธอรับผิดชอบงานที่ได้รับมอบหมายและผลักดันให้งานเสร็จลุล่วงเสมอ นอกจากนี้ยังเป็นคนน่ารักและกระตือรือร้นมากค่ะ",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "role_en": "Senior Product Owner Specialist at ttb bank",
+      "summary_en": "Kathy is the one who is familiar with the agile methodology and works in fast-paced environments. She is always responsible with her assignment tasks and driving the task done. Moreover, she is so lovely and a very active person.",
       "role_th": "Senior Product Owner Specialist at ttb bank",
-      "initials": "NU"
+      "role_en": "Senior Product Owner Specialist at ttb bank",
+      "track": "work",
+      "presentation": "details",
+      "initials": "NU",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "d851f435-e6f7-452c-8104-270df88f955f",
       "section_id": "96339ccc-a622-4ef6-87d8-6a78932aebae",
       "visible": true,
-      "title_en": "Jirawan Chuapradit",
       "title_th": "Jirawan Chuapradit",
-      "summary_en": "I currently work as a Software Engineer at KBTG (and Senior Software Engineer at Bitkub). I have known Ms. Kittiya Asaisart for more than five years since participating in a college club together. When I was a freshman, she improved my social skills and supported the team with genuine warmth and dedication.",
+      "title_en": "Jirawan Chuapradit",
       "summary_th": "ฉันรู้จักกับคุณกฤตติยา อาศัยศาสน์ มามากกว่า 5 ปีตั้งแต่ทำกิจกรรมชมรมในมหาวิทยาลัยด้วยกัน ตอนที่ฉันยังเป็นน้องใหม่ เธอช่วยพัฒนาทักษะการเข้าสังคมและสนับสนุนทีมด้วยความอบอุ่นและความทุ่มเทอย่างจริงใจค่ะ",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "role_en": "Senior Software Engineer at Bitkub (Ex-KBTG)",
+      "summary_en": "I currently work as a Software Engineer at KBTG (and Senior Software Engineer at Bitkub). I have known Ms. Kittiya Asaisart for more than five years since participating in a college club together. When I was a freshman, she improved my social skills and supported the team with genuine warmth and dedication.",
       "role_th": "Senior Software Engineer at Bitkub (Ex-KBTG)",
-      "initials": "JC"
+      "role_en": "Senior Software Engineer at Bitkub (Ex-KBTG)",
+      "track": "work",
+      "presentation": "details",
+      "initials": "JC",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
     },
     {
       "id": "28b2ca48-d35c-46ed-8059-a77da9674c9b",
       "section_id": "96339ccc-a622-4ef6-87d8-6a78932aebae",
       "visible": true,
-      "title_en": "Chatchai Chanveji",
       "title_th": "Chatchai Chanveji",
-      "summary_en": "Working with Kittiya has provided me such an experience to understand the way business analysis and project management look like. I can recommend that Kittiya has such a strong knowledge and understanding of these roles. She is an optimistic person and hard working. Keep walking, Kittiya!",
+      "title_en": "Chatchai Chanveji",
       "summary_th": "การได้ทำงานร่วมกับกฤตติยาทำให้ผมเห็นภาพชัดเจนว่างาน Business Analysis และ Project Management ที่ดีควรเป็นอย่างไร ผมขอยืนยันว่าเธอมีความรู้และความเข้าใจอย่างลึกซึ้งในบทบาทเหล่านี้ เป็นคนมองโลกในแง่ดีและขยันมาก สู้ต่อไปนะครับ กฤตติยา!",
-      "period_en": "",
-      "period_th": "",
-      "tags_en": [],
-      "tags_th": [],
-      "blocks": [],
-      "role_en": "Digital Identity, Healthcare & Travel Entrepreneur",
+      "summary_en": "Working with Kittiya has provided me such an experience to understand the way business analysis and project management look like. I can recommend that Kittiya has such a strong knowledge and understanding of these roles. She is an optimistic person and hard working. Keep walking, Kittiya!",
       "role_th": "Digital Identity, Healthcare & Travel Entrepreneur",
-      "initials": "CC"
+      "role_en": "Digital Identity, Healthcare & Travel Entrepreneur",
+      "track": "work",
+      "presentation": "details",
+      "initials": "CC",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none"
+    },
+    {
+      "id": "072265a2-118d-439a-8bf4-dc242ffdaff4",
+      "section_id": "00e13ed7-af55-4276-82f1-d6eab5bec014",
+      "visible": false,
+      "title_th": "ทดสอบ CMS (ซ่อน)",
+      "title_en": "CMS verification (hidden)",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/kathy-profile.webp",
+              "width": 75,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     }
   ]
 }
