@@ -758,7 +758,7 @@
               "image": "/portfolio/img/finema1.png",
               "ratio": "original",
               "width": 100,
-              "fit": "contain",
+              "fit": "cover",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -767,7 +767,7 @@
               "image": "/portfolio/img/finema2.png",
               "ratio": "original",
               "width": 100,
-              "fit": "contain",
+              "fit": "cover",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
@@ -776,7 +776,7 @@
               "image": "/portfolio/img/finema-people.png",
               "ratio": "original",
               "width": 100,
-              "fit": "contain",
+              "fit": "cover",
               "align": "center",
               "focal_x": 50,
               "focal_y": 50
