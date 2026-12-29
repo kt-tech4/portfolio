@@ -1146,6 +1146,48 @@
             "Subsidiary of the Penguin group; developed and maintained real estate project websites, hosting, wireframes, databases, and SEO."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/penguindigital-1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/penguindigital-2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/penguindigital-3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/penguindigital-people.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -1216,6 +1258,57 @@
             "Proactively sought an optional internship gaining hands-on exposure to VMware ESXi, Active Directory, Mail/Web/FTP servers, Firewall, Network Systems, and Trend Micro."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/dcs1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/dcs2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/dcs3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/dcs4.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/dcs5.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
