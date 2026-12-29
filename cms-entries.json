@@ -2067,6 +2067,64 @@
       ]
     },
     {
+      "id": "7d6fa710-510f-4dde-a525-4264aff23e8a",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "ก็มาดิสาด (Kor Ma Di Sad) | เทศกาลดนตรีและสงกรานต์",
+      "title_en": "Kor Ma Di Sad | Songkran Music & Water Festival",
+      "summary_th": "ในช่วงที่เคธทำงานเป็นพนักงานร้าน RPG เคธได้ร่วมเป็นทีมงานจัดเทศกาล “ก็มาดิสาด” (Kor Ma Di Sad) ที่ลาดกระบัง เป็นงาน Music Festival และ Water Festival ซึ่งจัดต่อเนื่องตลอดช่วงสงกรานต์ 3 วัน 3 คืน โดยร้าน RPG เป็นเจ้าภาพร่วมจัดงานกับช้าง (Chang) และร้านค้าอีก 2 ร้าน เคธช่วยเตรียมและจัดสถานที่ ดูแลความเรียบร้อยภายในงาน รวมถึงจัดการเรื่องบัตรเข้างาน โต๊ะ และเครื่องดื่มค่ะ",
+      "summary_en": "While working at RPG, Kathy served as event staff for Kor Ma Di Sad in Lat Krabang, a combined music and water festival held over three days and three nights during Songkran. RPG hosted the event in collaboration with Chang and two other venues. Her responsibilities included venue setup, overseeing event operations, and handling admission tickets, table arrangements, and beverages.",
+      "period_th": "สงกรานต์ · ลาดกระบัง",
+      "period_en": "SONGKRAN · LAT KRABANG",
+      "category": "mv",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/songkranfestival1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/songkranfestival2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/songkranfestival3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
+    },
+    {
       "id": "45bee793-de66-41da-8467-f7251a58380f",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
