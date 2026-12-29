@@ -942,7 +942,7 @@ const row=e=>'<details open>'+summary(e)+entryBody(e)+'</details>';
 const filtersState={};
 function filterBar(s,type,opts){return '<div class="filters" role="group">'+opts.map(([k,en,th])=>'<button data-cms-filter="'+escapeHTML(k)+'" aria-pressed="'+((filtersState[s.id]||'all')===k)+'">'+escapeHTML(L(en,th))+'</button>').join('')+'</div>'}
 const workOptions=[['all','All','ทั้งหมด'],['product','Product','ผลิตภัณฑ์'],['fintech','Fintech','ฟินเทค'],['community','Community','ชุมชน']];
-const eventOptions=[['all','All','ทั้งหมด'],['industry','Industry','สายงาน'],['training','Training','อบรม'],['esport','Esports','อีสปอร์ต'],['university','Campus','มหาวิทยาลัย'],['mv','Music','ดนตรี'],['volunteer','Volunteer','จิตอาสา']];
+const eventOptions=[['all','All','ทั้งหมด'],['industry','Industry','สายงาน'],['training','Training','อบรม'],['esport','Esports','อีสปอร์ต'],['university','Campus','มหาวิทยาลัย'],['mv','Music','ดนตรี'],['volunteer','Volunteer','จิตอาสา'],['mc-training','MC & Training Coordination','พิธีกร และการจัดอบรม']];
 function catOptions(e,base){let ids=[...new Set(e.map(x=>x.category).filter(Boolean))];return [...base.filter(x=>x[0]==='all'||ids.includes(x[0])),...ids.filter(x=>!base.some(y=>y[0]===x)).map(x=>[x,x,x])]}
 function groupBy(es,key){let groups=new Map();for(let e of es){let k=key(e);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(e)}return [...groups]}
 const title=s=>heading((s.icon?escapeHTML(s.icon)+' ':'')+E(s,'eyebrow'),E(s,'title'));
