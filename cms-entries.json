@@ -915,6 +915,19 @@
             "Ran a multi-platform live streaming channel covering technology and gaming, expanding from Facebook and YouTube to Twitch in 2022."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "image": {
+            "image": "/portfolio/img/event/gamecasterjoxjox.JPG",
+            "ratio": "original",
+            "width": 100,
+            "fit": "contain",
+            "align": "center",
+            "focal_x": 50,
+            "focal_y": 50
+          },
+          "_block": "image"
         }
       ]
     },
@@ -1017,6 +1030,19 @@
             "Started live streaming on April 20, 2020 to share technology topics and build an interactive gaming community."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "image": {
+            "image": "/portfolio/img/event/livestream.jpg",
+            "ratio": "original",
+            "width": 100,
+            "fit": "cover",
+            "align": "center",
+            "focal_x": 50,
+            "focal_y": 50
+          },
+          "_block": "image"
         }
       ]
     },
@@ -1052,6 +1078,39 @@
             "Started as Full Stack Dev building internal systems, then promoted to PO working closely with enterprise clients (including a workshop with Toyota Buzz) on telecom cost management."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/efficientdotguru1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/efficientdotguru2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/efficientdotguru-people.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -1266,6 +1325,21 @@
             "Supported IT, e-learning, job placement, and taught English for massage & spa learners since age 18."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/spa-trainer1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -1394,7 +1468,51 @@
         "focal_x": 50,
         "focal_y": 50
       },
-      "legacy_art": "none"
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/award/aigameaccelerator2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/award/aigameaccelerator3.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/award/aigameaccelerator1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/award/aigameaccelerator4.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     },
     {
       "id": "249d3845-e2a9-4fd7-873e-4c082ba4f001",
@@ -1678,7 +1796,60 @@
         "focal_x": 50,
         "focal_y": 50
       },
-      "legacy_art": "none"
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/201507aprEnglishForMassageandSpaTherapist1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/201507aprEnglishForMassageandSpaTherapist2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/201507aprEnglishForMassageandSpaTherapist3.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/2560SpaStaffTrainingProgramforAECTourism1.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/2560SpaStaffTrainingProgramforAECTourism2.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     },
     {
       "id": "2e8e151c-4c34-4391-8ed1-4314daa367fb",
@@ -1701,7 +1872,42 @@
         "focal_x": 50,
         "focal_y": 50
       },
-      "legacy_art": "none"
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/uleague1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/uleague2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/uleague3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     },
     {
       "id": "020a1ebb-b700-48aa-80c7-46f57c2bccd5",
@@ -1730,7 +1936,7 @@
       "id": "bb353abe-15e1-4135-8dcf-b003d0bb80f4",
       "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
       "visible": true,
-      "title_th": "ประธานชมรมดนตรี Inphonic & หัวหน้าขบวนกีฬาแสด",
+      "title_th": "ประธานชมรมดนตรี Inphonic & หัวหน้าขบวนกีฬาสีแคแสดเกม",
       "title_en": "President of Inphonic Music Club & Kaesad Game",
       "summary_th": "ดำรงตำแหน่งประธานชมรมดนตรี Inphonic, นักร้องของชมรม และหัวหน้าขบวนพาเหรดงานกีฬาแสดเกมส์ 2016",
       "summary_en": "Led Inphonic Music Club as President, performed live music, and served as Head of Parade for KMITL Kaesad Game 2016.",
@@ -1747,7 +1953,78 @@
         "focal_x": 50,
         "focal_y": 50
       },
-      "legacy_art": "none"
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/infonic1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/infonic3.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/infonic2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/infonic4.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/parade1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/parade2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/parade3.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     },
     {
       "id": "95550b68-8450-4955-852c-d2a5daf9be8b",
@@ -1770,7 +2047,24 @@
         "focal_x": 50,
         "focal_y": 50
       },
-      "legacy_art": "none"
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/mv.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "cover",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     },
     {
       "id": "45bee793-de66-41da-8467-f7251a58380f",
@@ -1793,7 +2087,87 @@
         "focal_x": 50,
         "focal_y": 50
       },
-      "legacy_art": "none"
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/volunteer/2561telecomcamp1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/2559telecomcamp2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/2559telecomcamp1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/kidsday1.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/kidsday2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/kidsday3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/2561telecomcamp2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/volunteer/2559telecomcamp4.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     },
     {
       "id": "7345ea2b-84e1-4921-8cbd-5d6dcc820744",

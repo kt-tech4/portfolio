@@ -414,6 +414,21 @@ footer{padding-bottom:100px!important}
 
 
 
+<style id="cms-link-button-style">
+/* Buttons explicitly enabled for CMS content links. Keep navigation and other controls unchanged. */
+a.cms-link-button {
+  display:block; box-sizing:border-box; width:fit-content; max-width:100%; min-width:0;
+  min-height:44px; margin:.65rem 0; padding:.72rem 1rem;
+  border:1px solid transparent; border-radius:14px;
+  background:#cbb5fa; color:#1b1332;
+  text-decoration:none; font-size:.94rem; font-weight:650; line-height:1.5;
+  text-align:center; white-space:normal; overflow-wrap:anywhere; word-break:normal;
+  transition:background-color .16s ease, box-shadow .16s ease;
+}
+a.cms-link-button:hover {background:#e2d4ff;color:#1b1332;box-shadow:0 3px 14px #b993ff24}
+a.cms-link-button:focus-visible {outline:2px solid #fff;outline-offset:3px}
+a.cms-link-button:visited {color:#1b1332}
+</style>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
@@ -900,7 +915,7 @@ function blocks(e){return (Array.isArray(e.blocks)?e.blocks:[]).filter(b=>b&&b.v
  case 'bullets':return bullet(list(b,'items'));
  case 'image':return gallery([b.image]);
  case 'gallery':return gallery(b.images);
- case 'link':return linkBlock(b.url,T(b,'label'),b.button?'pill glass':'link');
+ case 'link':return linkBlock(b.url,T(b,'label'),b.button?'cms-link-button':'link');
  case 'video':return video(b.url);
  case 'case_study':return '<div class="case-points">'+[[L('The challenge','โจทย์'),para(T(b,'challenge'))],[L('My role','สิ่งที่เคธทำ'),bullet(list(b,'role'))],[L('Process','ขั้นตอนการทำงาน'),para(T(b,'process'))],[L('Outcome','ผลลัพธ์'),para(T(b,'result'))],[L('Skills','ทักษะ'),bullet(list(b,'skills'))]].filter(([,v])=>v).map(([h,v])=>'<div><h3>'+h+'</h3>'+v+'</div>').join('')+'</div>';
  default:return '';
