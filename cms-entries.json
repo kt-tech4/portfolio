@@ -2716,6 +2716,71 @@
           "_block": "gallery"
         }
       ]
+    },
+    {
+      "id": "791bb079-9bcf-4604-b188-2a77869006b6",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "พิธีกร",
+      "title_en": "Master of Ceremonies (MC)",
+      "summary_th": "มีประสบการณ์การทำหน้าที่พิธีกรในงานกิจกรรม งานฝึกอบรม งานสัมมนา และงานเลี้ยงต่าง ๆ โดยเริ่มสั่งสมประสบการณ์ตั้งแต่การทำกิจกรรมในโรงเรียนและมหาวิทยาลัย และผ่านการฝึกอบรมหลักสูตรพิธีกรมืออาชีพและพิธีกรมืออาชีพขั้นสูงจากสถาบันพัฒนาฝีมือแรงงานนานาชาติเชียงแสน รวม 60 ชั่วโมง ในปี พ.ศ. 2566 พร้อมนำทักษะและประสบการณ์ไปปฏิบัติงานพิธีกรได้ค่ะ",
+      "summary_en": "Experienced in serving as a master of ceremonies at activities, training sessions, seminars, and social events, with experience dating back to school and university activities. Completed the Professional MC and Advanced Professional MC training courses at the Chiang Saen International Institute for Skill Development in 2023, totaling 60 hours, and is equipped to perform MC duties.",
+      "category": "mc-training",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/mc1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/mc2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        },
+        {
+          "visible": true,
+          "url": "https://e-report.dsd.go.th/services/DownloadPDF/20230307115459538_CERT.pdf",
+          "label_th": "ใบรับรอง: พิธีกรมืออาชีพ",
+          "label_en": "Credential: Professional MC",
+          "button": true,
+          "_block": "link"
+        },
+        {
+          "visible": true,
+          "url": "https://e-report.dsd.go.th/services/DownloadPDF/20230803171014627_CERT.pdf",
+          "label_th": "ใบรับรอง: พิธีกรมืออาชีพขั้นสูง",
+          "label_en": "Credential: Advanced Professional MC",
+          "button": true,
+          "_block": "link"
+        }
+      ],
+      "period_th": "อบรม พ.ศ. 2566 · 60 ชั่วโมง",
+      "period_en": "2023 · 60 hours of training"
     }
   ]
 }
