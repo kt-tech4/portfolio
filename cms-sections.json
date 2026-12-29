@@ -33,7 +33,7 @@
     "icon": "",
     "moon": "2",
     "visible": true,
-    "menu": false
+    "menu": true
   },
   {
     "id": "cde56892-bbeb-4f6c-8fe5-6cf3317f558a",
@@ -87,7 +87,7 @@
     "icon": "",
     "moon": "5",
     "visible": true,
-    "menu": false
+    "menu": true
   },
   {
     "id": "862417b9-e7c3-420b-8b32-63cd873b0989",
@@ -105,7 +105,7 @@
     "icon": "",
     "moon": "6",
     "visible": true,
-    "menu": false
+    "menu": true
   },
   {
     "id": "a4262e1c-9bcb-4172-8eb3-fe1355815446",
@@ -168,6 +168,6 @@
     "icon": "",
     "moon": "9",
     "visible": true,
-    "menu": false
+    "menu": true
   }
 ]

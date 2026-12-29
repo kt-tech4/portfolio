@@ -1146,6 +1146,48 @@
             "Subsidiary of the Penguin group; developed and maintained real estate project websites, hosting, wireframes, databases, and SEO."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/penguindigital-1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/penguindigital-2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/penguindigital-3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/penguindigital-people.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -1216,6 +1258,57 @@
             "Proactively sought an optional internship gaining hands-on exposure to VMware ESXi, Active Directory, Mail/Web/FTP servers, Firewall, Network Systems, and Trend Micro."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/dcs1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/dcs2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/dcs3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/dcs4.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/company/dcs5.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -1563,13 +1656,87 @@
       "legacy_art": "none"
     },
     {
+      "id": "68f4d91d-e86c-4e5a-9b96-d9466e81a5ea",
+      "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
+      "visible": true,
+      "title_th": "การเขียนโปรแกรมปัญญาประดิษฐ์ (AI) บนอุปกรณ์โดรน โรบอท และไอโอทีขั้นสูง เพื่อรองรับอุตสาหกรรมป้องกันประเทศ ในเขตพัฒนาพิเศษภาคตะวันออก (EEC)",
+      "title_en": "Advanced AI Programming for Drones, Robots, and IoT Devices for the Defense Industry",
+      "summary_th": "เข้าร่วมการอบรมด้านการประยุกต์ใช้ AI ร่วมกับการเขียนโปรแกรมสำหรับโดรน หุ่นยนต์ และอุปกรณ์ IoT ในโครงการของ BOI โดยได้เรียนรู้ทั้งพื้นฐานและการลงมือปฏิบัติจริงค่ะ",
+      "summary_en": "Completed BOI training on applying AI and programming to drones, robots, and IoT devices, combining foundational concepts with hands-on practice.",
+      "period_th": "กันยายน 2026",
+      "period_en": "SEP 2026",
+      "group_th": "เทคโนโลยีและเกม",
+      "group_en": "Technology & Gaming",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "items_th": [
+            "เรียนรู้พื้นฐานของโดรนและลงมือประกอบโดรนด้วยตนเอง",
+            "ฝึกเขียนโปรแกรมเพื่อควบคุมและปรับแต่งโดรน รวมถึงการประยุกต์ใช้ AI และ IoT",
+            "ร่วมฝึกจำลองการตรวจสอบเหตุอุบัติเหตุบนแผนที่ประเทศไทยขนาดจำลอง และการส่งข้อมูลแจ้งเตือนกลับไปยังเจ้าหน้าที่",
+            "ฝึกเขียนโปรแกรมควบคุมโดรนหลายตัวพร้อมกัน"
+          ],
+          "items_en": [
+            "Learned drone fundamentals and assembled a drone hands-on.",
+            "Practiced programming for drone control and customization, including AI and IoT applications.",
+            "Took part in a simulated accident-detection exercise on a scale model of Thailand, including sending alerts back to responsible personnel.",
+            "Practiced programming to control multiple drones simultaneously."
+          ],
+          "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/drone-python-ai1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/drone-python-ai2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        },
+        {
+          "visible": true,
+          "url": "https://sotboi-stemplus.com/verify/BOIG03056/",
+          "label_th": "ตรวจสอบใบรับรอง (Credential)",
+          "label_en": "View Credential",
+          "button": true,
+          "_block": "link"
+        }
+      ]
+    },
+    {
       "id": "ad918f95-cf85-4bcd-8e0a-6216c66a8f44",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_th": "BOI Advanced AI Programming และ NVIDIA AI for All",
-      "title_en": "BOI Advanced AI Programming & NVIDIA AI for All",
-      "summary_th": "การอบรมและวุฒิบัตรด้าน AI จากโครงการของ BOI และ NVIDIA",
-      "summary_en": "AI training and certificates from the BOI and NVIDIA programs.",
+      "title_th": "NVIDIA AI for All",
+      "title_en": "NVIDIA AI for All",
+      "summary_th": "การอบรมและวุฒิบัตรด้าน AI จากโครงการ NVIDIA AI for All",
+      "summary_en": "AI training and certificate from the NVIDIA AI for All program.",
       "period_th": "การเรียนรู้เพิ่มเติม",
       "period_en": "Continuing education",
       "group_th": "เทคโนโลยีและเกม",
