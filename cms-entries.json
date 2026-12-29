@@ -2669,6 +2669,53 @@
         "focal_y": 50
       },
       "legacy_art": "none"
+    },
+    {
+      "id": "82416b2c-75d0-41fd-bec5-c524e1041380",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "การจัดสัมมนาภายในสำหรับลูกค้า",
+      "title_en": "Internal Client Seminar Coordination",
+      "summary_th": "รับผิดชอบการวางแผนและจัดงานสัมมนาภายในให้กับลูกค้าตั้งแต่ต้นจนจบ ดูแลการจัดสรรงบประมาณ เตรียมเนื้อหาและกำหนดการ จัดหาสถานที่ ติดต่อประสานงานผู้เกี่ยวข้อง จัดเตรียมอาหารว่างและอาหารกลางวัน รวมถึงอุปกรณ์และการเช่าคอมพิวเตอร์ ตลอดจนดูแลความเรียบร้อยของงานในวันจัดสัมมนาค่ะ",
+      "summary_en": "Planned and coordinated an internal seminar for a client from start to finish, overseeing the budget, content and schedule, venue, stakeholder coordination, refreshments and lunch, equipment, computer rentals, and on-site event operations.",
+      "category": "mc-training",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/conferencemanager1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            },
+            {
+              "image": "/portfolio/img/event/conferencemanager2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50
+            }
+          ],
+          "_block": "gallery"
+        }
+      ]
     }
   ]
 }
