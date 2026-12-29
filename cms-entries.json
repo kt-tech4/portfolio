@@ -1346,6 +1346,19 @@
             "Campus leadership: President of Inphonic Music Club, Head of Parade (Kaesad Game), U-League Esport Staff, Volunteer Building Camps."
           ],
           "_block": "bullets"
+        },
+        {
+          "visible": true,
+          "image": {
+            "image": "/portfolio/img/company/kmitl-network.png",
+            "ratio": "original",
+            "width": 100,
+            "fit": "contain",
+            "align": "center",
+            "focal_x": 50,
+            "focal_y": 50
+          },
+          "_block": "image"
         }
       ]
     },
