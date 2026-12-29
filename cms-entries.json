@@ -315,8 +315,8 @@
       "visible": true,
       "title_th": "วิทยากร Generative AI & ผู้ทดสอบมาตรฐานฯ",
       "title_en": "Generative AI Training & Skills Assessment",
-      "summary_th": "งานสอนและประเมินทักษะด้านคอมพิวเตอร์และ Generative AI จากการใช้งานจริง ควบคู่กับบทบาทผู้ทดสอบมาตรฐานฝีมือแรงงาน ระดับ 2 และวิทยากรบุคคลภายนอกกรมพัฒนาฝีมือแรงงานค่ะ",
-      "summary_en": "Hands-on training and skills testing informed by real daily AI use and official appointment as National Skill Standard Testing Examiner (Generative AI Level 2) & DSD External Trainer.",
+      "summary_th": "งานสอนและประเมินทักษะด้านคอมพิวเตอร์และ Generative AI จากการใช้งานจริง ควบคู่กับบทบาทผู้ทดสอบมาตรฐานฝีมือแรงงาน ระดับ 2 และวิทยากรบุคคลภายนอกกรมพัฒนาฝีมือแรงงานค่ะ ด้วยพื้นฐานการฝึกอบรมด้านเทคนิคการสอนตั้งแต่ปี 2558 เคธสามารถออกแบบการเรียนรู้ให้เหมาะกับพื้นฐานของผู้เรียน เชื่อมความรู้กับโจทย์ที่นำไปปฏิบัติได้จริงค่ะ",
+      "summary_en": "Hands-on training and skills testing informed by real daily AI use and official appointment as National Skill Standard Testing Examiner (Generative AI Level 2) & DSD External Trainer. Formal training in teaching techniques since 2015 supports my ability to design learning experiences for different skill levels and translate knowledge into practical tasks.",
       "tags_th": [
         "องค์กร, สถาบันฝึกอบรม และผู้เรียน",
         "วิทยากร / ผู้ทดสอบมาตรฐานฯ"
@@ -1446,6 +1446,36 @@
             }
           ],
           "_block": "gallery"
+        },
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/massage-trainer2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "ประสบการณ์สอนวิชาชีพนวดและสปา — ภาพที่ 1",
+              "alt_en": "Massage and spa vocational instruction — photo 1",
+              "caption_th": "ตัวอย่างกิจกรรมการถ่ายทอดความรู้เพิ่มเติม",
+              "caption_en": "Additional examples of vocational instruction"
+            },
+            {
+              "image": "/portfolio/img/event/massage-trainer3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "ประสบการณ์สอนวิชาชีพนวดและสปา — ภาพที่ 2",
+              "alt_en": "Massage and spa vocational instruction — photo 2"
+            }
+          ],
+          "_block": "gallery"
         }
       ]
     },
@@ -1580,7 +1610,7 @@
           "visible": true,
           "images": [
             {
-              "image": "/portfolio/img/award/aigameaccelerator2.jpg",
+              "image": "/portfolio/img/award/aigameaccelerator5.jpg",
               "ratio": "original",
               "width": 100,
               "fit": "cover",
@@ -1842,12 +1872,12 @@
       "id": "d3fd9f0c-b9fd-4ac6-8eda-330de788b054",
       "section_id": "27cb2b5a-cec2-4454-8407-305dde0e2ff4",
       "visible": true,
-      "title_th": "การเป็นเจ้าหน้าที่ฝึกอบรมและพิธีกร",
-      "title_en": "Trainer development & professional emceeing",
-      "summary_th": "ฝึกอบรมด้านการเป็นเจ้าหน้าที่ฝึกอบรมและพิธีกรกับกรมพัฒนาฝีมือแรงงาน",
-      "summary_en": "Continuing training in trainer development and professional emceeing through DSD.",
-      "period_th": "การอบรมของกรมพัฒนาฝีมือแรงงาน",
-      "period_en": "DSD training",
+      "title_th": "พัฒนาทักษะการสอนสู่การเป็นวิทยากรมืออาชีพ",
+      "title_en": "From Train the Trainer to Professional Instructor",
+      "summary_th": "เคธให้ความสำคัญกับการเรียนรู้วิธีสอนอย่างเป็นระบบมาตั้งแต่ปี 2558 ไม่เพียงเชี่ยวชาญในเนื้อหาที่สอน แต่ยังฝึกการออกแบบหลักสูตร วางแผนการอบรม ถ่ายทอดความรู้ และพัฒนาบุคลิกภาพสำหรับการสื่อสารต่อหน้าผู้เรียน ผ่านการฝึกอบรมด้านเทคนิคการสอนงาน เจ้าหน้าที่ฝึกอบรม และวิทยากรมืออาชีพ รวมถึงการฝึกเป็นพิธีกร ทักษะเหล่านี้ช่วยให้สามารถปรับเนื้อหาและวิธีสอนให้เหมาะกับกลุ่มผู้เรียนที่หลากหลาย และนำมาประยุกต์ใช้กับการอบรมด้านเทคโนโลยีและ Generative AI ได้อย่างมั่นใจค่ะ",
+      "summary_en": "Since 2015, I have invested in learning how to teach, not just what to teach. Training in curriculum design, training planning, knowledge transfer, presentation and professional emceeing has built a foundation for adapting learning experiences to different audiences. These skills now inform my approach to technology and Generative AI training.",
+      "period_th": "2015 - 2025",
+      "period_en": "2015 - 2025",
       "group_th": "การเป็นวิทยากรและการอบรม",
       "group_en": "Public Speaking & Training",
       "track": "work",
@@ -1860,7 +1890,41 @@
         "focal_x": 50,
         "focal_y": 50
       },
-      "legacy_art": "none"
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "url": "https://drive.google.com/file/d/19T55cWo0eCZbR8TBhdgbvNbTv5f_F3FW/view",
+          "label_th": "ต.ค. 2558 · เทคนิคการสอนงาน",
+          "label_en": "Oct 2015 · Train the Trainer",
+          "button": true,
+          "_block": "link"
+        },
+        {
+          "visible": true,
+          "url": "https://drive.google.com/file/d/1wmzMN1Dd9KbK6_I-c1Y3yMBnlqR7RoBT/view",
+          "label_th": "มิ.ย. 2559 · เทคนิคการสอนงานด้านวิชาชีพสุขภาพแบบองค์รวม",
+          "label_en": "Jun 2016 · Teaching Techniques for Holistic Health Professions",
+          "button": true,
+          "_block": "link"
+        },
+        {
+          "visible": true,
+          "url": "https://drive.google.com/file/d/1rFbqAQnkzbU9c-pkiz86B2l8GD1FqlpV/edit",
+          "label_th": "มี.ค. 2562 · เจ้าหน้าที่ฝึกอบรม",
+          "label_en": "Mar 2019 · Training Officer",
+          "button": true,
+          "_block": "link"
+        },
+        {
+          "visible": true,
+          "url": "https://e-report.dsd.go.th/services/DownloadPDF/20250718125440372_CERT.pdf",
+          "label_th": "ก.ค. 2568 · วิทยากรมืออาชีพ",
+          "label_en": "Jul 2025 · Professional Instructor",
+          "button": true,
+          "_block": "link"
+        }
+      ]
     },
     {
       "id": "c66e5a15-be4d-4fd5-86b1-89276fb98d9a",
@@ -2781,6 +2845,617 @@
       ],
       "period_th": "อบรม พ.ศ. 2566 · 60 ชั่วโมง",
       "period_en": "2023 · 60 hours of training"
+    },
+    {
+      "id": "702c56b6-520b-4694-af71-8d2d107369c4",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "ประสบการณ์วิทยากรสายสุขภาพและเวลเนส",
+      "title_en": "Health & Wellness Instructor Experience",
+      "summary_th": "มีประสบการณ์เป็นวิทยากรในหลายช่วงเวลาตั้งแต่อดีตจนถึงปัจจุบัน เช่น ด้านการนวด สปา และสุขภาพ การถ่ายทอดทักษะวิชาชีพให้ผู้เรียนที่มีพื้นฐานต่างกันช่วยพัฒนาวิธีอธิบายเรื่องที่ซับซ้อนให้เข้าใจง่าย ปรับการสื่อสารให้เหมาะกับผู้ฟัง และเชื่อมโยงความรู้กับการปฏิบัติจริง ซึ่งเป็นพื้นฐานที่เคธนำมาต่อยอดกับการสอนด้านเทคโนโลยีในปัจจุบันค่ะ",
+      "summary_en": "Across different stages of my career, I have delivered instruction in massage, spa and wellness. Teaching learners with different backgrounds has developed my ability to explain complex concepts clearly, adapt communication to the audience and connect knowledge with practice—skills that also inform my technology training today.",
+      "category": "mc-training",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/trainer1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "ประสบการณ์วิทยากรสายสุขภาพและเวลเนส — ภาพที่ 1",
+              "alt_en": "Health & Wellness Instructor Experience — photo 1",
+              "caption_th": "ตัวอย่างประสบการณ์ถ่ายทอดทักษะวิชาชีพด้านสุขภาพและเวลเนส",
+              "caption_en": "Examples of practical instruction in health and wellness"
+            },
+            {
+              "image": "/portfolio/img/event/trainer2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "ประสบการณ์วิทยากรสายสุขภาพและเวลเนส — ภาพที่ 2",
+              "alt_en": "Health & Wellness Instructor Experience — photo 2"
+            },
+            {
+              "image": "/portfolio/img/event/trainer3.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "ประสบการณ์วิทยากรสายสุขภาพและเวลเนส — ภาพที่ 3",
+              "alt_en": "Health & Wellness Instructor Experience — photo 3"
+            },
+            {
+              "image": "/portfolio/img/event/trainer4.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "ประสบการณ์วิทยากรสายสุขภาพและเวลเนส — ภาพที่ 4",
+              "alt_en": "Health & Wellness Instructor Experience — photo 4"
+            },
+            {
+              "image": "/portfolio/img/event/trainer5.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "ประสบการณ์วิทยากรสายสุขภาพและเวลเนส — ภาพที่ 5",
+              "alt_en": "Health & Wellness Instructor Experience — photo 5"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "tags_th": [
+        "การถ่ายทอดความรู้",
+        "การปรับวิธีสอนตามผู้เรียน"
+      ],
+      "tags_en": [
+        "Knowledge transfer",
+        "Learner-centred instruction"
+      ]
+    },
+    {
+      "id": "19d40f53-4b28-4de2-9d33-cd35ebf7c60c",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "วันแม่ 2567: กิจกรรมดูแลสุขภาพฟรีเพื่อชุมชน",
+      "title_en": "Mother’s Day 2024: Community Health Outreach",
+      "summary_th": "ร่วมจัดกิจกรรมเนื่องในวันแม่ พ.ศ. 2567 ในนามวรรษิดาคลินิก (Wansida Clinic) โดยเปิดให้บริการดูแลสุขภาพและตรวจสุขภาพฟรีแก่ประชาชนในเขตจอมทอง การทำงานกับกิจกรรมบริการชุมชนทำให้เห็นความสำคัญของการประสานงาน การจัดการบริการให้เข้าถึงผู้คน และการออกแบบกิจกรรมที่ตอบโจทย์ความต้องการจริงของชุมชนค่ะ",
+      "summary_en": "Helped organise a Mother’s Day community health initiative in 2024 on behalf of Wansida Clinic, providing free health care and health screenings to residents of Bangkok’s Chom Thong District. This experience reinforces the value of coordination, accessible service delivery and designing initiatives around real community needs.",
+      "category": "volunteer",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/event/wansidaclinic-event.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "วันแม่ 2567: กิจกรรมดูแลสุขภาพฟรีเพื่อชุมชน — ภาพที่ 1",
+              "alt_en": "Mother’s Day 2024: Community Health Outreach — photo 1",
+              "caption_th": "กิจกรรมบริการสุขภาพฟรีแก่ประชาชนในเขตจอมทอง",
+              "caption_en": "Free community health services in Chom Thong District"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "period_th": "2567 · วันแม่",
+      "period_en": "2024 · MOTHER’S DAY",
+      "tags_th": [
+        "การประสานงานชุมชน",
+        "การจัดบริการ"
+      ],
+      "tags_en": [
+        "Community coordination",
+        "Service delivery"
+      ]
+    },
+    {
+      "id": "2cd29664-5585-473e-8ec6-e404f1cc1064",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "เจ้าหน้าที่เลือกตั้ง: การออกเสียงประชามติ",
+      "title_en": "Election Officer: Referendum Operations",
+      "summary_th": "ปฏิบัติหน้าที่เป็นเจ้าหน้าที่เลือกตั้งในกรุงเทพมหานคร เมื่อวันที่ 8 กุมภาพันธ์ 2569 ในการเลือกตั้งสมาชิกสภาผู้แทนราษฎรร่วมกับการออกเสียงประชามติ โดยรับผิดชอบในส่วนการออกเสียงประชามติ งานที่ต้องปฏิบัติตามขั้นตอนอย่างเคร่งครัดเช่นนี้สะท้อนถึงความรับผิดชอบ ความละเอียดรอบคอบ และการทำงานตามกระบวนการเพื่อให้บริการประชาชนอย่างเป็นระบบค่ะ",
+      "summary_en": "Served as an election officer in Bangkok on 8 February 2026 during the parliamentary election and referendum, with responsibilities in referendum operations. This civic service demonstrates care, accountability and the ability to work within structured procedures when serving the public.",
+      "category": "volunteer",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/volunteer/2569election1.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "เจ้าหน้าที่เลือกตั้ง: การออกเสียงประชามติ — ภาพที่ 1",
+              "alt_en": "Election Officer: Referendum Operations — photo 1",
+              "caption_th": "ปฏิบัติหน้าที่เจ้าหน้าที่ในส่วนการออกเสียงประชามติ กรุงเทพมหานคร",
+              "caption_en": "Referendum officer duties in Bangkok"
+            },
+            {
+              "image": "/portfolio/img/volunteer/2569election2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "เจ้าหน้าที่เลือกตั้ง: การออกเสียงประชามติ — ภาพที่ 2",
+              "alt_en": "Election Officer: Referendum Operations — photo 2"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "period_th": "8 ก.พ. 2569",
+      "period_en": "8 FEB 2026",
+      "tags_th": [
+        "การทำงานตามขั้นตอน",
+        "ความรับผิดชอบ"
+      ],
+      "tags_en": [
+        "Process discipline",
+        "Accountability"
+      ]
+    },
+    {
+      "id": "01e7e404-d8c9-4266-83fe-6a5ae04d7b3d",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "เจ้าหน้าที่ประจำหน่วยเลือกตั้งผู้ว่าฯ กรุงเทพมหานคร",
+      "title_en": "Bangkok Gubernatorial Election: Polling Station Officer",
+      "summary_th": "ร่วมปฏิบัติหน้าที่เป็นเจ้าหน้าที่ประจำหน่วยเลือกตั้งในพื้นที่กรุงเทพมหานคร ในการเลือกตั้งผู้ว่าราชการกรุงเทพมหานครเมื่อวันที่ 28 มิถุนายน 2569 ประสบการณ์การทำงานร่วมกับเจ้าหน้าที่ในกิจกรรมสาธารณะภายใต้ขั้นตอนและเวลาที่กำหนด ช่วยตอกย้ำทักษะการประสานงาน ความแม่นยำ และความรับผิดชอบต่อผู้รับบริการค่ะ",
+      "summary_en": "Served as a polling station officer in Bangkok during the gubernatorial election on 28 June 2026. Working within established procedures and time constraints in public-facing operations reinforces my coordination, attention to detail and responsibility to service users.",
+      "category": "volunteer",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/volunteer/bkk-election.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "เจ้าหน้าที่ประจำหน่วยเลือกตั้งผู้ว่าฯ กรุงเทพมหานคร — ภาพที่ 1",
+              "alt_en": "Bangkok Gubernatorial Election: Polling Station Officer — photo 1",
+              "caption_th": "ประสบการณ์ปฏิบัติหน้าที่ประจำหน่วยเลือกตั้ง กรุงเทพมหานคร",
+              "caption_en": "Polling station officer experience in Bangkok"
+            },
+            {
+              "image": "/portfolio/img/volunteer/bkk-election2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "เจ้าหน้าที่ประจำหน่วยเลือกตั้งผู้ว่าฯ กรุงเทพมหานคร — ภาพที่ 2",
+              "alt_en": "Bangkok Gubernatorial Election: Polling Station Officer — photo 2"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "period_th": "28 มิ.ย. 2569",
+      "period_en": "28 JUN 2026",
+      "tags_th": [
+        "การทำงานร่วมกับทีม",
+        "ความละเอียดรอบคอบ"
+      ],
+      "tags_en": [
+        "Team coordination",
+        "Attention to detail"
+      ]
+    },
+    {
+      "id": "9174bf11-b98b-4e02-b3a5-e435884c2cfd",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "Event Organiser — บริหารกิจกรรมและกำหนดการภายในคณะ",
+      "title_en": "University Event Organiser & Schedule Coordination",
+      "summary_th": "ตั้งแต่สมัยมหาวิทยาลัย เคธรับหน้าที่จัดและประสานงานโครงการพานักศึกษาชั้นปีที่ 1 และ 2 ภายในคณะไปทำกิจกรรมต่างจังหวัด ดูแลทั้งที่พัก อาหาร การจัดกิจกรรม และการประสานงานในภาพรวม โดยรับผิดชอบเป็นผู้ควบคุมเวลาให้กิจกรรมแต่ละช่วงเริ่มและส่งต่อได้ตรงตามกำหนด ประสบการณ์นี้เป็นพื้นฐานของการบริหารทรัพยากร การจัดลำดับงาน และการส่งมอบงานตามแผน ซึ่งต่อยอดมาใช้กับการบริหารโครงการในสายงานอาชีพได้โดยตรงค่ะ",
+      "summary_en": "While at university, I organised and coordinated a faculty trip for first- and second-year students, overseeing accommodation, meals, activities and overall logistics. My primary responsibility was running the schedule and coordinating transitions so each activity could proceed on time. This early experience developed practical resource planning, prioritisation and delivery skills that continue to inform my project management work.",
+      "category": "university",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/volunteer/event-oraganiser1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "Event Organiser — บริหารกิจกรรมและกำหนดการภายในคณะ — ภาพที่ 1",
+              "alt_en": "University Event Organiser & Schedule Coordination — photo 1",
+              "caption_th": "ประสบการณ์จัดกิจกรรมภายในคณะและดูแลกำหนดการ",
+              "caption_en": "Faculty event organisation and schedule coordination"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "tags_th": [
+        "Event Operations",
+        "การบริหารเวลา"
+      ],
+      "tags_en": [
+        "Event operations",
+        "Schedule management"
+      ]
+    },
+    {
+      "id": "9051ff70-6ccc-43a0-aab7-1f8e0b839191",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "Hypercube 25 — พี่เลี้ยงค่ายเทคโนโลยีและหุ่นยนต์",
+      "title_en": "Hypercube 25 — Technology & Robotics Camp Mentor",
+      "summary_th": "ด้วยความสนใจในคอมพิวเตอร์ เทคโนโลยี และกิจกรรมมหาวิทยาลัย เคธซึ่งเรียนคณะเทคโนโลยีสารสนเทศได้เข้าร่วมชมรมของนักศึกษาวิศวกรรมคอมพิวเตอร์ สจล. และเป็นสตาฟฟ์พี่เลี้ยงค่าย Hypercube 25 ของคณะวิศวกรรมคอมพิวเตอร์ ดูแลน้องมัธยมปลายที่สนใจศึกษาต่อ และแนะนำการลงมือทำ เช่น การเขียนโปรแกรมภาษา C การใช้งาน IoT และการประกอบหุ่นยนต์ เป็นประสบการณ์ที่ฝึกให้เคธเรียนรู้ข้ามสาขา อธิบายเทคโนโลยีให้ผู้เริ่มต้นเข้าใจ และสนับสนุนให้ผู้เรียนแก้ปัญหาด้วยตัวเองค่ะ",
+      "summary_en": "Driven by a passion for computing, technology and campus activities, I joined a Computer Engineering student club at KMITL while studying Information Technology. As a staff mentor at Hypercube 25, I supported high school students interested in the field through hands-on C programming, IoT and robot assembly activities. The experience developed interdisciplinary learning, technical communication and beginner-focused mentoring skills.",
+      "category": "university",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/volunteer/hypercube25-iot-robot1.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "Hypercube 25 — พี่เลี้ยงค่ายเทคโนโลยีและหุ่นยนต์ — ภาพที่ 1",
+              "alt_en": "Hypercube 25 — Technology & Robotics Camp Mentor — photo 1",
+              "caption_th": "กิจกรรมค่าย Hypercube 25 กับการเรียนรู้เทคโนโลยีผ่านการลงมือทำ",
+              "caption_en": "Hands-on technology learning at Hypercube 25"
+            },
+            {
+              "image": "/portfolio/img/volunteer/hypercube25-iot-robot2.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "Hypercube 25 — พี่เลี้ยงค่ายเทคโนโลยีและหุ่นยนต์ — ภาพที่ 2",
+              "alt_en": "Hypercube 25 — Technology & Robotics Camp Mentor — photo 2"
+            },
+            {
+              "image": "/portfolio/img/volunteer/hypercube25-iot-robot3.png",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "Hypercube 25 — พี่เลี้ยงค่ายเทคโนโลยีและหุ่นยนต์ — ภาพที่ 3",
+              "alt_en": "Hypercube 25 — Technology & Robotics Camp Mentor — photo 3"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "tags_th": [
+        "C Programming",
+        "IoT & Robotics",
+        "Technical Mentoring"
+      ],
+      "tags_en": [
+        "C Programming",
+        "IoT & Robotics",
+        "Technical Mentoring"
+      ]
+    },
+    {
+      "id": "e3ca5007-d358-49a6-a54a-2e9dd88c49e9",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "บริหารโครงการอบรมด้านสุขภาพและสมุนไพรร่วมกับภาครัฐ",
+      "title_en": "Health & Herbal Training Programme Management",
+      "summary_th": "ตั้งแต่ปี 2565 จนถึงปัจจุบัน เคธร่วมบริหารจัดการโครงการฝึกอบรมด้านสุขภาพและสมุนไพรกับหน่วยงานภาครัฐ เช่น สำนักงานเขต โครงการของ สปสช. และหน่วยงานอื่น ๆ ในนามชมรมอาชีพนวดและสปาเพื่อส่งเสริมสุขภาพแบบองค์รวม และต่อมาในนามวรรษิดาคลินิกหลังจดทะเบียนคลินิก จัดกิจกรรมประมาณเดือนละ 2–4 ครั้ง มีผู้เข้าร่วมครั้งละอย่างน้อย 35 คน และบางวันสูงถึง 50 คน การดูแลกิจกรรมในความถี่และขนาดนี้สร้างประสบการณ์ด้านการบริหารโครงการต่อเนื่อง การประสานงานหลายหน่วยงาน และการจัดกิจกรรมให้รองรับผู้เรียนจำนวนมากค่ะ\n\nหากนับเต็ม 60 เดือน (ม.ค. 2565–ธ.ค. 2569) ที่ความถี่ดังกล่าว จะคิดเป็นประมาณ 120–240 โครงการ หรือราว 180 โครงการที่ค่าเฉลี่ยเดือนละ 3 ครั้ง ตัวเลขนี้เป็นการประมาณจากความถี่ ไม่ใช่ยอดที่ตรวจนับจริง",
+      "summary_en": "Since 2022, I have helped coordinate health and herbal training programmes with public-sector partners, including district offices, NHSO-related programmes and other organisations, initially through the Massage & Spa Club for Holistic Health Care and subsequently through Wansida Clinic following its registration. Activities are held approximately two to four times per month, with at least 35 participants per session and up to 50 on some days. This ongoing work has strengthened recurring programme delivery, cross-agency coordination and operations for sizable learner groups.\n\nAt that frequency, a full 60-month period (Jan 2022–Dec 2026) would represent an estimated 120–240 programmes, or about 180 at three per month. This is an illustrative estimate, not an audited count.",
+      "category": "mc-training",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/company/wansidaclinic-event-train3.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "บริหารโครงการอบรมด้านสุขภาพและสมุนไพรร่วมกับภาครัฐ — ภาพที่ 1",
+              "alt_en": "Health & Herbal Training Programme Management — photo 1",
+              "caption_th": "ตัวอย่างโครงการอบรมด้านสุขภาพและสมุนไพรร่วมกับหน่วยงานภาครัฐ",
+              "caption_en": "Examples of health and herbal training programmes with public-sector partners"
+            },
+            {
+              "image": "/portfolio/img/company/wansidaclinic-event-train4.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "บริหารโครงการอบรมด้านสุขภาพและสมุนไพรร่วมกับภาครัฐ — ภาพที่ 2",
+              "alt_en": "Health & Herbal Training Programme Management — photo 2"
+            },
+            {
+              "image": "/portfolio/img/company/wansidaclinic-event-train5.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "บริหารโครงการอบรมด้านสุขภาพและสมุนไพรร่วมกับภาครัฐ — ภาพที่ 3",
+              "alt_en": "Health & Herbal Training Programme Management — photo 3"
+            },
+            {
+              "image": "/portfolio/img/company/wansidaclinic-event-train6.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "บริหารโครงการอบรมด้านสุขภาพและสมุนไพรร่วมกับภาครัฐ — ภาพที่ 4",
+              "alt_en": "Health & Herbal Training Programme Management — photo 4"
+            },
+            {
+              "image": "/portfolio/img/company/wansidaclinic-event-train7.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "บริหารโครงการอบรมด้านสุขภาพและสมุนไพรร่วมกับภาครัฐ — ภาพที่ 5",
+              "alt_en": "Health & Herbal Training Programme Management — photo 5"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "period_th": "2565 - ปัจจุบัน",
+      "period_en": "2022 - PRESENT",
+      "tags_th": [
+        "Project Operations",
+        "การประสานงานภาครัฐ",
+        "การจัดการฝึกอบรม"
+      ],
+      "tags_en": [
+        "Project operations",
+        "Public-sector coordination",
+        "Training management"
+      ]
+    },
+    {
+      "id": "399440fe-9c2c-454b-afc1-83294bddf410",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "CHAMPION — KartRider Rush+ Mad Race | Drifting Girl",
+      "title_en": "CHAMPION — KartRider Rush+ Mad Race | Drifting Girl",
+      "summary_th": "คว้าแชมป์การแข่งขันอีสปอร์ต KartRider Rush+ รายการ Mad Race ในนามทีม Drifting Girl (ทีม 2 คน) โดยแข่งขันผ่านรอบคัดเลือกจนได้เข้าสู่รอบออฟไลน์ และร่วมถ่ายทำการแข่งขันรอบชิงชนะเลิศ การแข่งขันในสภาพแวดล้อมที่มีความกดดันสูงฝึกให้เคธสื่อสารกับเพื่อนร่วมทีม วางกลยุทธ์ ปรับตัวต่อสถานการณ์ และตัดสินใจอย่างรวดเร็ว ซึ่งเป็นทักษะที่นำมาต่อยอดได้ทั้งด้านการทำงานร่วมกันและการพัฒนาเกมค่ะ",
+      "summary_en": "Won the KartRider Rush+ Mad Race esports tournament as part of Drifting Girl, a two-player team. We advanced through qualifying rounds to the offline competition and participated in the filmed grand final. Competitive play under pressure developed teamwork, strategy, adaptability and rapid decision-making—transferable skills relevant to collaborative work and game development.",
+      "category": "esport",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/award/krrmadrace1.PNG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "CHAMPION — KartRider Rush+ Mad Race | Drifting Girl — ภาพที่ 1",
+              "alt_en": "CHAMPION — KartRider Rush+ Mad Race | Drifting Girl — photo 1",
+              "caption_th": "ความสำเร็จของทีม Drifting Girl ในการแข่งขัน Mad Race",
+              "caption_en": "Drifting Girl’s achievement at Mad Race"
+            },
+            {
+              "image": "/portfolio/img/award/krrmadrace2.JPG",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "CHAMPION — KartRider Rush+ Mad Race | Drifting Girl — ภาพที่ 2",
+              "alt_en": "CHAMPION — KartRider Rush+ Mad Race | Drifting Girl — photo 2"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "tags_th": [
+        "Competitive Gaming",
+        "Team Strategy",
+        "Decision-making"
+      ],
+      "tags_en": [
+        "Competitive Gaming",
+        "Team Strategy",
+        "Decision-making"
+      ]
+    },
+    {
+      "id": "a884be53-4ee3-4756-a761-efd14afc41bd",
+      "section_id": "862417b9-e7c3-420b-8b32-63cd873b0989",
+      "visible": true,
+      "title_th": "ออกบูธและนำเสนอผลงาน — AI Game Accelerator 2026",
+      "title_en": "AI Game Accelerator 2026 — Project Exhibition",
+      "summary_th": "ได้รับเชิญให้นำผลงานไปจัดแสดงและออกบูธในโซน AI Game Accelerator ภายในงาน AI & Robotics Hackathon 2026 โดยนำเสนอแนวคิดและผลงานด้านการพัฒนาเกมที่ประยุกต์ใช้ AI ให้ผู้เข้าร่วมงานได้รู้จัก ประสบการณ์นี้เปิดโอกาสให้ฝึกการสื่อสารคุณค่าของผลิตภัณฑ์ การนำเสนอผลงานเทคโนโลยีต่อผู้ชมที่หลากหลาย และการแลกเปลี่ยนแนวคิดกับผู้สนใจในอุตสาหกรรมเกมค่ะ",
+      "summary_en": "Invited to exhibit and present projects in the AI Game Accelerator zone at AI & Robotics Hackathon 2026, showcasing game development work that incorporates AI. Presenting to a varied audience provided an opportunity to communicate product value, share technical concepts clearly and exchange ideas with people interested in the games industry.",
+      "category": "industry",
+      "track": "work",
+      "presentation": "details",
+      "cover": {
+        "ratio": "original",
+        "width": 100,
+        "fit": "contain",
+        "align": "center",
+        "focal_x": 50,
+        "focal_y": 50
+      },
+      "legacy_art": "none",
+      "blocks": [
+        {
+          "visible": true,
+          "images": [
+            {
+              "image": "/portfolio/img/award/aigameaccelerator2.jpg",
+              "ratio": "original",
+              "width": 100,
+              "fit": "contain",
+              "align": "center",
+              "focal_x": 50,
+              "focal_y": 50,
+              "alt_th": "ออกบูธและนำเสนอผลงาน — AI Game Accelerator 2026 — ภาพที่ 1",
+              "alt_en": "AI Game Accelerator 2026 — Project Exhibition — photo 1",
+              "caption_th": "บูธจัดแสดงผลงานในโซน AI Game Accelerator",
+              "caption_en": "Project showcase in the AI Game Accelerator zone"
+            }
+          ],
+          "_block": "gallery"
+        }
+      ],
+      "period_th": "2026",
+      "period_en": "2026",
+      "tags_th": [
+        "Product Presentation",
+        "Game Development",
+        "AI Applications"
+      ],
+      "tags_en": [
+        "Product Presentation",
+        "Game Development",
+        "AI Applications"
+      ]
     }
   ]
 }
